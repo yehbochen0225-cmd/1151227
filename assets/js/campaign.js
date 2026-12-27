@@ -1,0 +1,23 @@
+(()=>{'use strict';
+const chapters=[
+{key:'self',name:'霧林秘典',era:'第一紀 · 啟蒙',quest:'在迷霧圖書館找回自己的名字',lore:'古老的守書人將三枚印記放在石桌上。城邦曾以他人的評語為每位旅人命名，而你要從記憶、選擇與行動中找回真正的自我。',goals:['閱讀秘境故事，辨認外界評價與自身事實','在三條故事路線中作出一次選擇','以塔羅問題記錄下一個可實行的行動'],reward:'解鎖象徵：自省之印。'},
+{key:'work',name:'石庭之門',era:'第二紀 · 建設',quest:'修復失序的議事廳',lore:'石庭的鐘塔停擺，工匠與議事官對修復順序爭論不休。你須先盤點資源，再決定如何在責任、時間與理想間分配力量。',goals:['調查一項真正阻礙前進的工作問題','比較至少兩條可行路線的代價','寫下本週可衡量的修復計畫'],reward:'解鎖象徵：工匠羅盤。'},
+{key:'love',name:'月下回廊',era:'第三紀 · 同盟',quest:'重建兩座庭院之間的信任',lore:'兩座月庭多年未通書信。你收到一封未署名的信，必須分清傳聞、事實與意願；任何同盟都不能建立在強迫之上。',goals:['讀懂一段關係中的需求與界線','選擇尊重雙方意願的回應','寫下一句清楚、不施壓的表達'],reward:'解鎖象徵：月庭花信。'},
+{key:'family',name:'歸家燈火',era:'第四紀 · 家園',quest:'讓熄滅的家園燈塔再次亮起',lore:'冬夜將至，家園的糧倉、燈塔與休息所都需要照顧。領主要求你在承擔責任前，先確認每個人的需求與能提供的支持。',goals:['辨識家庭中彼此不同的需要','選擇一項可協商的分工','留下能兼顧自己界線的具體行動'],reward:'解鎖象徵：守望燈火。'},
+{key:'friendship',name:'旅人交會之庭',era:'第五紀 · 結盟',quest:'組建一支彼此信任的遠征隊',lore:'來自不同王國的旅人集結於庭院。有人擅長開路，有人擅長守護；遠征能否成功，不在於人人相同，而在於承諾是否清楚。',goals:['辨認互相支持與單方面付出的差別','選擇一條尊重差異的合作路線','記錄一項可實際履行的承諾'],reward:'解鎖象徵：旅者徽章。'},
+{key:'choice',name:'霧徑岔路',era:'第六紀 · 戰略',quest:'在三條未知道路中選定補給線',lore:'斥候帶回三份相互矛盾的地圖。你不必預知未來，只需先找出哪些資訊可靠、哪些風險可承擔，以及何時應重新評估。',goals:['分開已知事實與尚未驗證的推測','比較選項的資源、風險與可逆性','設立一個回顧決策的時間點'],reward:'解鎖象徵：岔路星圖。'},
+{key:'balance',name:'靜夜花園',era:'第七紀 · 休整',quest:'在長途遠征前重建營地',lore:'連續征途使隊伍疲憊。花園守護者提醒你，休息不是撤退；維持補給與士氣，才能讓旅人繼續走向遠方。',goals:['觀察目前消耗精力的主要來源','選擇一項能真正恢復的活動','安排不被任務佔據的休整時段'],reward:'解鎖象徵：夜園泉水。'},
+{key:'future',name:'星辰遠征',era:'第八紀 · 新世界',quest:'為下一段遠征繪製星圖',lore:'王國的疆界在星空下展開。遠方的道路沒有保證，卻有可準備的物資、同行者與第一步。你的星圖不需要一次完成。',goals:['選擇一個值得投入的中期方向','拆成三項可以驗證的里程碑','寫下七日內能開始的第一步'],reward:'解鎖象徵：遠征星盤。'}
+];
+const key='arcana-campaign-v1';let selected=0,root=null,done={};try{done=JSON.parse(localStorage.getItem(key)||'{}')||{}}catch{}
+function el(tag,cls,txt){const n=document.createElement(tag);if(cls)n.className=cls;if(txt!==undefined)n.textContent=txt;return n}
+function save(){try{localStorage.setItem(key,JSON.stringify(done))}catch{}}
+function navigate(view,realm){if(view==='story'){const target=document.querySelector('#realm-grid .realm-card:nth-child('+(selected+1)+')');if(target){target.click();return}}if(view==='tarot'){const select=document.getElementById('tarot-focus');if(select){select.value=realm;select.dispatchEvent(new Event('change',{bubbles:true}))}}const b=document.querySelector('[data-view="'+view+'"]');if(b)b.click();else location.hash=view}
+function render(){if(!root)return;root.replaceChildren();const head=el('div','campaign-heading'),label=el('div');label.append(el('p','meta','CAMPAIGN CHRONICLE · 八章遠征'),el('h3','','王國編年史'));head.append(label);const count=chapters.filter(c=>done[c.key]).length;const status=el('div','campaign-progress','已完成 '+count+' / 8 座章節');const meter=el('div','campaign-progress-meter');const fill=el('span');fill.style.width=(count/8*100)+'%';meter.append(fill);status.append(meter);head.append(status);root.append(head);
+const map=el('div','campaign-map');chapters.forEach((c,i)=>{const b=el('button','campaign-node');b.type='button';b.setAttribute('aria-current',i===selected?'step':'false');b.append(el('small','',c.era),el('strong','',c.name),el('span','',done[c.key]?'◆ 已完成章節':'◇ 待探索'));b.onclick=()=>{selected=i;render()};map.append(b)});root.append(map);
+const c=chapters[selected],details=el('div','campaign-details'),left=el('div'),right=el('div','campaign-reward');left.append(el('p','meta','QUEST '+String(selected+1).padStart(2,'0')+' · '+c.era),el('h4','',c.quest),el('p','',c.lore),el('h4','','任務順序'));const ol=el('ol','campaign-objectives');c.goals.forEach(t=>ol.append(el('li','',t)));left.append(ol);
+const actions=el('div','campaign-actions');const story=el('button','secondary','⚔ 進入劇情');story.onclick=()=>navigate('story',c.key);const tarot=el('button','secondary','✧ 前往儀式');tarot.onclick=()=>navigate('tarot',c.key);actions.append(story,tarot);left.append(actions);
+right.append(el('p','meta','CHAPTER REWARD'),el('strong','',c.reward),el('p','small','章節完成標記僅記錄於此瀏覽器，並非後端成就或正式遊戲存檔。'));const complete=el('button',done[c.key]?'quiet':'secondary',done[c.key]?'撤銷完成標記':'標記已完成本章');complete.onclick=()=>{done[c.key]=!done[c.key];save();render()};right.append(complete);details.append(left,right);root.append(details)}
+function init(){const grid=document.getElementById('realm-grid');if(!grid||document.getElementById('campaign-codex'))return;root=el('section','campaign-codex');root.id='campaign-codex';root.setAttribute('aria-label','八章遠征任務地圖');grid.insertAdjacentElement('afterend',root);render()}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();
+})();

@@ -509,6 +509,152 @@ body{background:#101113}
 @media(max-width:760px){.hero.editorial-hero{min-height:auto}.editorial-hero .hero-inner{grid-template-columns:1fr;gap:35px;padding:58px 0 74px;width:calc(100% - 36px)}.editorial-hero h1{font-size:clamp(48px,11.5vw,76px)}.editorial-hero .hero-caption{font-size:18px;margin-top:20px}.editorial-hero .hero-copy .desc{font-size:13px;margin:10px 0 22px}.hero-film:after{background:linear-gradient(90deg,#08090bd9,#08090b65),linear-gradient(0deg,#101113 1%,transparent 50%,#08090b66)}.cover-panel{justify-self:center;width:calc(100% - 25px);max-width:425px}.cover-panel:before{inset:-10px 10px 10px -10px}.cover-photo{aspect-ratio:4/4.4}.cover-caption{padding:11px 12px}.cover-caption small{font-size:9px}.season-plate,.edition-credits{bottom:16px;font-size:9px}.season-plate{left:18px;gap:6px}.season-plate:before{width:13px}.edition-credits{right:18px}.seasons-section{padding:30px 0}.season-heading{display:block;margin-bottom:15px}.season-heading h2{font-size:35px}.season-tools{justify-content:flex-start;margin-top:12px}.season-status{text-align:left;flex-basis:100%}.season-deck{grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}.season-choice-caption{padding:8px 7px}.season-choice-caption strong{font-size:11px}.season-choice-caption small{font-size:10px}.story-stage{grid-template-columns:1fr;min-height:0}.story-visual{min-height:0;aspect-ratio:1/1}.story-copy{padding:24px 20px}.story-copy h4{font-size:24px}.story-copy .story-body p{font-size:13px}.story-copy .story-quote{font-size:14px}.story-group h5{font-size:17px}.story-jump{grid-template-columns:36px minmax(0,1fr);min-height:46px}.story-jump img{width:36px;height:38px}.gallery-grid{grid-template-columns:1fr;gap:18px}.gallery-grid[data-filter="all"] .gallery-item:first-child,.gallery-grid[data-filter="all"] .gallery-item:last-child{grid-column:auto}.gallery-grid[data-filter="all"] .gallery-item:first-child .photo-open,.gallery-grid[data-filter="all"] .gallery-item:last-child .photo-open{aspect-ratio:1.17/1}.gallery-grid .photo-open{aspect-ratio:1.2/1}.gallery-caption{padding:15px 16px 16px}.gallery-caption strong{font-size:27px}.guestbook-layout{grid-template-columns:1fr}.guest-panel{padding:20px 16px}.guest-public{padding:15px}.story-social-note{font-size:10px}}
 @media(max-width:375px){.season-choice-caption strong{font-size:10px}.season-tools{gap:7px}.cover-caption a{font-size:10px}.edition-credits{display:none}}
 
+
+/* ===== V2.1 | PLAYHOUSE: editorial arcade + Sound Atelier ===== */
+.playroom{position:relative;overflow:hidden;background:radial-gradient(ellipse at 15% 8%,#3a2c1b66,#111213 55%),linear-gradient(140deg,#18191a,#101113);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.playroom .section-title{align-items:end}.playroom .section-title h2{font-size:clamp(42px,6vw,76px)}
+.arcade-summary{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:18px;margin-bottom:22px}
+.arcade-scoreboard,.arcade-daily{border:1px solid var(--line);background:linear-gradient(140deg,#22211e,#151617 76%);padding:20px 23px;min-width:0}
+.arcade-scoreboard h3,.arcade-daily h3{font:400 24px/1.15 var(--serif);margin:0;color:var(--cream)}
+.arcade-scoreboard .arcade-metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin-top:17px}
+.arcade-metric{border-right:1px solid var(--line);padding:0 15px;min-width:0}
+.arcade-metric:first-child{padding-left:0}.arcade-metric:last-child{border-right:0;padding-right:0}
+.arcade-metric strong{font:400 clamp(28px,4vw,47px)/1 var(--serif);color:var(--gold-light);display:block;font-variant-numeric:tabular-nums}
+.arcade-metric span{font-size:11px;display:block;color:var(--muted);margin-top:9px}
+.arcade-daily{display:flex;flex-direction:column;justify-content:space-between;gap:10px;position:relative;overflow:hidden}
+.arcade-daily:after{content:"✧";position:absolute;font:400 145px/1 var(--serif);right:-8px;top:-26px;color:#b69c6730;pointer-events:none}
+.arcade-daily p{font-size:13px;color:var(--muted);margin:4px 0 0;line-height:1.7;position:relative;z-index:1}
+.arcade-daily .daily-foot{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.arcade-daily .daily-reward{color:var(--gold-light);font-size:12px;font-weight:500}
+.arcade-daily .daily-state{font-size:11px;color:#e1d2b8;border:1px solid var(--line);padding:4px 9px}
+.arcade-options{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:17px;margin-bottom:19px}
+.arcade-card{display:flex;flex-direction:column;text-align:left;min-width:0;position:relative;overflow:hidden;border:1px solid var(--line);color:var(--cream);padding:0;background:#18191b;transition:border-color .2s,transform .2s}
+.arcade-card[aria-pressed="true"]{border-color:var(--gold-light);box-shadow:0 0 0 1px var(--gold)}
+.arcade-card:hover{border-color:var(--gold);transform:translateY(-2px)}
+.arcade-card-art{position:relative;aspect-ratio:1.9;overflow:hidden;display:grid;place-items:center;background-color:#1a1a1b;background-size:cover;background-position:center}
+.arcade-card-art:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#121314 0%,#11121420 80%);}
+.arcade-card[data-game="memory"] .arcade-card-art{background-image:linear-gradient(135deg,#0b0d1190,#1d242b40),url("assets/gallery/mist-forest.jpg")}
+.arcade-card[data-game="stars"] .arcade-card-art{background-image:linear-gradient(135deg,#0b0d1166,#1513130d),url("assets/seasonal/new-year.webp")}
+.arcade-card[data-game="puzzle"] .arcade-card-art{background-image:linear-gradient(135deg,#0c0c0c77,#14141422),url("assets/gallery/architecture.jpg")}
+.arcade-card-symbol{position:relative;z-index:1;width:65px;height:65px;display:grid;place-items:center;background:#131416d6;border:1px solid #e3d0a78c;color:#f8e8c6;font:400 35px/1 var(--serif);box-shadow:0 9px 30px #0008;transform:rotate(45deg);margin-top:6px}
+.arcade-card-symbol span{transform:rotate(-45deg)}
+.arcade-card-copy{padding:15px 19px 18px}
+.arcade-card-copy strong{display:block;font:400 25px/1.1 var(--serif);color:var(--cream)}
+.arcade-card-copy .game-zh{display:block;font-size:13px;color:var(--gold-light);margin:6px 0}
+.arcade-card-copy .game-desc{display:block;color:var(--muted);font-size:12px;line-height:1.7;min-height:2.9em}
+.arcade-card-copy .game-best{display:block;font-size:10px;letter-spacing:.08em;color:var(--gold);border-top:1px solid var(--line);margin-top:11px;padding-top:11px}
+.arcade-console{background:linear-gradient(140deg,#191a1c,#101113);border:1px solid #c3ab7760;box-shadow:0 25px 90px #0005}
+.arcade-console-head{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding:18px clamp(15px,3vw,29px);border-bottom:1px solid var(--line);background:#18191b}
+.arcade-console-head .console-title{display:flex;gap:12px;align-items:center;min-width:0}
+.arcade-console-head .console-title strong{font:400 clamp(23px,3vw,32px)/1.1 var(--serif);color:var(--cream);overflow-wrap:anywhere}
+.arcade-console-head .console-title small{display:block;font-size:11px;color:var(--muted);margin-top:4px}
+.console-live{font-size:11px;line-height:1.5;color:var(--gold-light);display:flex;align-items:center;gap:8px}
+.console-live:before{content:"";width:7px;height:7px;border-radius:50%;background:var(--gold);box-shadow:0 0 10px var(--gold)}
+.game-layout{display:grid;grid-template-columns:minmax(0,1.33fr) minmax(0,.67fr)}
+.game-main{padding:clamp(17px,3vw,33px);min-width:0;display:flex;flex-direction:column;gap:15px;align-items:stretch}
+.game-side{padding:clamp(21px,3vw,34px);border-left:1px solid var(--line);background:#151617;min-width:0}
+.game-side h4{margin:0 0 9px;font:400 25px/1.2 var(--serif);color:var(--gold-light)}
+.game-side p,.game-side li{color:var(--muted);font-size:13px;line-height:1.8}
+.game-side p{margin:0 0 15px}
+.game-rules{padding-left:19px;margin:0 0 21px}
+.game-rules li{margin:5px 0}
+.game-setup{display:flex;flex-wrap:wrap;gap:10px;align-items:end;margin-top:10px}
+.game-setup label{display:flex;flex-direction:column;gap:4px;color:var(--gold-light);font-size:11px;flex:1;min-width:130px}
+.game-select{width:100%;background:#101113;border:1px solid var(--line);color:var(--cream);font:inherit;font-size:13px;padding:10px 11px;min-height:40px}
+.game-buttons{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}
+.game-buttons .btn{font-size:12px;min-height:43px}
+.arcade-btn{display:inline-flex;justify-content:center;align-items:center;gap:7px;background:#191a1b;color:var(--gold-light);border:1px solid var(--line);font-size:12px;min-height:40px;padding:8px 13px}
+.arcade-btn:hover:not(:disabled){border-color:var(--gold-light)}
+.arcade-btn.start{background:var(--gold-light);color:#141312;border-color:var(--gold-light);font-weight:600}
+.arcade-btn:disabled{opacity:.45}
+.game-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border:1px solid var(--line);background:#171819}
+.game-stat{display:flex;flex-direction:column;padding:11px 14px;gap:4px;border-right:1px solid var(--line);min-width:0}
+.game-stat:last-child{border-right:0}.game-stat span{color:var(--muted);font-size:10px;line-height:1.4}
+.game-stat strong{font:400 clamp(22px,3vw,33px)/1.1 var(--serif);color:var(--cream);font-variant-numeric:tabular-nums}
+.game-stat strong.accent{color:var(--gold-light)}
+.game-status{margin:0;color:var(--gold-light);font-size:12px;line-height:1.65;min-height:1.65em}
+.game-start-hint{margin:0;color:var(--muted);font-size:11px}
+.memory-board{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;max-width:660px;width:100%;align-self:center}
+.memory-tile{position:relative;isolation:isolate;overflow:hidden;aspect-ratio:1.05;border:1px solid #c9ad784d;background:radial-gradient(ellipse at 30% 18%,#342c21,#171819 70%);padding:0;min-width:0;color:var(--gold-light);transition:transform .2s,border-color .2s,background .2s;display:grid;place-items:center}
+.memory-tile:hover:not(:disabled){border-color:var(--gold-light);transform:translateY(-2px)}
+.memory-tile .memory-back{position:absolute;inset:7px;border:1px solid #cbb18123;display:grid;place-items:center}
+.memory-tile .memory-back span{width:clamp(24px,5vw,44px);height:clamp(24px,5vw,44px);display:grid;place-items:center;border:1px solid #d6b9818c;transform:rotate(45deg)}
+.memory-tile .memory-back span b{font:400 16px/1 var(--serif);transform:rotate(-45deg)}
+.memory-tile .memory-face{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .25s,transform .35s;transform:scale(1.045)}
+.memory-tile.revealed .memory-face,.memory-tile.matched .memory-face{opacity:1;transform:scale(1)}
+.memory-tile.revealed .memory-back,.memory-tile.matched .memory-back{opacity:0}
+.memory-tile.matched{border-color:#b9c39a;opacity:1}
+.memory-tile.matched:after{content:"✓";position:absolute;top:6px;right:6px;background:#1c3025ed;border:1px solid #b4c79b9c;color:#e2e9d3;width:23px;height:23px;display:grid;place-items:center;font-size:13px}
+.memory-board[data-ready="false"] .memory-tile{cursor:default}
+.star-timer-track{height:4px;background:#35312b;overflow:hidden}
+.star-timer-track span{display:block;height:100%;width:100%;background:var(--gold);transition:width .15s linear}
+.star-board{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:11px;padding:clamp(12px,2.6vw,24px);border:1px solid var(--line);background-image:linear-gradient(135deg,#101219c9,#171716b0),var(--edition-cover);background-size:cover;background-position:center;max-width:660px;width:100%;align-self:center}
+.star-cell{position:relative;aspect-ratio:1.25;border:1px solid #d8c49729;background:#17191c9c;color:#8e8c87;display:grid;place-items:center;padding:0;min-width:0;transition:background .18s,border-color .18s;overflow:hidden}
+.star-cell .star-glyph{font:400 clamp(23px,4vw,44px)/1 var(--serif);transition:transform .18s}
+.star-cell .star-glyph.dim{font-size:11px;color:#8a8270}
+.star-cell.active{background:radial-gradient(ellipse at center,#bca06e8c,#57473178 60%,#161719);border-color:#f1db9d;color:#fff0c9;box-shadow:inset 0 0 20px #dec48f38}
+.star-cell.active .star-glyph{filter:drop-shadow(0 0 12px #f8df9f);animation:starEntrance .22s ease-out}
+@keyframes starEntrance{from{transform:scale(.5);opacity:.5}to{transform:scale(1);opacity:1}}
+.star-cell.active:hover{background:#73603f;border-color:#fff5cd}
+.star-cell.hit{background:#58634b; border-color:#cddba8}.star-cell.miss{background:#532b2880;border-color:#bd827a}
+.star-cell:disabled{opacity:.75;cursor:default}
+.star-substats{display:flex;gap:18px;flex-wrap:wrap;justify-content:center;color:var(--muted);font-size:12px}
+.star-substats b{color:var(--gold-light);font-weight:500}
+.puzzle-board{display:grid;grid-template-columns:repeat(var(--puzzle-n,3),minmax(0,1fr));gap:4px;width:100%;max-width:500px;align-self:center;padding:5px;background:#101113;border:1px solid var(--line);touch-action:manipulation}
+.puzzle-tile{position:relative;aspect-ratio:1;border:1px solid #e5d0a73f;background-color:#2b2925;background-repeat:no-repeat;min-width:0;padding:0;color:#fff3d6;cursor:pointer}
+.puzzle-tile.movable:hover{outline:2px solid var(--gold);outline-offset:-2px}
+.puzzle-tile:not(.movable):not(.blank){cursor:default}
+.puzzle-tile.blank{border:1px dashed #b9a07950;background:#1a1a1b;display:grid;place-items:center}
+.puzzle-tile.blank:after{content:"◇";font-size:30px;color:#82755c}
+.puzzle-tile .tile-num{position:absolute;top:5px;left:5px;font-size:10px;line-height:1.4;background:#151617cb;padding:3px 6px;color:#f5e5c6;border:1px solid #e3cda646}
+.puzzle-board[data-numbers="false"] .tile-num{display:none}
+.puzzle-preview{display:flex;flex-direction:column;gap:8px;margin-top:17px}
+.puzzle-preview img{width:100%;max-height:190px;object-fit:contain;background:#0d0e0f;border:1px solid var(--line)}
+.puzzle-preview span{font-size:11px;color:var(--muted)}
+.puzzle-toggle{display:flex;align-items:center;gap:8px;color:var(--muted);font-size:12px;margin-top:15px}
+.puzzle-toggle input{accent-color:var(--gold)}
+.arcade-achievements{margin-top:30px;padding:23px 24px;border:1px solid var(--line);background:#171819}
+.achievement-head{display:flex;justify-content:space-between;align-items:end;flex-wrap:wrap;gap:12px;margin-bottom:17px}
+.achievement-head h3{font:400 32px/1.15 var(--serif);margin:0}.achievement-head p{color:var(--muted);font-size:12px;margin:0;line-height:1.6}
+.achievement-grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:9px}
+.achievement-badge{padding:13px 8px;border:1px solid #bca5702e;background:#131416;text-align:center;min-width:0}
+.achievement-badge .achievement-symbol{display:grid;place-items:center;margin:0 auto 9px;width:44px;height:44px;border:1px solid #8e7b565c;background:#252320;font:400 23px/1 var(--serif);color:#8d8578}
+.achievement-badge strong{display:block;color:#b5ad9e;font-size:11px;line-height:1.5}
+.achievement-badge span{display:block;color:#9c958a;font-size:10px;line-height:1.5;margin-top:5px;overflow-wrap:anywhere}
+.achievement-badge.earned{border-color:var(--gold);background:linear-gradient(140deg,#30291d,#1c1a17)}
+.achievement-badge.earned .achievement-symbol{border-color:var(--gold);color:#f9e2ad;background:#433521;box-shadow:0 0 16px #cfaa4e25}
+.achievement-badge.earned strong{color:var(--gold-light)}.achievement-badge.earned span{color:#d1c4a9}
+.arcade-local-note{font-size:11px;color:var(--muted);margin:0;line-height:1.7}
+.arcade-record-footer{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;margin-top:15px}.arcade-record-footer .arcade-btn{font-size:10px;min-height:33px;white-space:nowrap}
+.music-dock{position:fixed;bottom:max(14px,env(safe-area-inset-bottom));right:max(18px,env(safe-area-inset-right));z-index:50;width:min(285px,calc(100vw - 36px));background:#171819f2;border:1px solid #d5b88270;box-shadow:0 14px 48px #0009;backdrop-filter:blur(16px);color:var(--cream)}
+.music-bar{display:flex;align-items:center;gap:10px;padding:9px 11px}
+.music-bar .music-play{width:41px;height:41px;flex:none;display:grid;place-items:center;border:1px solid var(--gold);background:var(--gold-light);color:#181611;font-size:17px;padding:0}
+.music-bar .music-play:disabled{opacity:.5}
+.music-bar .music-track-info{min-width:0;flex:1;line-height:1.25}
+.music-track-info strong{font:400 15px/1.25 var(--serif);display:block;color:var(--cream);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.music-track-info small{color:var(--muted);font-size:10px;display:block;margin-top:4px}
+.music-expand{border:1px solid var(--line);background:none;color:var(--gold-light);width:32px;height:32px;flex:none;font-size:14px;padding:0;display:grid;place-items:center}
+.music-dock[data-playing="true"] .music-track-info small{color:var(--gold-light)}
+.music-details{padding:0 13px 12px;border-top:1px solid var(--line)}
+.music-progress{display:flex;align-items:center;gap:8px;margin:13px 0 8px}
+.music-progress span{color:var(--muted);font-size:10px;white-space:nowrap;font-variant-numeric:tabular-nums}
+.music-progress input,.music-volume input{min-width:0;flex:1;accent-color:var(--gold);width:100%;margin:0}
+.music-volume{display:flex;align-items:center;gap:8px;font-size:11px;color:var(--muted)}
+.music-mute{padding:5px 8px;border:1px solid var(--line);background:none;color:var(--gold-light);font-size:11px;white-space:nowrap}
+.music-status{font-size:10px;margin:9px 0 0;color:var(--muted);line-height:1.6}
+.music-hero-link{font-size:12px;color:var(--gold-light);background:transparent;border:0;display:inline-flex;align-items:center;gap:8px;margin-top:18px;padding:5px 0;border-bottom:1px solid #c6ac7855}
+.music-hero-link:hover{border-color:var(--gold)}
+.music-eq{display:inline-flex;align-items:end;gap:2px;height:15px;align-self:center}
+.music-eq i{width:2px;height:5px;background:var(--gold);display:block}
+.music-dock[data-playing="true"] .music-eq i{animation:equalize .8s ease-in-out infinite alternate}
+.music-dock[data-playing="true"] .music-eq i:nth-child(2){animation-delay:.25s}.music-dock[data-playing="true"] .music-eq i:nth-child(3){animation-delay:.42s}
+@keyframes equalize{from{height:4px}to{height:14px}}
+.footer{padding-bottom:90px}
+@media(prefers-reduced-motion:reduce){.arcade-card,.memory-tile,.memory-tile .memory-face,.star-cell,.star-timer-track span{transition:none!important}.star-cell.active .star-glyph,.music-eq i{animation:none!important}.arcade-card:hover,.memory-tile:hover:not(:disabled){transform:none}}
+@media(max-width:1100px){.achievement-grid{grid-template-columns:repeat(4,minmax(0,1fr))}.game-layout{grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr)}.arcade-card-copy{padding:14px}.arcade-card-copy strong{font-size:23px}}
+@media(max-width:760px){.arcade-summary{grid-template-columns:1fr;gap:10px}.arcade-scoreboard,.arcade-daily{padding:16px}.arcade-options{grid-template-columns:1fr;gap:10px;margin-bottom:16px}.arcade-card{display:grid;grid-template-columns:minmax(100px,.48fr) minmax(0,.52fr);min-height:136px}.arcade-card-art{aspect-ratio:auto;min-height:136px;height:100%}.arcade-card-symbol{width:45px;height:45px;font-size:25px}.arcade-card-copy{padding:13px 10px}.arcade-card-copy strong{font-size:21px}.arcade-card-copy .game-zh{font-size:12px}.arcade-card-copy .game-desc{font-size:11px;min-height:0}.arcade-card-copy .game-best{font-size:10px;margin-top:8px;padding-top:8px}.game-layout{grid-template-columns:1fr}.game-side{border-left:0;border-top:1px solid var(--line);padding:19px 16px}.game-main{padding:15px 12px}.game-stat{padding:9px 8px}.game-stat strong{font-size:22px}.game-stat span{font-size:10px}.memory-board{gap:6px}.memory-tile .memory-back{inset:4px}.memory-tile .memory-back span{width:25px;height:25px}.memory-tile .memory-back span b{font-size:12px}.star-board{gap:6px;padding:10px}.star-cell{aspect-ratio:1.1}.arcade-console-head{padding:15px 12px}.game-main .game-buttons{margin-top:0}.achievement-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}.arcade-achievements{padding:17px 12px}.achievement-head h3{font-size:27px}.achievement-badge{padding:10px 6px}.music-dock{right:10px;bottom:max(10px,env(safe-area-inset-bottom));width:min(245px,calc(100vw - 20px))}.music-bar{padding:8px;gap:7px}.music-bar .music-play{width:35px;height:35px}.music-track-info strong{font-size:13px}.music-expand{width:29px;height:29px}}
+@media(max-width:380px){.arcade-metric span{font-size:10px}.arcade-card-copy strong{font-size:19px}.arcade-card-copy .game-desc{font-size:10px}.game-setup label{min-width:110px}.music-dock{width:218px}.music-track-info strong{font-size:12px}}
+
 </style>
 </head>
 <body>
@@ -518,7 +664,7 @@ body{background:#101113}
   <div class="wrap header-inner">
     <a href="#top" class="wordmark" aria-label="THE NEXT CHAPTER 回到首頁"><span class="mark" aria-hidden="true"></span><span class="brand">THE NEXT CHAPTER<small>THE SEASONAL JOURNAL</small></span></a>
     <nav aria-label="主要導覽">
-      <a href="#seasons">四季特刊</a><a href="#gallery">影像故事</a><a href="#reflection">年度回顧</a><a href="#outlook">新年展望</a><a href="#studio">祝福工坊</a><a href="#guestbook">留言板</a>
+      <a href="#seasons">四季特刊</a><a href="#gallery">影像故事</a><a href="#playroom">遊戲藝廊</a><a href="#reflection">年度回顧</a><a href="#outlook">新年展望</a><a href="#studio">祝福工坊</a><a href="#guestbook">留言板</a>
     </nav>
     <button type="button" class="nav-share" data-share>分享祝福 <span aria-hidden="true">↗</span></button>
   </div>
@@ -534,7 +680,7 @@ body{background:#101113}
         <h1 id="hero-title"><span id="edition-title">New beginnings.</span><em id="edition-title-em">Hello, 2027.</em></h1>
         <p class="hero-caption" id="edition-caption">願所有過往皆為序章。</p>
         <p class="desc" id="edition-description">在時間的交界，向走過的歲月致意，也向即將展開的每一個可能，真誠地說一聲你好。</p>
-        <div class="hero-actions"><a class="btn btn-primary" href="#gallery">走進影像故事 <span aria-hidden="true">↗</span></a><a class="btn" href="#seasons">探索四季主題 <span aria-hidden="true">↗</span></a><a class="btn" href="#studio">製作賀卡</a></div>
+        <div class="hero-actions"><a class="btn btn-primary" href="#gallery">走進影像故事 <span aria-hidden="true">↗</span></a><a class="btn" href="#seasons">探索四季主題 <span aria-hidden="true">↗</span></a><a class="btn" href="#playroom">進入遊戲藝廊</a></div><button type="button" class="music-hero-link" id="music-hero">♫ 聆聽原創古典配樂</button>
       </div>
       <figure class="cover-panel">
         <div class="cover-photo"><img src="assets/gallery/portrait-wolf.jpg" width="516" height="640" alt="BO-CHEN YEH 的公開貼文：人物與狼的暗色肖像" fetchpriority="high"></div>
@@ -624,6 +770,52 @@ body{background:#101113}
       </div>
     </div>
   </dialog>
+
+
+  <!-- MODULE 10 | V2.1 Playhouse. Three independent game engines and a device-local achievement ledger. -->
+  <section class="section playroom" id="playroom" aria-labelledby="playroom-title">
+    <div class="wrap">
+      <div class="section-title"><div><p class="eyebrow">The immersive collection</p><h2 id="playroom-title">The <em>Playhouse.</em></h2></div><p class="section-lead">讓影像變成可遊玩的收藏。找回藏在照片裡的記憶、捕捉四季的星光，或拼回一幅完整風景。</p></div>
+      <div class="arcade-summary">
+        <article class="arcade-scoreboard"><h3>My exploration <em style="color:var(--gold-light)">passport.</em></h3><div class="arcade-metrics"><div class="arcade-metric"><strong id="arcade-points">0</strong><span>收藏積分</span></div><div class="arcade-metric"><strong id="arcade-rounds">0</strong><span>完成遊戲</span></div><div class="arcade-metric"><strong id="arcade-badges">0 / 7</strong><span>解鎖印記</span></div></div></article>
+        <article class="arcade-daily"><div><p class="eyebrow" style="margin:0 0 7px">Today's invitation</p><h3 id="daily-title">今日挑戰</h3><p id="daily-description">完成指定任務，收藏一次當日獎勵。</p></div><div class="daily-foot"><span class="daily-reward">+100 收藏積分</span><span id="daily-state" class="daily-state">尚未完成</span></div></article>
+      </div>
+      <div class="arcade-options" role="group" aria-label="選擇遊戲設施">
+        <button type="button" class="arcade-card" data-game="memory" aria-pressed="true"><span class="arcade-card-art"><span class="arcade-card-symbol"><span>◇</span></span></span><span class="arcade-card-copy"><strong>Memory Salon.</strong><span class="game-zh">影像記憶配對</span><span class="game-desc">翻開兩張照片，找出相同影像。以更少回合收藏整套記憶。</span><span id="memory-card-best" class="game-best">尚無最佳紀錄</span></span></button>
+        <button type="button" class="arcade-card" data-game="stars" aria-pressed="false"><span class="arcade-card-art"><span class="arcade-card-symbol"><span>✦</span></span></span><span class="arcade-card-copy"><strong>Starlight Hunt.</strong><span class="game-zh">四季拾光挑戰</span><span class="game-desc">限時捕捉星光；連續命中會增加分數，光芒將隨主題變化。</span><span id="stars-card-best" class="game-best">尚無最佳紀錄</span></span></button>
+        <button type="button" class="arcade-card" data-game="puzzle" aria-pressed="false"><span class="arcade-card-art"><span class="arcade-card-symbol"><span>▦</span></span></span><span class="arcade-card-copy"><strong>Picture Atelier.</strong><span class="game-zh">照片重組拼圖</span><span class="game-desc">移動影像碎片，重構山林、城市及建築的完整畫面。</span><span id="puzzle-card-best" class="game-best">尚無最佳紀錄</span></span></button>
+      </div>
+      <div class="arcade-console" id="arcade-console" aria-labelledby="arcade-console-title">
+        <div class="arcade-console-head"><div class="console-title"><div><strong id="arcade-console-title">Memory Salon.</strong><small id="arcade-console-subtitle">影像記憶配對 · 你的記憶收藏室</small></div></div><span class="console-live">個人遊戲工作室</span></div>
+        <section id="game-memory" class="game-layout" aria-label="影像記憶配對">
+          <div class="game-main">
+            <div class="game-stats"><div class="game-stat"><span>已配對</span><strong id="mem-pairs" class="accent">0 / 6</strong></div><div class="game-stat"><span>翻牌回合</span><strong id="mem-moves">0</strong></div><div class="game-stat"><span>時間</span><strong id="mem-time">00:00</strong></div></div>
+            <div id="memory-board" class="memory-board" role="group" aria-label="記憶配對卡片" data-ready="false"></div>
+            <p class="game-status" id="mem-status" role="status">選擇難度並開始遊戲。</p>
+            <div class="game-buttons" style="margin-top:0"><button type="button" class="arcade-btn start" id="mem-start">開始配對</button><button type="button" class="arcade-btn" id="mem-pause" disabled>暫停</button></div>
+          </div>
+          <aside class="game-side"><h4>Collect the memory.</h4><p>以你的七張個人影像為素材，從視覺記憶中認出每一組照片。</p><div class="game-setup"><label>難度<select class="game-select" id="mem-level"><option value="4">入門 · 4 對／8 張</option><option value="6" selected>標準 · 6 對／12 張</option><option value="7">大師 · 7 對／14 張</option></select></label></div><ol class="game-rules"><li>點選兩張未翻開的卡片。</li><li>相同影像配對成功；不同影像會自動蓋牌。</li><li>配完所有照片即完成，最少回合優先列為最佳紀錄。</li></ol><p id="mem-best">此難度尚無最佳紀錄。</p><p class="game-start-hint">可使用 Tab 與 Enter 鍵操作，切換其他遊戲時會暫停。</p></aside>
+        </section>
+        <section id="game-stars" class="game-layout" aria-label="四季拾光挑戰" hidden>
+          <div class="game-main"><div class="game-stats"><div class="game-stat"><span>剩餘時間</span><strong id="stars-time" class="accent">30.0s</strong></div><div class="game-stat"><span>本局積分</span><strong id="stars-score">0</strong></div><div class="game-stat"><span>連續命中</span><strong id="stars-combo">0</strong></div></div>
+            <div class="star-timer-track" aria-hidden="true"><span id="stars-progress"></span></div>
+            <div id="star-board" class="star-board" role="group" aria-label="星光捕捉遊戲區"></div>
+            <div class="star-substats"><span>命中 <b id="stars-hits">0</b></span><span>失誤 <b id="stars-misses">0</b></span><span>最佳連擊 <b id="stars-maxcombo">0</b></span></div>
+            <p class="game-status" id="stars-status" role="status">開始後，點擊亮起的星光或季節符號。</p><div class="game-buttons" style="margin-top:0"><button type="button" class="arcade-btn start" id="stars-start">開始拾光</button><button type="button" class="arcade-btn" id="stars-pause" disabled>暫停</button></div>
+          </div>
+          <aside class="game-side"><h4>Catch the light.</h4><p>每個節慶都有自己的一束光。隨目前網站主題改換遊戲背景與亮起的符號。</p><div class="game-setup"><label>難度<select class="game-select" id="stars-level"><option value="easy">悠閒 · 1.8 秒</option><option value="normal" selected>標準 · 1.25 秒</option><option value="hard">迅速 · 0.85 秒</option></select></label></div><ol class="game-rules"><li>每場 30 秒；點擊發光格獲得 10 分。</li><li>連續命中可逐步增加獎勵，失誤或錯過會歸零連擊。</li><li>隨節慶切換背景，挑戰自己的最佳分數。</li></ol><p id="stars-best">此難度尚無最佳紀錄。</p><p class="game-start-hint">不需快速連按同一格；發光目標每次會重新選擇。</p></aside>
+        </section>
+        <section id="game-puzzle" class="game-layout" aria-label="照片重組拼圖" hidden>
+          <div class="game-main"><div class="game-stats"><div class="game-stat"><span>完成比例</span><strong id="puz-progress" class="accent">0 / 8</strong></div><div class="game-stat"><span>移動步數</span><strong id="puz-moves">0</strong></div><div class="game-stat"><span>時間</span><strong id="puz-time">00:00</strong></div></div>
+            <div class="puzzle-board" id="puzzle-board" role="group" aria-label="滑動拼圖，使用方向鍵或選擇空格旁的圖塊" tabindex="0" data-numbers="true"></div>
+            <p id="puz-status" class="game-status" role="status">選擇圖像與難度，開始重組風景。</p><div class="game-buttons" style="margin-top:0"><button type="button" class="arcade-btn start" id="puz-start">開始拼圖</button><button type="button" class="arcade-btn" id="puz-pause" disabled>暫停</button></div>
+          </div>
+          <aside class="game-side"><h4>Piece by piece.</h4><p>把建築線條、山徑或城市暖光一片片放回原位。</p><div class="game-setup"><label>照片<select class="game-select" id="puz-photo"></select></label><label>難度<select class="game-select" id="puz-level"><option value="3" selected>經典 · 3 × 3</option><option value="4">挑戰 · 4 × 4</option></select></label></div><label class="puzzle-toggle"><input id="puz-numbers" type="checkbox" checked> 顯示圖塊編號提示</label><div class="puzzle-preview"><img id="puz-preview" alt="拼圖原始照片" src="assets/gallery/forest-road.jpg"><span>完整影像參考</span></div><ol class="game-rules"><li>點擊與空格相鄰的圖塊，將它滑入空格。</li><li>使圖塊由左至右、由上至下復原。</li><li>空格位於右下角即完成；每題都是可解排列。</li></ol><p id="puz-best">此圖像及難度尚無最佳紀錄。</p></aside>
+        </section>
+      </div>
+      <div class="arcade-achievements"><div class="achievement-head"><div><p class="eyebrow" style="margin:0 0 4px">Personal collection</p><h3>Collected <em style="color:var(--gold-light)">moments.</em></h3></div><p>從遊戲、故事與季節探索中解鎖七枚印記。</p></div><div id="achievement-grid" class="achievement-grid" aria-label="探索成就"></div><div class="arcade-record-footer"><p class="arcade-local-note">積分、最佳成績與印記僅保存在目前瀏覽器，不是公共排行榜、金錢或可兌換獎品。每一天的指定挑戰可額外領取一次積分。</p><button type="button" class="arcade-btn" id="arcade-reset">清除本機遊戲紀錄</button></div></div>
+    </div>
+  </section>
 
   <!-- MODULE 02 | Year in review: append milestones, gallery or personal stories -->
   <section class="section reflection" id="reflection" aria-labelledby="reflection-title">
@@ -807,6 +999,14 @@ body{background:#101113}
 
 </main>
 <footer class="footer"><div class="wrap footer-inner"><span>© 2026–2027 BO-CHEN YEH</span><div class="footer-social"><a href="https://www.instagram.com/yehbochen/" target="_blank" rel="noopener noreferrer">Instagram @yehbochen ↗</a><a href="#top">Back to top ↑</a></div></div></footer>
+
+<!-- MODULE 11 | Original classical-style background soundtrack, explicitly opt-in. -->
+<aside class="music-dock" id="music-dock" aria-label="古典配樂播放器" data-playing="false">
+  <audio id="music-audio" src="assets/audio/nocturne-new-beginnings.mp3" preload="metadata" loop></audio>
+  <div class="music-bar"><button type="button" class="music-play" id="music-play" aria-label="播放古典配樂">▶</button><div class="music-track-info"><strong>Nocturne of New Beginnings</strong><small id="music-caption">原創古典風配樂 · 已暫停</small></div><span class="music-eq" aria-hidden="true"><i></i><i></i><i></i></span><button type="button" class="music-expand" id="music-expand" aria-label="展開音樂控制" aria-expanded="false" aria-controls="music-details">⌃</button></div>
+  <div class="music-details" id="music-details" hidden><div class="music-progress"><span id="music-now">0:00</span><input type="range" id="music-seek" min="0" max="1000" value="0" aria-label="音樂播放進度"><span id="music-duration">0:38</span></div><div class="music-volume"><button type="button" class="music-mute" id="music-mute" aria-pressed="false">音量</button><input type="range" id="music-volume" min="0" max="100" value="36" aria-label="背景音樂音量"><span id="music-vol-text">36%</span></div><p class="music-status" id="music-status" role="status">原創鋼琴、弦樂室內樂 · 38 秒循環背景配樂。由你決定何時播放。</p></div>
+</aside>
+
 <div id="toast" role="status" hidden></div>
 <script>
 (() => {
@@ -1431,6 +1631,294 @@ body{background:#101113}
   if("IntersectionObserver" in window){new IntersectionObserver(entries=>{if(!entries[0].isIntersecting)pauseStory();},{threshold:0}).observe(storyExperience);}
 
   setupGuestbook();updateImageMotion();
+
+
+  // V2.1 | Isolated Playhouse runtime. All game modes share a local ledger, but never a public score.
+  (() => {
+    const $=byId, modes=["memory","stars","puzzle"];
+    const modeTitles={memory:["Memory Salon.","影像記憶配對 · 記憶收藏室"],stars:["Starlight Hunt.","四季拾光挑戰 · 限時光影設施"],puzzle:["Picture Atelier.","照片重組拼圖 · 影像修復室"]};
+    const freshLedger=()=>({points:0,rounds:0,wins:{memory:0,stars:0,puzzle:0},best:{memory:{},stars:{},puzzle:{}},editions:[],stories:[],daily:{}});
+    let ledger=loadLocal("arcade.v21",freshLedger());
+    if(!ledger||typeof ledger!=="object"||Array.isArray(ledger))ledger=freshLedger();
+    const defaults=freshLedger();
+    ledger={...defaults,...ledger,wins:{...defaults.wins,...(ledger.wins||{})},best:{...defaults.best,...(ledger.best||{})},editions:Array.isArray(ledger.editions)?ledger.editions:[],stories:Array.isArray(ledger.stories)?ledger.stories:[],daily:ledger.daily&&typeof ledger.daily==="object"?ledger.daily:{}};
+    ledger.points=Math.max(0,Number(ledger.points)||0);ledger.rounds=Math.max(0,Number(ledger.rounds)||0);
+    for(const mode of modes)if(!ledger.best[mode]||typeof ledger.best[mode]!=="object")ledger.best[mode]={};
+    const shuffle=items=>{const a=items.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;};
+    const mmss=ms=>{const n=Math.floor(Math.max(0,ms)/1000);return String(Math.floor(n/60)).padStart(2,"0")+":"+String(n%60).padStart(2,"0");};
+    const saved=()=>saveLocal("arcade.v21",ledger);
+    function taipeiDateKey(){const p=new Intl.DateTimeFormat("en-US",{timeZone:"Asia/Taipei",year:"numeric",month:"2-digit",day:"2-digit"}).formatToParts(new Date());return ["year","month","day"].map(k=>p.find(x=>x.type===k).value).join("-");}
+    const missions=[
+      {mode:"memory",title:"記憶之門",description:"完成任意難度的影像記憶配對。",passes:r=>r.game==="memory"},
+      {mode:"stars",title:"拾起微光",description:"在一局拾光挑戰中取得至少 80 分。",passes:r=>r.game==="stars"&&r.detail.score>=80},
+      {mode:"puzzle",title:"重構一幅風景",description:"完成一局任意尺寸的照片拼圖。",passes:r=>r.game==="puzzle"}
+    ];
+    function currentMission(){const key=taipeiDateKey();return {key,mission:missions[Math.floor(Date.parse(key+"T00:00:00Z")/86400000)%missions.length]};}
+    const badges=[
+      {id:"first",symbol:"✦",title:"初次探索",desc:"完成一場遊戲",earned:()=>ledger.rounds>=1},
+      {id:"memory",symbol:"◇",title:"記憶收藏家",desc:"完成記憶配對",earned:()=>ledger.wins.memory>0},
+      {id:"stars",symbol:"✧",title:"星光捕手",desc:"拾光單局 100 分",earned:()=>Object.values(ledger.best.stars).some(r=>r.score>=100)},
+      {id:"puzzle",symbol:"▦",title:"影像重構師",desc:"完成照片拼圖",earned:()=>ledger.wins.puzzle>0},
+      {id:"seasons",symbol:"☼",title:"四季漫遊者",desc:"親自切換 5 種主題",earned:()=>new Set(ledger.editions).size>=5},
+      {id:"stories",symbol:"❖",title:"故事閱讀者",desc:"探索全部 7 篇故事",earned:()=>new Set(ledger.stories).size>=photoData.length},
+      {id:"all",symbol:"✺",title:"全場探索家",desc:"完成三種遊戲",earned:()=>modes.every(m=>ledger.wins[m]>0)}
+    ];
+    function renderLedger(){
+      $("arcade-points").textContent=ledger.points.toLocaleString("zh-TW");
+      $("arcade-rounds").textContent=ledger.rounds.toLocaleString("zh-TW");
+      $("arcade-badges").textContent=badges.filter(b=>b.earned()).length+" / "+badges.length;
+      const {key,mission}=currentMission();
+      $("daily-title").textContent=mission.title;$("daily-description").textContent=mission.description;
+      $("daily-state").textContent=ledger.daily[key]?"✓ 今日已完成":"尚未完成";
+      $("achievement-grid").replaceChildren(...badges.map(b=>{
+        const el=makeStoryElement("div","achievement-badge"+(b.earned()?" earned":""));
+        el.setAttribute("aria-label",b.title+"，"+(b.earned()?"已解鎖":"尚未解鎖")+"，"+b.desc);
+        el.append(makeStoryElement("div","achievement-symbol",b.symbol),makeStoryElement("strong",null,b.title),makeStoryElement("span",null,b.earned()?"已解鎖 · "+b.desc:b.desc));return el;
+      }));
+      renderBest();
+    }
+    function betterTime(record,next){return !record||next.moves<record.moves||(next.moves===record.moves&&next.ms<record.ms);}
+    function recordRound(game,points,detail){
+      const before=badges.filter(b=>b.earned()).map(b=>b.id);
+      ledger.rounds++;ledger.wins[game]=(Number(ledger.wins[game])||0)+1;
+      let record=false;
+      if(game==="memory"||game==="puzzle"){
+        const k=detail.key;if(betterTime(ledger.best[game][k],detail)){ledger.best[game][k]=detail;record=true;}
+      }else if(!ledger.best.stars[detail.level]||detail.score>ledger.best.stars[detail.level].score){
+        ledger.best.stars[detail.level]=detail;record=true;
+      }
+      const {key,mission}=currentMission();let bonus=0;
+      if(!ledger.daily[key]&&mission.passes({game,detail})){bonus=100;ledger.daily[key]=true;}
+      ledger.points+=points+bonus;
+      const newBadges=badges.filter(b=>b.earned()&&!before.includes(b.id)).map(b=>b.title);
+      const stored=saved();renderLedger();
+      if(newBadges.length)notify("解鎖印記："+newBadges.join("、"));
+      return "獲得 "+points+" 積分"+(bonus?"，今日任務 +100":"")+(record?" · 新最佳紀錄！":"")+(stored?"":"（本次瀏覽有效）");
+    }
+    function recordEdition(id){if(id&&!ledger.editions.includes(id)){ledger.editions.push(id);saved();renderLedger();}}
+    function recordStory(){const id=photoData[storyOrder[storyPosition]]?.name;if(id&&!ledger.stories.includes(id)){ledger.stories.push(id);saved();renderLedger();}}
+    function renderBest(){
+      const mb=ledger.best.memory[$("mem-level").value];
+      $("mem-best").textContent=mb?"最佳紀錄："+mb.moves+" 回合 · "+mmss(mb.ms):"此難度尚無最佳紀錄。";
+      const memKeys=Object.keys(ledger.best.memory).filter(k=>ledger.best.memory[k]&&typeof ledger.best.memory[k].moves==="number");
+      $("memory-card-best").textContent=memKeys.length?"已收藏 "+memKeys.length+" 種難度紀錄":"尚無最佳紀錄";
+      const sb=ledger.best.stars[$("stars-level").value];$("stars-best").textContent=sb?"最佳紀錄："+sb.score+" 分 · "+sb.hits+" 次命中":"此難度尚無最佳紀錄。";
+      const scores=Object.values(ledger.best.stars).map(x=>Number(x.score)||0);
+      $("stars-card-best").textContent=scores.length?"最高收藏 · "+Math.max(...scores)+" 分":"尚無最佳紀錄";
+      const pk=$("puz-photo").value+"-"+$("puz-level").value,pb=ledger.best.puzzle[pk];
+      $("puz-best").textContent=pb?"最佳紀錄："+pb.moves+" 步 · "+mmss(pb.ms):"此圖像及難度尚無最佳紀錄。";
+      $("puzzle-card-best").textContent=Object.keys(ledger.best.puzzle).length?"已完成 "+Object.keys(ledger.best.puzzle).length+" 種圖像難度":"尚無最佳紀錄";
+    }
+    let active="memory",lastFrame=performance.now();
+    const mem={phase:"idle",pairs:6,deck:[],matched:new Set(),first:null,second:null,moves:0,elapsed:0,lock:false,timeout:0};
+    const stars={phase:"idle",level:"normal",elapsed:0,score:0,hits:0,misses:0,combo:0,maxCombo:0,target:-1,nextAt:0,flash:-1,flashType:"",flashUntil:0};
+    const puz={phase:"idle",n:3,photo:null,tiles:[],moves:0,elapsed:0};
+    const states={memory:mem,stars,puzzle:puz};
+    const phaseButtons={memory:["mem-start","mem-pause","開始配對"],stars:["stars-start","stars-pause","開始拾光"],puzzle:["puz-start","puz-pause","開始拼圖"]};
+    function updatePhase(game){const s=states[game],[start,pause,initial]=phaseButtons[game];$(start).textContent=s.phase==="idle"?initial:s.phase==="finished"?"再玩一局":"重新開始";$(pause).disabled=s.phase==="idle"||s.phase==="finished";$(pause).textContent=s.phase==="paused"?"繼續":"暫停";}
+    function restartClock(){lastFrame=performance.now();}
+    // 1. Memory Salon — all photographs remain original, paired by their stable ids.
+    function resetMemory(run){
+      if(mem.timeout)clearTimeout(mem.timeout);
+      const pairs=Number($("mem-level").value);mem.phase=run?"running":"idle";mem.pairs=pairs;mem.deck=shuffle(shuffle(photoData.map((_,i)=>i)).slice(0,pairs).flatMap(i=>[i,i]));
+      mem.matched=new Set();mem.first=null;mem.second=null;mem.moves=0;mem.elapsed=0;mem.lock=false;mem.timeout=0;
+      $("memory-board").dataset.ready=String(run);
+      $("memory-board").replaceChildren(...mem.deck.map((i,pos)=>{
+        const p=photoData[i],b=makeStoryElement("button","memory-tile");b.type="button";b.dataset.memPosition=pos;
+        const back=makeStoryElement("span","memory-back"),mark=makeStoryElement("span"),word=makeStoryElement("b",null,"B");mark.append(word);back.append(mark);
+        const face=makeStoryElement("img","memory-face");face.src=photoPath(p);face.alt="";face.decoding="async";b.append(back,face);
+        b.addEventListener("click",()=>flipMemory(pos));return b;
+      }));
+      $("mem-status").textContent=run?"翻開第一張卡片，找出它的另一半。":"選擇難度並開始遊戲。";
+      refreshMemory();updatePhase("memory");renderBest();restartClock();
+    }
+    function refreshMemory(){
+      $("mem-pairs").textContent=(mem.matched.size/2)+" / "+mem.pairs;$("mem-moves").textContent=mem.moves;$("mem-time").textContent=mmss(mem.elapsed);
+      $("memory-board").querySelectorAll(".memory-tile").forEach((b,i)=>{
+        const matched=mem.matched.has(i),shown=matched||mem.first===i||mem.second===i;
+        b.classList.toggle("matched",matched);b.classList.toggle("revealed",!matched&&shown);
+        b.disabled=mem.phase!=="running"||matched;
+        b.setAttribute("aria-label","第 "+(i+1)+" 張卡片，"+(matched?"已配對："+photoData[mem.deck[i]].zh:shown?"已翻開："+photoData[mem.deck[i]].zh:"未翻開"));
+      });
+    }
+    function flipMemory(pos){
+      if(mem.phase!=="running"||mem.lock||mem.matched.has(pos)||mem.first===pos)return;
+      if(mem.first===null){mem.first=pos;$("mem-status").textContent="找到同一張影像，翻開第二張。";refreshMemory();return;}
+      mem.second=pos;mem.moves++;
+      if(mem.deck[mem.first]===mem.deck[pos]){
+        mem.matched.add(mem.first);mem.matched.add(pos);mem.first=null;mem.second=null;
+        if(mem.matched.size===mem.deck.length){
+          mem.phase="finished";const points=mem.pairs*30+Math.max(0,(mem.pairs*3-mem.moves)*3);
+          $("mem-status").textContent="配對完成！ "+recordRound("memory",points,{key:String(mem.pairs),moves:mem.moves,ms:Math.round(mem.elapsed)});updatePhase("memory");
+        }else $("mem-status").textContent="配對成功！再找出下一組記憶。";
+        refreshMemory();
+      }else{
+        mem.lock=true;$("mem-status").textContent="不同影像，記住位置再試一次。";refreshMemory();
+        mem.timeout=setTimeout(()=>{mem.first=null;mem.second=null;mem.lock=false;mem.timeout=0;if(mem.phase==="running"){$("mem-status").textContent="準備下一次翻牌。";refreshMemory();}},800);
+      }
+    }
+    function pauseMemory(){if(mem.timeout)clearTimeout(mem.timeout);mem.timeout=0;mem.first=null;mem.second=null;mem.lock=false;mem.phase="paused";$("mem-status").textContent="已暫停，繼續時重新翻牌。";refreshMemory();updatePhase("memory");}
+    // 2. Starlight Hunt — one active target, a 30-second timer, explicit hit/miss/combo.
+    const starSpeed={easy:1800,normal:1250,hard:850};
+    const starSymbol={christmas:"❄","new-year":"✦",lunar:"◇","mid-autumn":"☾",halloween:"✧",spring:"✿",summer:"☼",autumn:"❖",winter:"❄"};
+    const starDuration=30000;
+    function initStarBoard(){
+      $("star-board").replaceChildren(...Array.from({length:16},(_,i)=>{
+        const b=makeStoryElement("button","star-cell");b.type="button";b.dataset.starIndex=i;b.append(makeStoryElement("span","star-glyph dim","·"));b.addEventListener("click",()=>hitStar(i));return b;
+      }));renderStars(true);
+    }
+    function resetStars(run){
+      Object.assign(stars,{phase:run?"running":"idle",level:$("stars-level").value,elapsed:0,score:0,hits:0,misses:0,combo:0,maxCombo:0,target:-1,nextAt:0,flash:-1,flashType:"",flashUntil:0});
+      if(run){chooseStar();$("stars-status").textContent="遊戲進行中：捕捉亮起的四季符號！";}else $("stars-status").textContent="開始後，點擊亮起的星光或季節符號。";
+      renderStars(true);updatePhase("stars");renderBest();restartClock();
+    }
+    function chooseStar(){const prev=stars.target;let index=Math.floor(Math.random()*16);if(index===prev)index=(index+1+Math.floor(Math.random()*15))%16;stars.target=index;stars.nextAt=stars.elapsed+starSpeed[stars.level];}
+    function renderStars(board){
+      $("stars-time").textContent=(Math.max(0,starDuration-stars.elapsed)/1000).toFixed(1)+"s";$("stars-score").textContent=stars.score;$("stars-combo").textContent=stars.combo;
+      $("stars-hits").textContent=stars.hits;$("stars-misses").textContent=stars.misses;$("stars-maxcombo").textContent=stars.maxCombo;
+      $("stars-progress").style.width=(Math.max(0,starDuration-stars.elapsed)/starDuration*100)+"%";
+      if(board)$("star-board").querySelectorAll(".star-cell").forEach((b,i)=>{
+        const live=stars.phase==="running"&&i===stars.target;
+        b.classList.toggle("active",live);b.classList.toggle("hit",stars.phase==="running"&&stars.flash===i&&stars.flashType==="hit"&&stars.elapsed<stars.flashUntil);b.classList.toggle("miss",stars.phase==="running"&&stars.flash===i&&stars.flashType==="miss"&&stars.elapsed<stars.flashUntil);
+        b.disabled=stars.phase!=="running";const glyph=b.firstElementChild;glyph.textContent=live?(starSymbol[currentEdition]||"✦"):"·";glyph.classList.toggle("dim",!live);
+        b.setAttribute("aria-label","第 "+(i+1)+" 格："+(live?"發光目標":"尚未亮起"));
+      });
+    }
+    function hitStar(i){
+      if(stars.phase!=="running")return;
+      if(i===stars.target){
+        stars.hits++;stars.combo++;stars.maxCombo=Math.max(stars.maxCombo,stars.combo);stars.score+=10+2*Math.min(5,stars.combo-1);
+        stars.flash=i;stars.flashType="hit";stars.flashUntil=stars.elapsed+160;chooseStar();
+      }else{stars.misses++;stars.combo=0;stars.flash=i;stars.flashType="miss";stars.flashUntil=stars.elapsed+200;}
+      renderStars(true);
+    }
+    function finishStars(){stars.phase="finished";stars.elapsed=starDuration;stars.target=-1;const points=20+Math.floor(stars.score/2);$("stars-status").textContent="挑戰完成！本局 "+stars.score+" 分 · "+recordRound("stars",points,{level:stars.level,score:stars.score,hits:stars.hits,maxCombo:stars.maxCombo});renderStars(true);updatePhase("stars");}
+    function pauseStars(){stars.phase="paused";$("stars-status").textContent="已暫停，點擊繼續恢復剩餘時間。";renderStars(true);updatePhase("stars");}
+    // 3. Picture Atelier — legal blank moves guarantee every randomly generated board is solvable.
+    const puzzlePhotos=photoData.filter(p=>p.cat!=="portrait");
+    function neighbours(pos,n){const list=[];if(pos%n)list.push(pos-1);if(pos%n<n-1)list.push(pos+1);if(pos>=n)list.push(pos-n);if(pos<n*(n-1))list.push(pos+n);return list;}
+    function solvedTiles(n){return Array.from({length:n*n},(_,i)=>i===n*n-1?-1:i);}
+    function puzzleSolved(tiles){return tiles.every((v,i)=>v===(i===tiles.length-1?-1:i));}
+    function shufflePuzzle(n){
+      let tiles=solvedTiles(n),blank=tiles.length-1,prev=-1;
+      const steps=n===3?38:82;
+      for(let i=0;i<steps;i++){const candidates=neighbours(blank,n).filter(j=>j!==prev);const j=candidates[Math.floor(Math.random()*candidates.length)];[tiles[blank],tiles[j]]=[tiles[j],tiles[blank]];prev=blank;blank=j;}
+      if(puzzleSolved(tiles)){const j=neighbours(blank,n)[0];[tiles[blank],tiles[j]]=[tiles[j],tiles[blank]];}return tiles;
+    }
+    function resetPuzzle(run){
+      puz.n=Number($("puz-level").value);puz.photo=puzzlePhotos.find(p=>p.name===$("puz-photo").value)||puzzlePhotos[0];puz.tiles=shufflePuzzle(puz.n);puz.phase=run?"running":"idle";puz.moves=0;puz.elapsed=0;
+      $("puz-preview").src=photoPath(puz.photo);$("puz-preview").alt=puz.photo.alt;
+      $("puzzle-board").style.setProperty("--puzzle-n",puz.n);
+      $("puzzle-board").replaceChildren(...puz.tiles.map((_,i)=>{const b=makeStoryElement("button","puzzle-tile");b.type="button";b.dataset.puzzleIndex=i;b.append(makeStoryElement("span","tile-num"));b.addEventListener("click",()=>movePuzzle(i));return b;}));
+      $("puz-status").textContent=run?"點擊空格相鄰的圖塊，或使用方向鍵移動空格。":"選擇圖像與難度，開始重組風景。";
+      renderPuzzle(true);updatePhase("puzzle");renderBest();restartClock();
+    }
+    function renderPuzzle(board){
+      const correct=puz.tiles.filter((v,i)=>v===i&&i<puz.tiles.length-1).length;
+      $("puz-progress").textContent=correct+" / "+(puz.tiles.length-1);$("puz-moves").textContent=puz.moves;$("puz-time").textContent=mmss(puz.elapsed);
+      if(!board)return;
+      const blank=puz.tiles.indexOf(-1),around=neighbours(blank,puz.n);
+      $("puzzle-board").querySelectorAll(".puzzle-tile").forEach((b,i)=>{
+        const v=puz.tiles[i],isBlank=v===-1,move=around.includes(i)&&!isBlank;
+        b.classList.toggle("blank",isBlank);b.classList.toggle("movable",move&&puz.phase==="running");
+        b.disabled=puz.phase!=="running"||isBlank;
+        b.firstElementChild.textContent=isBlank?"":String(v+1);
+        b.style.backgroundImage=isBlank?"none":'url("'+photoPath(puz.photo)+'")';
+        b.style.backgroundSize=(puz.n*100)+"% "+(puz.n*100)+"%";
+        b.style.backgroundPosition=isBlank?"center":((v%puz.n)/(puz.n-1)*100)+"% "+(Math.floor(v/puz.n)/(puz.n-1)*100)+"%";
+        b.setAttribute("aria-label",isBlank?"空白格":("圖塊 "+(v+1)+(move?"，可移動":"")));
+      });
+    }
+    function movePuzzle(pos){
+      if(puz.phase!=="running")return;const blank=puz.tiles.indexOf(-1);
+      if(!neighbours(blank,puz.n).includes(pos)){$("puz-status").textContent="只有緊鄰空格的圖塊可以移動。";return;}
+      [puz.tiles[blank],puz.tiles[pos]]=[puz.tiles[pos],puz.tiles[blank]];puz.moves++;
+      if(puzzleSolved(puz.tiles)){puz.phase="finished";const points=(puz.n===3?140:260)+Math.max(0,(puz.n===3?65:130)-puz.moves);$("puz-status").textContent="拼圖完成！ "+recordRound("puzzle",points,{key:puz.photo.name+"-"+puz.n,moves:puz.moves,ms:Math.round(puz.elapsed),n:puz.n});updatePhase("puzzle");}
+      else $("puz-status").textContent="繼續還原影像，使空白格最後位於右下角。";
+      renderPuzzle(true);
+    }
+    function pausePuzzle(){puz.phase="paused";$("puz-status").textContent="已暫停，繼續後可移動圖塊。";renderPuzzle(true);updatePhase("puzzle");}
+    // Shared pausing and timing; no game drains its timer in an inactive tab or section.
+    function pauseActive(){const s=states[active];if(s.phase!=="running")return;if(active==="memory")pauseMemory();else if(active==="stars")pauseStars();else pausePuzzle();}
+    function selectGame(game,scroll=true){if(!modes.includes(game))return;if(active!==game)pauseActive();active=game;
+      modes.forEach(m=>$("game-"+m).hidden=m!==game);
+      document.querySelectorAll("[data-game]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.game===game)));
+      $("arcade-console-title").textContent=modeTitles[game][0];$("arcade-console-subtitle").textContent=modeTitles[game][1];
+      restartClock();
+      if(scroll)$("arcade-console").scrollIntoView({behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"instant":"smooth",block:"start"});
+    }
+    function togglePause(game){
+      const s=states[game];if(s.phase==="running"){if(game==="memory")pauseMemory();else if(game==="stars")pauseStars();else pausePuzzle();}
+      else if(s.phase==="paused"){s.phase="running";restartClock();if(game==="memory"){$("mem-status").textContent="遊戲已繼續。";refreshMemory();}else if(game==="stars"){$("stars-status").textContent="繼續捕捉星光。";renderStars(true);}else{$("puz-status").textContent="繼續重組影像。";renderPuzzle(true);}updatePhase(game);}
+    }
+    function runTick(){
+      const now=performance.now(),delta=Math.max(0,now-lastFrame);lastFrame=now;
+      const s=states[active];if(s.phase!=="running"||document.hidden)return;
+      s.elapsed+=delta;
+      if(active==="memory")$("mem-time").textContent=mmss(mem.elapsed);
+      else if(active==="puzzle")$("puz-time").textContent=mmss(puz.elapsed);
+      else{
+        if(stars.elapsed>=starDuration){finishStars();return;}
+        let changed=false;
+        if(stars.elapsed>=stars.nextAt){stars.misses++;stars.combo=0;chooseStar();changed=true;}
+        if(stars.flash!==-1&&stars.elapsed>=stars.flashUntil){stars.flash=-1;changed=true;}
+        renderStars(changed);
+      }
+    }
+    puzzlePhotos.forEach(p=>{const o=document.createElement("option");o.value=p.name;o.textContent=p.zh;$("puz-photo").append(o);});
+    $("mem-start").addEventListener("click",()=>resetMemory(true));$("mem-pause").addEventListener("click",()=>togglePause("memory"));$("mem-level").addEventListener("change",()=>resetMemory(false));
+    $("stars-start").addEventListener("click",()=>resetStars(true));$("stars-pause").addEventListener("click",()=>togglePause("stars"));$("stars-level").addEventListener("change",()=>resetStars(false));
+    $("puz-start").addEventListener("click",()=>resetPuzzle(true));$("puz-pause").addEventListener("click",()=>togglePause("puzzle"));$("puz-level").addEventListener("change",()=>resetPuzzle(false));$("puz-photo").addEventListener("change",()=>resetPuzzle(false));
+    $("puz-numbers").addEventListener("change",e=>$("puzzle-board").dataset.numbers=String(e.currentTarget.checked));
+    $("puzzle-board").addEventListener("keydown",e=>{
+      if(puz.phase!=="running"||!["ArrowLeft","ArrowRight","ArrowUp","ArrowDown"].includes(e.key))return;e.preventDefault();
+      const blank=puz.tiles.indexOf(-1),coord=e.key==="ArrowLeft"?blank-1:e.key==="ArrowRight"?blank+1:e.key==="ArrowUp"?blank-puz.n:blank+puz.n;
+      if(neighbours(blank,puz.n).includes(coord))movePuzzle(coord);
+    });
+    document.querySelectorAll("[data-game]").forEach(b=>b.addEventListener("click",()=>selectGame(b.dataset.game)));
+    resetMemory(false);initStarBoard();resetStars(false);resetPuzzle(false);selectGame("memory",false);renderLedger();
+    $("arcade-reset").addEventListener("click",()=>{if(!window.confirm("確定清除此瀏覽器的遊戲積分、最佳成績及探索印記？此操作不影響手札、照片按讚或留言。"))return;pauseActive();ledger=freshLedger();saved();resetMemory(false);resetStars(false);resetPuzzle(false);renderLedger();notify("已清除本機遊戲紀錄。");});
+    setInterval(runTick,80);
+    document.addEventListener("visibilitychange",()=>{if(document.hidden)pauseActive();else restartClock();});
+    if("IntersectionObserver" in window){new IntersectionObserver(entries=>{if(!entries[0].isIntersecting)pauseActive();},{threshold:0}).observe($("arcade-console"));}
+    // Exploration rewards are tied to genuine user navigation, not fabricated visitor activity.
+    $("season-deck").addEventListener("click",e=>{const button=e.target.closest("[data-edition]");if(button)recordEdition(button.dataset.edition);});
+    $("season-auto").addEventListener("click",()=>recordEdition(currentEdition));
+    $("story-index").addEventListener("click",e=>{if(e.target.closest("[data-story-position]"))recordStory();});
+    ["story-prev","story-next","story-original","story-play"].forEach(id=>$(id).addEventListener("click",recordStory));
+    let storyVisible=false;if("IntersectionObserver" in window){new IntersectionObserver(entries=>{storyVisible=entries[0].isIntersecting;if(storyVisible)recordStory();},{threshold:.3}).observe($("story-stage"));}
+    if("MutationObserver" in window)new MutationObserver(()=>{if(storyVisible)recordStory();}).observe($("story-count"),{childList:true,subtree:true});
+    setInterval(()=>{const {key,mission}=currentMission();$("daily-title").textContent=mission.title;$("daily-description").textContent=mission.description;$("daily-state").textContent=ledger.daily[key]?"✓ 今日已完成":"尚未完成";},60000);
+  })();
+
+  // V2.1 | Sound Atelier. Music begins only after a user gesture; volume is device-local.
+  (() => {
+    const $=byId,player=$("music-audio"),dock=$("music-dock"),play=$("music-play"),volume=$("music-volume"),seek=$("music-seek");
+    const t=ms=>{const n=Math.floor(Math.max(0,Number(ms)||0));return Math.floor(n/60)+":"+String(n%60).padStart(2,"0");};
+    const defaultVol=Number(loadLocal("musicVolumeV21",36));volume.value=Number.isFinite(defaultVol)?Math.min(100,Math.max(0,defaultVol)):36;player.volume=Number(volume.value)/100;
+    function updateControls(){
+      const playing=!player.paused&&!player.ended;dock.dataset.playing=String(playing);
+      play.textContent=playing?"Ⅱ":"▶";play.setAttribute("aria-label",playing?"暫停古典配樂":"播放古典配樂");
+      $("music-caption").textContent=playing?"原創古典風配樂 · 播放中":"原創古典風配樂 · 已暫停";
+      $("music-hero").textContent=playing?"Ⅱ 暫停古典配樂":"♫ 聆聽原創古典配樂";
+      $("music-mute").textContent=player.muted?"解除靜音":"靜音";$("music-mute").setAttribute("aria-pressed",String(player.muted));
+      $("music-vol-text").textContent=player.muted?"0%":Math.round(player.volume*100)+"%";
+    }
+    function updateTime(){const dur=Number.isFinite(player.duration)?player.duration:38;$("music-now").textContent=t(player.currentTime);$("music-duration").textContent=t(dur);if(!seek.matches(":active"))seek.value=dur?Math.round(player.currentTime/dur*1000):0;}
+    async function toggleSound(){
+      if(!player.paused){player.pause();return;}
+      try{await player.play();$("music-status").textContent="原創室內樂 · 38 秒循環播放，可隨時暫停。";}catch(_){$("music-status").textContent="目前無法播放音樂，請確認瀏覽器音訊設定後再按播放。";$("music-caption").textContent="暫時無法播放";$("music-details").hidden=false;$("music-expand").setAttribute("aria-expanded","true");$("music-expand").textContent="⌄";}
+    }
+    play.addEventListener("click",toggleSound);$("music-hero").addEventListener("click",toggleSound);
+    $("music-expand").addEventListener("click",()=>{const open=$("music-details").hidden;$("music-details").hidden=!open;$("music-expand").setAttribute("aria-expanded",String(open));$("music-expand").textContent=open?"⌄":"⌃";$("music-expand").setAttribute("aria-label",open?"收合音樂控制":"展開音樂控制");});
+    volume.addEventListener("input",()=>{player.volume=Number(volume.value)/100;player.muted=false;saveLocal("musicVolumeV21",Number(volume.value));updateControls();});
+    $("music-mute").addEventListener("click",()=>{player.muted=!player.muted;updateControls();});
+    seek.addEventListener("input",()=>{if(Number.isFinite(player.duration))player.currentTime=Number(seek.value)/1000*player.duration;updateTime();});
+    ["play","pause","ended","volumechange"].forEach(event=>player.addEventListener(event,updateControls));
+    ["timeupdate","loadedmetadata","durationchange"].forEach(event=>player.addEventListener(event,updateTime));
+    player.addEventListener("error",()=>{$("music-status").textContent="音樂檔案暫時無法載入。";$("music-caption").textContent="配樂暫時無法載入";});
+    updateControls();updateTime();
+  })();
 
   // Lightweight visual ambience — decorative only, paused when offscreen/hidden.
   const canvas = document.getElementById("ambient");

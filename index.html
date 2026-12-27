@@ -119,15 +119,119 @@ nav a:hover{color:var(--gold-light)}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
 @keyframes arrive{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
 @media(prefers-reduced-motion:no-preference){.hero-copy{animation:arrive .9s both}.hero-visual{animation:arrive 1.25s .12s both}}
+
+/* ===== V1.1 Interactive experience | journal, intentions, celebration and cards ===== */
+:root{--surface:#191a1b;--surface-deep:#121314;--soft:#dac7a4;--field:#111214}
+.top-progress{height:2px;position:fixed;top:0;left:0;width:0;z-index:20;background:linear-gradient(90deg,#826544,var(--gold-light));pointer-events:none}
+.section-kicker{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);margin:0 0 8px}
+.section-intro{font-size:14px;color:var(--muted);margin:12px 0 0;line-height:1.9;max-width:530px}
+.module-head{display:flex;align-items:end;justify-content:space-between;gap:30px;margin:0 0 30px}
+.module-head h3{font:400 clamp(30px,3.5vw,46px)/1.15 var(--serif);margin:0;letter-spacing:-.035em}
+.module-head h3 em{color:var(--gold-light);font-weight:400}
+.module-label{color:var(--gold);font-size:10px;letter-spacing:.17em;text-transform:uppercase}
+.interactive-section{margin-top:72px;padding-top:58px;border-top:1px solid var(--line)}
+.field-label{display:block;font-size:12px;font-weight:600;letter-spacing:.04em;color:var(--cream);margin-bottom:8px}
+.field{width:100%;padding:12px 14px;border:1px solid var(--line);border-radius:0;background:var(--field);color:var(--cream);font:inherit;font-size:14px;line-height:1.75;transition:border .2s}
+.field:focus{outline:2px solid #e7c58b;outline-offset:2px;border-color:var(--gold)}
+.field::placeholder{color:#938c80}
+textarea.field{resize:vertical;min-height:110px}
+.field-hint{font-size:11px;color:var(--muted);margin:8px 0 0;line-height:1.7}
+.control-actions{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:13px}
+.control-actions .btn{padding:10px 16px;letter-spacing:.05em}
+.small-status{font-size:12px;color:var(--gold-light);min-height:1.5em;margin:9px 0 0}
+.chapter-tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border:1px solid var(--line);margin-bottom:18px}
+.chapter-tab{padding:17px 18px;text-align:left;border:0;border-right:1px solid var(--line);background:#161719;color:var(--muted);position:relative;transition:background .2s,color .2s}
+.chapter-tab:last-child{border-right:0}
+.chapter-tab[aria-pressed="true"]{background:#c9ad7814;color:var(--gold-light)}
+.chapter-tab[aria-pressed="true"]:after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:var(--gold-light)}
+.chapter-tab:hover{background:#c9ad780c;color:var(--cream)}
+.chapter-tab strong{display:block;font:400 23px/1.3 var(--serif);color:inherit}
+.chapter-tab span{display:block;font-size:11px;margin-top:4px}
+.chapter-main{display:grid;grid-template-columns:.9fr 1.1fr;min-height:330px;border:1px solid var(--line)}
+.chapter-art{position:relative;min-height:330px;padding:35px;display:flex;flex-direction:column;justify-content:end;overflow:hidden;isolation:isolate;background:radial-gradient(ellipse at 75% 22%,#5a4730 0%,#27231d 25%,#151618 72%)}
+.chapter-art[data-chapter="1"]{background:radial-gradient(ellipse at 73% 20%,#514633 0%,#33312b 27%,#151618 72%)}
+.chapter-art[data-chapter="2"]{background:radial-gradient(ellipse at 73% 20%,#6e4a31 0%,#34251f 27%,#151618 72%)}
+.chapter-art[data-chapter="3"]{background:radial-gradient(ellipse at 73% 20%,#605338 0%,#292c29 27%,#151618 72%)}
+.chapter-art:before,.chapter-art:after{content:"";position:absolute;z-index:-1;border:1px solid #e6c48735;border-radius:50%;width:70%;aspect-ratio:1;top:-17%;right:-7%}
+.chapter-art:after{width:54%;top:-8%;right:1%;border-style:dashed}
+.chapter-figure{font:400 clamp(70px,9vw,132px)/.8 var(--serif);position:absolute;top:30px;right:32px;color:#e6c48744;letter-spacing:-.09em}
+.chapter-art .module-label{color:#e7cd99;letter-spacing:.23em}
+.chapter-art h4{font:400 clamp(39px,5vw,65px)/.98 var(--serif);letter-spacing:-.045em;margin:7px 0 12px;color:var(--cream)}
+.chapter-art p{margin:0;color:#d6c7b1;font-size:13px;max-width:360px}
+.chapter-form{background:#171819;padding:30px 34px}
+.chapter-form h4{font-size:16px;font-weight:500;margin:0 0 15px;line-height:1.8}
+.chapter-form .field{min-height:100px}
+.journal-state{display:flex;justify-content:space-between;gap:10px;align-items:center;margin-bottom:14px}
+.journal-state span{font-size:11px;color:var(--muted)}
+.vision-layout{display:grid;grid-template-columns:1.3fr .8fr;gap:18px;align-items:stretch}
+.intent-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.intent{position:relative;min-height:143px;text-align:left;padding:18px 14px 16px;background:linear-gradient(130deg,#c9ad780b,#171819 72%);color:var(--cream);border:1px solid var(--line);transition:background .2s,border .2s,transform .2s}
+.intent:hover{border-color:#c9ad78aa;transform:translateY(-2px)}
+.intent[aria-pressed="true"]{background:linear-gradient(130deg,#c9ad782b,#25221d 72%);border-color:var(--gold-light)}
+.intent-symbol{display:block;font-size:22px;line-height:1;color:var(--gold);margin-bottom:14px}
+.intent strong{font:400 clamp(20px,2.5vw,27px)/1.1 var(--serif);color:var(--gold-light);display:block;margin-bottom:6px}
+.intent .intent-zh{display:block;font-size:12px;color:var(--muted)}
+.intent-check{position:absolute;top:12px;right:12px;width:15px;height:15px;border:1px solid #c9ad7877;border-radius:50%}
+.intent[aria-pressed="true"] .intent-check{border-color:var(--gold-light);background:var(--gold-light);box-shadow:0 0 14px #c9ad7855}
+.vision-letter{position:relative;display:flex;flex-direction:column;justify-content:center;padding:27px 29px;border:1px solid var(--line);background:radial-gradient(ellipse at 90% 12%,#393022,#1b1b1b 64%);min-width:0}
+.vision-letter .module-label{margin:0 0 15px}
+.vision-letter .letter-title{font:italic 400 34px/1.1 var(--serif);color:var(--gold-light);margin:0 0 15px}
+.vision-letter .letter-body{font-size:14px;line-height:2;color:var(--cream);min-height:92px;margin:0 0 16px}
+.selections{display:flex;flex-wrap:wrap;gap:6px;min-height:29px;margin-bottom:15px}
+.selection-chip{background:#c9ad7818;border:1px solid var(--line);color:var(--gold-light);font-size:11px;padding:3px 9px}
+.countdown{overflow:hidden;isolation:isolate}
+#celebrate-particles{position:absolute;z-index:-1;inset:0;pointer-events:none;overflow:hidden}
+.celebrate-dot{position:absolute;left:50%;top:50%;width:6px;height:6px;border-radius:50%;background:var(--gold-light);box-shadow:0 0 10px var(--gold);animation:spark-out 1.7s cubic-bezier(.15,.7,.3,1) forwards}
+@keyframes spark-out{0%{transform:translate(0,0) scale(.2);opacity:1}70%{opacity:1}100%{transform:translate(var(--dx),var(--dy)) scale(.2);opacity:0}}
+.celebrate-action{margin:26px auto 0;display:flex;flex-direction:column;align-items:center;gap:10px}
+.celebrate-action .btn{background:#c9ad7810}
+.light-message{margin:0;min-height:1.8em;font-size:13px;color:var(--gold-light)}
+.studio{background:#141516;padding-bottom:100px}
+.studio-grid{display:grid;grid-template-columns:.87fr 1.13fr;gap:22px;align-items:start}
+.studio-controls{border:1px solid var(--line);padding:29px;background:#18191a}
+.studio-controls .field-row{margin-bottom:17px}
+.tone-options,.theme-options{display:flex;flex-wrap:wrap;gap:8px}
+.option{border:1px solid var(--line);background:transparent;color:var(--muted);padding:9px 12px;font-size:12px}
+.option[aria-pressed="true"]{border-color:var(--gold);color:var(--gold-light);background:#c9ad7816}
+.option:hover{border-color:var(--gold)}
+.swatch{display:inline-block;width:11px;height:11px;border-radius:50%;vertical-align:middle;margin-right:6px;border:1px solid #e7d4a080;background:#c9ad78}
+[data-card-theme="pearl"] .swatch{background:#d6d4c8}
+[data-card-theme="midnight"] .swatch{background:#66738b}
+.preview-wrap{border:1px solid var(--line);padding:18px;background:#101113;min-width:0}
+.preview-top{display:flex;justify-content:space-between;gap:10px;margin:0 0 14px;font-size:10px;letter-spacing:.15em;text-transform:uppercase;color:var(--muted)}
+.greeting-preview{--card-accent:#e7ca92;--card-ink:#f4efe5;--card-glow:#4e3b25;min-height:530px;position:relative;isolation:isolate;background:radial-gradient(ellipse at 50% 8%,var(--card-glow),#131416 65%);padding:36px 28px 30px;display:flex;flex-direction:column;align-items:center;text-align:center;overflow:hidden;border:1px solid var(--card-accent)}
+.greeting-preview[data-theme="pearl"]{--card-accent:#ddddd4;--card-ink:#f7f6ef;--card-glow:#414746}
+.greeting-preview[data-theme="midnight"]{--card-accent:#a7bddf;--card-ink:#e9eff8;--card-glow:#2c3b58}
+.greeting-preview:before,.greeting-preview:after{content:"";position:absolute;top:11%;left:50%;transform:translateX(-50%);width:68%;aspect-ratio:1;border:1px solid var(--card-accent);opacity:.2;border-radius:50%;z-index:-1}
+.greeting-preview:after{width:81%;top:7%;border-style:dashed;opacity:.1}
+.card-kicker{color:var(--card-accent);font-size:10px;letter-spacing:.27em;margin:5px 0 10px}
+.card-year{font:400 clamp(86px,11vw,153px)/1 var(--serif);letter-spacing:-.095em;color:var(--card-accent);padding-right:.1em;margin:7px 0 4px}
+.card-title{font:italic 400 23px/1.3 var(--serif);color:var(--card-ink);margin:0 0 22px}
+.card-recipient{font-size:15px;color:var(--card-accent);margin:0 0 11px;white-space:pre-wrap;overflow-wrap:anywhere}
+.card-message{color:var(--card-ink);font-size:16px;line-height:2;letter-spacing:.065em;margin:0 auto 20px;max-width:94%;overflow-wrap:anywhere;white-space:pre-wrap}
+.card-sender{margin:auto 0 0;padding-top:12px;color:var(--card-accent);font-size:11px;letter-spacing:.12em;overflow-wrap:anywhere;max-width:100%}
+.studio-card-actions{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:14px}
+.studio-card-actions .btn{padding:12px 8px;letter-spacing:.035em}
+.card-note{font-size:11px;color:var(--muted);margin:10px 0 0;text-align:center}
+.wish{background:radial-gradient(ellipse at 50% 5%,#28231b,#101113 68%)}
+@media(max-width:1000px){nav{gap:18px}.chapter-form{padding:24px}.vision-layout{grid-template-columns:1.2fr .9fr}.intent{padding:16px 11px}.studio-controls{padding:22px}.greeting-preview{min-height:505px}}
+@media(max-width:760px){
+html{scroll-padding-top:115px}.header-inner{height:auto;min-height:92px;display:grid;grid-template-columns:1fr auto;gap:0;padding:12px 0 6px}.wordmark{grid-column:1;grid-row:1}.nav-share{display:inline-flex;grid-column:2;grid-row:1;padding:7px 10px;font-size:10px}.header-inner nav{grid-row:2;grid-column:1/-1;overflow-x:auto;justify-content:space-between;gap:15px;padding:10px 0 3px;scrollbar-width:none}.header-inner nav a{white-space:nowrap;display:block;font-size:11px}
+.interactive-section{margin-top:48px;padding-top:40px}.module-head{display:block;margin-bottom:22px}.chapter-tabs{margin-bottom:12px}.chapter-tab{padding:12px 9px}.chapter-tab strong{font-size:19px}.chapter-tab span{font-size:10px}.chapter-main{grid-template-columns:1fr}.chapter-art{min-height:230px;padding:23px}.chapter-form{padding:21px}.chapter-figure{font-size:88px;top:20px;right:25px}.vision-layout,.studio-grid{grid-template-columns:1fr}.intent-grid{gap:8px}.intent{min-height:125px;padding:16px 9px 12px}.intent-check{top:9px;right:9px;width:12px;height:12px}.intent strong{font-size:21px}.intent .intent-zh{font-size:11px}.vision-letter{padding:24px}.vision-letter .letter-body{min-height:0}.studio-controls{padding:19px}.preview-wrap{padding:12px}.greeting-preview{min-height:465px;padding:28px 20px 25px}.card-year{font-size:122px}.card-message{font-size:15px}.studio{padding-bottom:65px}.studio-card-actions{grid-template-columns:1fr 1fr}
+}
+@media(max-width:430px){.intent-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:360px){.header-inner nav{gap:8px}.header-inner nav a{font-size:10px}.nav-share{padding:6px 8px;letter-spacing:0}.intent strong{font-size:18px}.intent-symbol{font-size:19px}.chapter-tab{padding:11px 6px}.chapter-tab strong{font-size:17px}.chapter-tab span{font-size:9px}.card-year{font-size:110px}.studio-card-actions{grid-template-columns:1fr}}
+
 </style>
 </head>
 <body>
+<div class="top-progress" id="scroll-progress" aria-hidden="true"></div>
 <a class="skip" href="#main">跳至主要內容</a>
 <header class="site-header">
   <div class="wrap header-inner">
     <a href="#top" class="wordmark" aria-label="THE NEXT CHAPTER 回到首頁"><span class="mark" aria-hidden="true"></span><span class="brand">THE NEXT CHAPTER<small>2026 — 2027</small></span></a>
     <nav aria-label="主要導覽">
-      <a href="#reflection">年末回顧</a><a href="#outlook">新年展望</a><a href="#countdown">跨年倒數</a>
+      <a href="#reflection">年末回顧</a><a href="#outlook">新年展望</a><a href="#countdown">跨年倒數</a><a href="#studio">祝福工坊</a>
     </nav>
     <button type="button" class="nav-share" data-share>分享祝福 <span aria-hidden="true">↗</span></button>
   </div>
@@ -142,7 +246,7 @@ nav a:hover{color:var(--gold-light)}
         <h1 id="hero-title">Farewell, 2026.<em>Hello, 2027.</em></h1>
         <p class="hero-caption">願所有過往皆為序章。</p>
         <p class="desc">在時間的交界，向走過的歲月致意，也向即將展開的每一個可能，真誠地說一聲你好。</p>
-        <div class="hero-actions"><a class="btn btn-primary" href="#countdown">迎接新的一年 <span class="btn-arrow" aria-hidden="true">↗</span></a><a class="btn" href="#wish">閱讀祝福 <span class="btn-arrow" aria-hidden="true">↓</span></a></div>
+        <div class="hero-actions"><a class="btn btn-primary" href="#countdown">迎接新的一年 <span class="btn-arrow" aria-hidden="true">↗</span></a><a class="btn" href="#studio">製作專屬賀卡 <span class="btn-arrow" aria-hidden="true">↗</span></a></div>
       </div>
       <div class="hero-visual" aria-hidden="true">
         <span class="orbit outer"></span><span class="orbit"></span><span class="orbit inner"></span>
@@ -168,6 +272,35 @@ nav a:hover{color:var(--gold-light)}
         <p>謝謝這一年，依然選擇向前的自己。</p>
       </div>
     </div>
+
+    <div class="wrap interactive-section">
+      <div class="module-head">
+        <div><p class="section-kicker">The four chapters of 2026</p><h3>Every chapter <em>counts.</em></h3><p class="section-intro">翻開四個時段，將這一年的珍貴片刻寫下來。這裡不替你定義故事，而是邀請你留下自己的故事。</p></div>
+      </div>
+      <div class="chapter-tabs" role="group" aria-label="選擇年度時段">
+        <button type="button" class="chapter-tab" data-chapter-index="0" aria-pressed="true"><strong>01 — 03</strong><span>起心 · Begin</span></button>
+        <button type="button" class="chapter-tab" data-chapter-index="1" aria-pressed="false"><strong>04 — 06</strong><span>耕耘 · Build</span></button>
+        <button type="button" class="chapter-tab" data-chapter-index="2" aria-pressed="false"><strong>07 — 09</strong><span>轉折 · Evolve</span></button>
+        <button type="button" class="chapter-tab" data-chapter-index="3" aria-pressed="false"><strong>10 — 12</strong><span>收穫 · Reflect</span></button>
+      </div>
+      <div class="chapter-main">
+        <div class="chapter-art" id="chapter-art" data-chapter="0">
+          <div class="chapter-figure" id="chapter-figure" aria-hidden="true">01</div>
+          <div class="module-label" id="chapter-month">JANUARY — MARCH</div>
+          <h4 id="chapter-title">The First Step.</h4>
+          <p id="chapter-description">所有改變的起點，都來自某一次選擇。</p>
+        </div>
+        <div class="chapter-form">
+          <div class="journal-state"><span id="journal-count">已保存 0 / 4 個篇章</span><span>私人手札</span></div>
+          <h4 id="chapter-prompt">回想年初：當時的你，有什麼新的想法或期待？</h4>
+          <label class="field-label" for="journal-note">我的回憶</label>
+          <textarea id="journal-note" class="field" maxlength="800" placeholder="寫下想留給自己的文字…"></textarea>
+          <p class="field-hint"><span id="journal-length">0 / 800</span> · 僅在按下保存後留在此瀏覽器，不會上傳或公開。</p>
+          <div class="control-actions"><button type="button" class="btn btn-primary" id="save-chapter">保存此篇章</button><button type="button" class="btn" id="copy-journal">複製已保存手札</button><button type="button" class="btn" id="erase-chapter">清除本篇</button></div>
+          <p class="small-status" role="status" id="journal-status"></p>
+        </div>
+      </div>
+    </div>
   </section>
 
   <!-- MODULE 03 | Outlook: values are independent cards; future goals may be added -->
@@ -183,11 +316,37 @@ nav a:hover{color:var(--gold-light)}
         <article class="value"><div class="value-icon" aria-hidden="true">◇</div><h3>Purpose</h3><p class="zh">事業突破</p><p>讓努力有方向，讓每一步都更接近理想。</p></article>
         <article class="value"><div class="value-icon" aria-hidden="true">✦</div><h3>Joy</h3><p class="zh">幸福常伴</p><p>在日常裡發現美好，珍惜每一次相聚。</p></article>
       </div>
+
+      <div class="interactive-section">
+        <div class="module-head">
+          <div><p class="section-kicker">Your 2027 North Star</p><h3>Choose your <em>intentions.</em></h3><p class="section-intro">選出最多三個今年最重要的方向，為 2027 留一封有方向的信。</p></div>
+          <span class="module-label" id="intent-count">0 / 3 已選擇</span>
+        </div>
+        <div class="vision-layout">
+          <div class="intent-grid" role="group" aria-label="選擇新年方向">
+            <button type="button" class="intent" data-intent="growth" aria-pressed="false"><span class="intent-check" aria-hidden="true"></span><span class="intent-symbol" aria-hidden="true">↗</span><strong>Growth</strong><span class="intent-zh">成長與學習</span></button>
+            <button type="button" class="intent" data-intent="health" aria-pressed="false"><span class="intent-check" aria-hidden="true"></span><span class="intent-symbol" aria-hidden="true">✧</span><strong>Health</strong><span class="intent-zh">身心平衡</span></button>
+            <button type="button" class="intent" data-intent="purpose" aria-pressed="false"><span class="intent-check" aria-hidden="true"></span><span class="intent-symbol" aria-hidden="true">◇</span><strong>Purpose</strong><span class="intent-zh">事業與理想</span></button>
+            <button type="button" class="intent" data-intent="connection" aria-pressed="false"><span class="intent-check" aria-hidden="true"></span><span class="intent-symbol" aria-hidden="true">∞</span><strong>Connection</strong><span class="intent-zh">親友與關係</span></button>
+            <button type="button" class="intent" data-intent="courage" aria-pressed="false"><span class="intent-check" aria-hidden="true"></span><span class="intent-symbol" aria-hidden="true">↑</span><strong>Courage</strong><span class="intent-zh">勇氣與突破</span></button>
+            <button type="button" class="intent" data-intent="joy" aria-pressed="false"><span class="intent-check" aria-hidden="true"></span><span class="intent-symbol" aria-hidden="true">✦</span><strong>Joy</strong><span class="intent-zh">日常與幸福</span></button>
+          </div>
+          <div class="vision-letter">
+            <p class="module-label">A letter to my future self</p><p class="letter-title">Dear 2027,</p>
+            <p id="vision-body" class="letter-body" aria-live="polite">願我在新的一年，帶著清醒、溫柔與勇氣，走向真正想要的生活。選擇心中的方向，讓這封信成為你的新年起點。</p>
+            <div class="selections" id="vision-chips"></div>
+            <div class="control-actions"><button type="button" class="btn btn-primary" id="save-intentions">保存願景</button><button type="button" class="btn" id="copy-intentions">複製願景</button><button type="button" class="btn" id="clear-intentions">重選</button></div>
+            <p class="small-status" id="intent-status" role="status"></p>
+            <p class="field-hint">保存後只留在此瀏覽器。</p>
+          </div>
+        </div>
+      </div>
     </div>
   </section>
 
   <!-- MODULE 04 | Countdown: configurable target, automatic New Year state -->
   <section class="section countdown" id="countdown" aria-labelledby="countdown-title">
+    <div id="celebrate-particles" aria-hidden="true"></div>
     <div class="wrap">
       <p class="eyebrow">The Moment We Begin Again</p>
       <h2 id="countdown-title">Counting down to <em>2027.</em></h2>
@@ -200,6 +359,7 @@ nav a:hover{color:var(--gold-light)}
       </div>
       <div id="celebration" class="celebration" role="status" hidden><strong>Happy New Year!</strong><p>新年快樂，願這一年所有美好如期而至。</p></div>
       <p class="timezone">跨年時間：2027.01.01　00:00 · Taipei (UTC+8)</p>
+      <div class="celebrate-action"><button type="button" class="btn" id="light-up">✦ 點亮新年星光</button><p class="light-message" id="light-message" role="status">為自己，也為重要的人點亮一顆希望。</p></div>
       <noscript><p>請開啟 JavaScript 查看即時倒數。</p></noscript>
     </div>
   </section>
@@ -217,6 +377,36 @@ nav a:hover{color:var(--gold-light)}
       <button type="button" class="btn" data-share>將祝福分享出去 <span class="btn-arrow" aria-hidden="true">↗</span></button>
     </div>
   </section>
+
+  <!-- MODULE 06 | Blessing studio: generated messages, personalization & local PNG -->
+  <section class="section studio" id="studio" aria-labelledby="studio-title">
+    <div class="wrap">
+      <div class="section-title">
+        <div><p class="eyebrow">The Blessing Atelier</p><h2 id="studio-title">Make a wish. <em>Make it yours.</em></h2></div>
+        <p class="section-lead">為想念的人製作一張新年賀卡。挑選風格、抽取祝福，或寫下自己的心意，再將它帶走。</p>
+      </div>
+      <div class="studio-grid">
+        <div class="studio-controls">
+          <div class="field-row"><label class="field-label" for="recipient">給誰（選填）</label><input class="field" id="recipient" maxlength="22" placeholder="例如：親愛的家人、朋友或自己"></div>
+          <div class="field-row"><span class="field-label">祝福語氣</span><div class="tone-options" role="group" aria-label="祝福語氣"><button type="button" class="option" data-tone="warm" aria-pressed="true">溫暖</button><button type="button" class="option" data-tone="bold" aria-pressed="false">勇敢</button><button type="button" class="option" data-tone="poetic" aria-pressed="false">詩意</button></div></div>
+          <div class="field-row"><label class="field-label" for="wish-text">賀卡祝福</label><textarea class="field" id="wish-text" maxlength="110">願新的一年，心有暖陽，腳下有路，生活有光。所有期待都以美好的方式到來。</textarea><div class="control-actions"><button type="button" class="btn" id="draw-wish">✧ 抽取另一則祝福</button><span id="wish-length" class="field-hint">0 / 110</span></div></div>
+          <div class="field-row"><label class="field-label" for="sender">署名</label><input class="field" id="sender" maxlength="26" value="BO-CHEN YEH" placeholder="你的名字"></div>
+          <div class="field-row"><span class="field-label">賀卡色彩</span><div class="theme-options" role="group" aria-label="賀卡色彩"><button type="button" class="option" data-card-theme="gold" aria-pressed="true"><span class="swatch" aria-hidden="true"></span>香檳金</button><button type="button" class="option" data-card-theme="pearl" aria-pressed="false"><span class="swatch" aria-hidden="true"></span>月光銀</button><button type="button" class="option" data-card-theme="midnight" aria-pressed="false"><span class="swatch" aria-hidden="true"></span>午夜藍</button></div></div>
+          <p class="field-hint">賀卡在你的裝置即時製作，姓名與自訂內容不會上傳。</p>
+        </div>
+        <div class="preview-wrap">
+          <div class="preview-top"><span>Live preview</span><span>2027 · NEW YEAR</span></div>
+          <div class="greeting-preview" id="greeting-preview" data-theme="gold">
+            <p class="card-kicker">THE NEXT CHAPTER</p><div class="card-year">2027</div><p class="card-title">Happy New Year.</p>
+            <p class="card-recipient" id="card-recipient"></p><p class="card-message" id="card-message"></p><p class="card-sender" id="card-sender"></p>
+          </div>
+          <div class="studio-card-actions"><button type="button" class="btn btn-primary" id="download-card">下載賀卡 PNG ↓</button><button type="button" class="btn" id="copy-card">複製祝福文字</button></div>
+          <p class="card-note">保存為圖片，或將文字分享給想祝福的人。</p>
+          <p class="small-status" id="card-status" role="status"></p>
+        </div>
+      </div>
+    </div>
+  </section>
 </main>
 <footer class="footer"><div class="wrap footer-inner"><span>© 2026–2027 BO-CHEN YEH</span><a href="#top">Back to top ↑</a></div></footer>
 <div id="toast" role="status" hidden></div>
@@ -225,7 +415,7 @@ nav a:hover{color:var(--gold-light)}
   "use strict";
   // Configuration: keep the date explicit so visitors worldwide see Taipei's midnight.
   const CONFIG = Object.freeze({
-    version: "1.0.0",
+    version: "1.1.0",
     target: "2027-01-01T00:00:00+08:00",
     url: "https://yehbochen0225-cmd.github.io/1151227/",
     title: "The Next Chapter — 2027",
@@ -277,6 +467,95 @@ nav a:hover{color:var(--gold-light)}
     window.prompt("複製網站網址，分享新年祝福：", CONFIG.url);
   }
   document.querySelectorAll("[data-share]").forEach(btn => btn.addEventListener("click",share));
+
+
+  // V1.1 shared utilities: local-only persistence and copy fallback.
+  const byId = id => document.getElementById(id);
+  const prefix = "nextchapter2027.";
+  function loadLocal(key,fallback){try{const v=localStorage.getItem(prefix+key);return v===null?fallback:JSON.parse(v);}catch(_){return fallback;}}
+  function saveLocal(key,value){try{localStorage.setItem(prefix+key,JSON.stringify(value));return true;}catch(_){return false;}}
+  async function copyText(value,status){try{if(navigator.clipboard&&window.isSecureContext){await navigator.clipboard.writeText(value);if(status)status.textContent="已複製";notify("已複製內容。");return;}}catch(_){}window.prompt("複製以下內容：",value);}
+  function updateProgress(){const max=document.documentElement.scrollHeight-window.innerHeight;byId("scroll-progress").style.width=(max>0?Math.max(0,Math.min(100,window.scrollY/max*100)):0)+"%";}
+  window.addEventListener("scroll",updateProgress,{passive:true});window.addEventListener("resize",updateProgress);updateProgress();
+
+  // Four interactive year chapters. No invented personal milestones.
+  const chapters=[
+    {month:"JANUARY — MARCH",title:"The First Step.",desc:"所有改變的起點，都來自某一次選擇。",prompt:"回想年初：當時的你，有什麼新的想法或期待？",label:"1–3 月 · 起心"},
+    {month:"APRIL — JUNE",title:"The Quiet Work.",desc:"那些沒有人看見的努力，也在慢慢成就你。",prompt:"這段日子，你曾投入什麼時間與心力？有什麼值得肯定的進步？",label:"4–6 月 · 耕耘"},
+    {month:"JULY — SEPTEMBER",title:"A Turning Point.",desc:"即使方向改變，也不代表過去的路白走了。",prompt:"這段時間，是否有一個轉折、一次選擇，讓你更認識自己？",label:"7–9 月 · 轉折"},
+    {month:"OCTOBER — DECEMBER",title:"What Remains.",desc:"年末留下來的，不只是成果，更是你成為的樣子。",prompt:"回顧年末：最感謝哪一個人、哪一件事，或哪一段努力？",label:"10–12 月 · 收穫"}
+  ];
+  let savedChapters=loadLocal("journal",{});if(!savedChapters||typeof savedChapters!=="object"||Array.isArray(savedChapters))savedChapters={};
+  const drafts={...savedChapters};let activeChapter=0;
+  const note=byId("journal-note"),journalStatus=byId("journal-status");
+  const chapterTabs=[...document.querySelectorAll("[data-chapter-index]")];
+  function countJournal(){byId("journal-count").textContent="已保存 "+chapters.filter((_,i)=>typeof savedChapters[i]==="string"&&savedChapters[i].trim()).length+" / 4 個篇章";}
+  function noteCount(){byId("journal-length").textContent=note.value.length+" / 800";}
+  function showChapter(i){drafts[activeChapter]=note.value;activeChapter=i;const c=chapters[i];chapterTabs.forEach((b,j)=>b.setAttribute("aria-pressed",String(j===i)));byId("chapter-art").dataset.chapter=String(i);byId("chapter-figure").textContent=String(i+1).padStart(2,"0");byId("chapter-month").textContent=c.month;byId("chapter-title").textContent=c.title;byId("chapter-description").textContent=c.desc;byId("chapter-prompt").textContent=c.prompt;note.value=typeof drafts[i]==="string"?drafts[i]:"";noteCount();journalStatus.textContent=note.value&&note.value!==savedChapters[i]?"此篇有尚未保存的內容。":"";}
+  note.value=typeof drafts[0]==="string"?drafts[0]:"";countJournal();noteCount();
+  chapterTabs.forEach((b,i)=>b.addEventListener("click",()=>showChapter(i)));
+  note.addEventListener("input",()=>{drafts[activeChapter]=note.value;noteCount();journalStatus.textContent="尚未保存。";});
+  byId("save-chapter").addEventListener("click",()=>{const updated={...savedChapters};const value=note.value.trim();if(value)updated[activeChapter]=value;else delete updated[activeChapter];if(saveLocal("journal",updated)){savedChapters=updated;drafts[activeChapter]=value;note.value=value;countJournal();noteCount();journalStatus.textContent=value?"此篇章已保存在本機。":"已清除保存的空白篇章。";}else journalStatus.textContent="瀏覽器無法保存，請複製文字留存。";});
+  byId("erase-chapter").addEventListener("click",()=>{if(!note.value&&!savedChapters[activeChapter])return;if(!window.confirm("清除此篇的草稿及本機保存內容？"))return;const updated={...savedChapters};delete updated[activeChapter];if(saveLocal("journal",updated)){savedChapters=updated;drafts[activeChapter]="";note.value="";countJournal();noteCount();journalStatus.textContent="已清除本篇。";}else journalStatus.textContent="無法清除本機保存內容。";});
+  byId("copy-journal").addEventListener("click",()=>{const lines=chapters.map((c,i)=>typeof savedChapters[i]==="string"&&savedChapters[i].trim()?c.label+"\n"+savedChapters[i]:null).filter(Boolean);if(!lines.length){journalStatus.textContent="先保存至少一個篇章。";return;}copyText("2026 年度手札\n\n"+lines.join("\n\n"),journalStatus);});
+
+  // Intention builder: six meaningful directions, at most three choices.
+  const intentions={
+    growth:{label:"成長",line:"保持好奇，持續學習，讓自己每天比昨日更靠近理想。"},
+    health:{label:"健康",line:"善待身體與內心，給自己足夠的休息與平衡。"},
+    purpose:{label:"事業",line:"以清楚的方向踏實努力，勇於追求真正重視的事。"},
+    connection:{label:"關係",line:"珍惜相遇，主動關心重要的人，讓愛停留得久一些。"},
+    courage:{label:"勇氣",line:"接受不確定，願意嘗試，也允許自己重新開始。"},
+    joy:{label:"幸福",line:"在平凡日常裡留住喜悅，認真生活，也自在呼吸。"}
+  };
+  let persistedIntents=loadLocal("intentions",[]);let selected=Array.isArray(persistedIntents)?[...new Set(persistedIntents.filter(k=>Object.prototype.hasOwnProperty.call(intentions,k)))].slice(0,3):[];
+  const intentButtons=[...document.querySelectorAll("[data-intent]")],intentStatus=byId("intent-status");
+  const defaultVision="願我在新的一年，帶著清醒、溫柔與勇氣，走向真正想要的生活。選擇心中的方向，讓這封信成為你的新年起點。";
+  function visionText(){return selected.length?"2027 年，願我"+selected.map(k=>intentions[k].line).join("")+"不必完美，只要一步一步，走向想要的生活。":defaultVision;}
+  function renderIntent(){intentButtons.forEach(b=>b.setAttribute("aria-pressed",String(selected.includes(b.dataset.intent))));byId("intent-count").textContent=selected.length+" / 3 已選擇";byId("vision-body").textContent=visionText();const chips=byId("vision-chips");chips.replaceChildren();selected.forEach(k=>{const el=document.createElement("span");el.className="selection-chip";el.textContent=intentions[k].label;chips.appendChild(el);});}
+  intentButtons.forEach(b=>b.addEventListener("click",()=>{const k=b.dataset.intent;if(selected.includes(k))selected=selected.filter(v=>v!==k);else if(selected.length>=3){intentStatus.textContent="最多選擇三個方向，請先取消其中一個。";return;}else selected.push(k);intentStatus.textContent="尚未保存。";renderIntent();}));
+  byId("clear-intentions").addEventListener("click",()=>{selected=[];renderIntent();intentStatus.textContent="選擇已清空，按保存願景更新本機紀錄。";});
+  byId("save-intentions").addEventListener("click",()=>{intentStatus.textContent=saveLocal("intentions",selected)?"2027 願景已保存在本機。":"無法保存，請複製願景。";});
+  byId("copy-intentions").addEventListener("click",()=>{if(!selected.length){intentStatus.textContent="先選擇想要的方向。";return;}copyText("Dear 2027,\n"+visionText()+"\n— "+selected.map(k=>intentions[k].label).join(" · "),intentStatus);});
+  renderIntent();
+
+  // A small user-triggered celebration; never depends on motion to communicate state.
+  const lightLines=["願你始終相信，新的日子值得期待。","願每一份認真的努力，都有溫柔的回響。","願你與想念的人，相聚的日子多一點。","願新的一年，心中有光，腳下有路。","願你在未知之中，也能找到自己的節奏。"];let lightIndex=-1;
+  byId("light-up").addEventListener("click",()=>{lightIndex=(lightIndex+1)%lightLines.length;byId("light-message").textContent=lightLines[lightIndex];if(window.matchMedia("(prefers-reduced-motion: reduce)").matches)return;const layer=byId("celebrate-particles");layer.replaceChildren();const radius=Math.min(layer.clientWidth*.42,380);for(let i=0;i<40;i++){const dot=document.createElement("span");dot.className="celebrate-dot";const theta=i*Math.PI*2/40,r=radius*(.4+Math.random()*.6);dot.style.setProperty("--dx",Math.cos(theta)*r+"px");dot.style.setProperty("--dy",Math.sin(theta)*r*.7+"px");layer.appendChild(dot);dot.addEventListener("animationend",()=>dot.remove(),{once:true});}});
+
+  // Greeting studio: curated original lines, live preview, copy and downloadable artwork.
+  const wishes={
+    warm:["願新的一年，心有暖陽，腳下有路，生活有光。所有期待都以美好的方式到來。","願你平安且自在，有人懂你的沉默，也有人陪你笑得開懷。","願你所愛的人健康安好，所盼的日子，都有溫暖的光。","願過去的辛苦成為力量，未來的日常有小小的幸福。","願每一次相聚都值得珍惜，每一個平凡的今天都被溫柔以待。"],
+    bold:["願你不被未知困住，不因挫折停下，讓每一份勇敢都通往新的可能。","新的一年，讓目標引領方向，讓行動證明決心。願你走得更遠，也更踏實。","願你有重新開始的底氣，有堅持到底的勇氣，活成自己真正喜歡的模樣。","不必等待完美時機。願你帶著熱愛前進，把每一次嘗試變成自己的成長。","願你清楚自己的價值，勇敢爭取想要的生活，永遠記得初衷。"],
+    poetic:["願昨日成星，照亮來路；願明日成風，伴你遠行。","歲末將過往收藏，歲首把希望展開。願光穿過每一個尋常日子。","願時光不負熱愛，晚風不負相逢。一路向前，一路有光。","把遺憾留在昨日，把期待寫進清晨。願來年所有山海，皆有可抵達的彼岸。","願新一年有春風入懷，有星河相伴，也有屬於自己的從容。"]
+  };
+  const themes={gold:{accent:"#e7ca92",ink:"#f4efe5",glow:"#4e3b25"},pearl:{accent:"#ddddd4",ink:"#f7f6ef",glow:"#414746"},midnight:{accent:"#a7bddf",ink:"#e9eff8",glow:"#2c3b58"}};
+  let tone="warm",cardTheme="gold";const toneButtons=[...document.querySelectorAll("[data-tone]")],themeButtons=[...document.querySelectorAll("[data-card-theme]")];
+  const recipient=byId("recipient"),sender=byId("sender"),wishText=byId("wish-text"),cardStatus=byId("card-status");
+  function cardData(){return {to:recipient.value.trim(),from:sender.value.trim(),message:wishText.value.trim()||"願新的一年，心中有光，萬事安好。"};}
+  function renderCard(){const d=cardData();byId("card-recipient").textContent=d.to?"To · "+d.to:"";byId("card-message").textContent=d.message;byId("card-sender").textContent=d.from?"— "+d.from:"WITH LOVE & HOPE";byId("greeting-preview").dataset.theme=cardTheme;byId("wish-length").textContent=wishText.value.length+" / 110";cardStatus.textContent="";}
+  [recipient,sender,wishText].forEach(el=>el.addEventListener("input",renderCard));
+  function drawWish(){const pool=wishes[tone].filter(x=>x!==wishText.value);wishText.value=pool[Math.floor(Math.random()*pool.length)];renderCard();cardStatus.textContent="已抽取新的祝福。";}
+  toneButtons.forEach(b=>b.addEventListener("click",()=>{tone=b.dataset.tone;toneButtons.forEach(x=>x.setAttribute("aria-pressed",String(x===b)));drawWish();}));
+  themeButtons.forEach(b=>b.addEventListener("click",()=>{cardTheme=b.dataset.cardTheme;themeButtons.forEach(x=>x.setAttribute("aria-pressed",String(x===b)));renderCard();}));
+  byId("draw-wish").addEventListener("click",drawWish);
+  byId("copy-card").addEventListener("click",()=>{const d=cardData();copyText([d.to?"To · "+d.to:"","Happy New Year 2027!",d.message,d.from?"— "+d.from:"",CONFIG.url].filter(Boolean).join("\n"),cardStatus);});
+  function wrapCanvas(ctx,value,width){const result=[];String(value).split("\n").forEach(paragraph=>{let line="";for(const char of Array.from(paragraph)){if(line&&ctx.measureText(line+char).width>width){result.push(line);line=char;}else line+=char;}result.push(line);});return result;}
+  function fitLines(ctx,text,width,maxLines,size,min){let lines;for(let n=size;n>=min;n-=2){ctx.font=n+"px "+'"Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif';lines=wrapCanvas(ctx,text,width);if(lines.length<=maxLines)return {lines,size:n};}return {lines,size:min};}
+  function exportCard(){const d=cardData(),t=themes[cardTheme];const c=document.createElement("canvas");c.width=900;c.height=1120;const p=c.getContext("2d");if(!p){cardStatus.textContent="此瀏覽器不支援圖片產生。";return;}
+    const grad=p.createRadialGradient(450,140,5,450,140,880);grad.addColorStop(0,t.glow);grad.addColorStop(1,"#131416");p.fillStyle=grad;p.fillRect(0,0,900,1120);
+    p.strokeStyle=t.accent;p.lineWidth=2;p.strokeRect(28,28,844,1064);p.globalAlpha=.19;p.lineWidth=1;[265,306,350].forEach(r=>{p.beginPath();p.arc(450,340,r,0,Math.PI*2);p.stroke();});p.globalAlpha=1;
+    for(const [x,y,r] of [[130,120,2],[755,180,4],[225,350,2],[722,440,3],[99,557,2],[815,755,2],[155,910,3]]){p.fillStyle=t.accent;p.beginPath();p.arc(x,y,r,0,Math.PI*2);p.fill();}
+    p.textAlign="center";p.textBaseline="middle";p.fillStyle=t.accent;p.font="20px Georgia";p.fillText("T H E  N E X T  C H A P T E R",450,110);
+    p.font="280px Georgia";p.fillText("2027",450,335);
+    p.fillStyle=t.ink;p.font="italic 49px Georgia";p.fillText("Happy New Year.",450,508);
+    let start=615;
+    if(d.to){p.fillStyle=t.accent;const fitted=fitLines(p,"To · "+d.to,720,2,32,22);p.font=fitted.size+"px sans-serif";fitted.lines.forEach((l,i)=>p.fillText(l,450,start+i*38));start+=fitted.lines.length*38+23;}
+    p.fillStyle=t.ink;const body=fitLines(p,d.message.replace(/\s*\n\s*/g," "),720,6,38,24);p.font=body.size+"px "+'"Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif';const spacing=body.size*1.57;body.lines.forEach((l,i)=>p.fillText(l,450,start+i*spacing));p.fillStyle=t.accent;p.font="24px sans-serif";p.fillText(d.from?"— "+d.from:"WITH LOVE & HOPE",450,1040,760);
+    c.toBlob(blob=>{if(!blob){cardStatus.textContent="圖片產生失敗，請重試。";return;}const url=URL.createObjectURL(blob);const a=document.createElement("a");a.href=url;a.download="new-year-2027.png";document.body.appendChild(a);a.click();a.remove();window.setTimeout(()=>URL.revokeObjectURL(url),1500);cardStatus.textContent="賀卡圖片已產生，請查看下載。";},"image/png");
+  }
+  byId("download-card").addEventListener("click",()=>{try{exportCard();}catch(_){cardStatus.textContent="無法產生圖片，請改用複製祝福文字。";}});
+  renderCard();
 
   // Lightweight visual ambience — decorative only, paused when offscreen/hidden.
   const canvas = document.getElementById("ambient");

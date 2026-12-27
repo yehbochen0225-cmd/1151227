@@ -1,1 +1,322 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101113">
+<meta name="description" content="告別2026，迎接2027。願所有過往皆為序章，所有未來皆值得期待。— BO-CHEN YEH">
+<meta property="og:type" content="website">
+<meta property="og:title" content="The Next Chapter — 2027">
+<meta property="og:description" content="願所有過往皆為序章，所有未來皆值得期待。">
+<meta property="og:url" content="https://yehbochen0225-cmd.github.io/1151227/">
+<title>The Next Chapter — 2027 | BO-CHEN YEH</title>
+<style>
+/* ===== V1.0 Design tokens | future editions can override these ===== */
+:root {
+  color-scheme: dark;
+  --bg:#101113; --panel:#161719; --cream:#f4efe5; --gold:#c9ad78;
+  --gold-light:#efddac; --muted:#c0b9ad; --line:rgba(201,173,120,.21);
+  --serif: "Palatino Linotype", "Book Antiqua", Georgia, "Times New Roman", serif;
+  --sans: "Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;
+  --width:1160px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:94px}
+body{margin:0;background:var(--bg);color:var(--cream);font:400 16px/1.8 var(--sans);overflow-x:hidden}
+::selection{background:var(--gold);color:#101113}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+button:focus-visible,a:focus-visible{outline:2px solid var(--gold-light);outline-offset:5px}
+button:disabled{opacity:.6;cursor:default}
+[hidden]{display:none!important}
+.wrap{width:min(var(--width),calc(100% - 104px));margin:0 auto}
+.skip{position:fixed;top:10px;left:10px;z-index:10;padding:8px 14px;color:var(--bg);background:var(--cream);transform:translateY(-160%)}
+.skip:focus{transform:none}
+.site-header{position:sticky;top:0;z-index:5;border-bottom:1px solid var(--line);background:#101113e8;backdrop-filter:blur(16px)}
+.header-inner{height:77px;display:flex;justify-content:space-between;align-items:center;gap:20px}
+.wordmark{display:inline-flex;align-items:center;gap:12px;white-space:nowrap}
+.mark{display:block;width:24px;height:24px;border:1px solid var(--gold);transform:rotate(45deg);position:relative}
+.mark:after{content:"";position:absolute;inset:5px;border:1px solid var(--gold)}
+.brand{font-size:11px;letter-spacing:.18em;font-weight:600;line-height:1.45}
+.brand small{display:block;font-size:9px;color:var(--gold);letter-spacing:.17em;font-weight:400}
+nav{display:flex;gap:30px;align-items:center}
+nav a{font-size:12px;color:var(--muted);transition:color .2s}
+nav a:hover{color:var(--gold-light)}
+.nav-share,.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border:1px solid var(--line);padding:11px 20px;font-size:12px;letter-spacing:.12em;color:var(--cream);background:transparent;transition:background .2s,border .2s,color .2s}
+.nav-share:hover,.btn:hover{border-color:var(--gold);color:var(--gold-light);background:#c9ad780c}
+.btn-primary{background:var(--gold-light);color:#161512;border-color:var(--gold-light);font-weight:600}
+.btn-primary:hover{background:#f6e8c7;color:#161512;border-color:#f6e8c7}
+.btn-arrow{font-size:18px;line-height:1;letter-spacing:0}
+.eyebrow{margin:0 0 18px;color:var(--gold);font-size:11px;letter-spacing:.23em;font-weight:600;text-transform:uppercase}
+.hero{position:relative;isolation:isolate;overflow:hidden;border-bottom:1px solid var(--line);background:radial-gradient(ellipse at 77% 45%,#3a2d1e 0%,#1a1918 29%,#101113 64%)}
+.hero:after{content:"";position:absolute;inset:0;z-index:-1;opacity:.25;pointer-events:none;background:repeating-linear-gradient(135deg,transparent 0 4px,#fff1 5px 6px,transparent 7px 10px);mask-image:radial-gradient(ellipse at 81% 47%,black,transparent 67%)}
+#ambient{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:-1}
+.hero-inner{min-height:670px;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:28px;padding:82px 0 90px}
+.hero-copy{position:relative;z-index:1}
+.hero h1{font:400 clamp(54px,6.7vw,96px)/.98 var(--serif);margin:0;letter-spacing:-.065em}
+.hero h1 em{display:block;font-weight:400;color:var(--gold-light);letter-spacing:-.07em}
+.hero-caption{margin:32px 0 0;font-size:21px;letter-spacing:.11em;font-weight:400}
+.hero-copy .desc{margin:13px 0 32px;color:var(--muted);font-size:14px;max-width:430px;line-height:2}
+.hero-actions{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.hero-visual{position:relative;display:grid;place-items:center;aspect-ratio:1/1;min-width:0}
+.orbit{position:absolute;border:1px solid #c9ad7852;border-radius:50%;width:86%;aspect-ratio:1;transform:rotate(-18deg);box-shadow:inset 0 0 50px #c9ad7810,0 0 55px #c9ad7809}
+.orbit.outer{width:99%;border-color:#c9ad781e}
+.orbit.inner{width:72%;border-style:dashed;border-color:#c9ad782a}
+.orbit:before{content:"";position:absolute;left:10%;top:14%;width:6px;height:6px;border-radius:50%;background:var(--gold-light);box-shadow:0 0 19px 4px #e0b9709c}
+.orbit.outer:before,.orbit.inner:before{display:none}
+.year-stack{position:relative;text-align:center;padding:28px 0;z-index:1;width:100%;text-shadow:0 10px 40px #0009}
+.old-year{display:block;color:var(--gold);font-size:13px;letter-spacing:.44em;text-indent:.44em}
+.hero-year{display:block;font:400 clamp(100px,15vw,220px)/.88 var(--serif);letter-spacing:-.105em;padding-right:.09em;margin:15px 0 16px;color:var(--gold-light);background:linear-gradient(150deg,#fff2cb 17%,#c8a465 52%,#81643b 90%);background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent;text-shadow:none}
+.year-note{font-size:10px;letter-spacing:.28em;text-indent:.28em;color:var(--muted)}
+.spark{position:absolute;color:var(--gold-light);font-size:23px;line-height:1;text-shadow:0 0 18px #dfbd87}
+.spark.one{top:14%;right:22%}.spark.two{bottom:13%;left:22%;font-size:15px}.spark.three{right:9%;bottom:31%;font-size:11px}
+.hero-foot{position:absolute;bottom:22px;left:0;right:0;text-align:center;font-size:10px;letter-spacing:.18em;color:#b0a89c}
+.section{padding:104px 0;border-bottom:1px solid var(--line)}
+.section h2{font:400 clamp(36px,4.6vw,64px)/1.1 var(--serif);letter-spacing:-.045em;margin:0 0 24px}
+.section h2 em{color:var(--gold-light);font-weight:400}
+.section-lead{color:var(--muted);margin:0;max-width:560px;font-size:15px;line-height:2.15}
+.section-title{display:flex;justify-content:space-between;align-items:end;gap:32px;margin-bottom:42px}
+.section-title>div{max-width:670px}
+.section-title h2{margin-bottom:0}
+.reflect-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:75px;align-items:start}
+.reflect-copy{border-left:1px solid var(--line);padding:12px 0 12px 38px}
+.reflect-copy p{color:var(--muted);margin:0 0 20px;line-height:2.25;font-size:15px;letter-spacing:.035em}
+.reflect-copy p:last-child{margin-bottom:0;color:var(--cream)}
+.quote{display:block;margin:25px 0 0;color:var(--gold-light);font:italic 22px/1.5 var(--serif)}
+.outlook{background:#141516}
+.values{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border:1px solid var(--line)}
+.value{min-height:227px;padding:29px 25px 26px;border-right:1px solid var(--line);background:linear-gradient(150deg,#c9ad7806,transparent 70%)}
+.value:last-child{border-right:0}
+.value-icon{font-size:26px;color:var(--gold);margin-bottom:24px;line-height:1}
+.value h3{font:400 30px/1.2 var(--serif);margin:0 0 5px;color:var(--gold-light)}
+.value .zh{margin:0;color:var(--cream);font-size:14px;font-weight:600;letter-spacing:.08em}
+.value p:last-child{margin:14px 0 0;color:var(--muted);font-size:13px;line-height:1.9}
+.countdown{position:relative;text-align:center;background:radial-gradient(ellipse at 50% 110%,#332a1d 0%,#131416 60%)}
+.countdown h2{margin-bottom:10px}
+.countdown .section-lead{margin:0 auto}
+.clock{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));max-width:800px;margin:42px auto 23px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.unit{padding:28px 12px 24px;border-right:1px solid var(--line)}
+.unit:last-child{border:0}
+.digits{font:400 clamp(44px,7vw,88px)/1.05 var(--serif);font-variant-numeric:tabular-nums;display:block;color:var(--gold-light)}
+.unit-label{font-size:11px;color:var(--muted);letter-spacing:.19em;margin-top:7px;display:block}
+.timezone{margin:0;font-size:12px;color:var(--muted)}
+.celebration{max-width:720px;margin:40px auto 22px;padding:25px;border-top:1px solid var(--gold);border-bottom:1px solid var(--gold)}
+.celebration strong{display:block;font:italic 400 clamp(34px,6vw,65px)/1.1 var(--serif);color:var(--gold-light)}
+.wish{text-align:center;padding:110px 0 118px;position:relative}
+.wish-inner{max-width:810px;margin:0 auto}
+.wish .blessing{font-size:clamp(18px,2.5vw,27px);line-height:2.15;letter-spacing:.12em;margin:25px 0;color:var(--cream)}
+.wish .english{font:italic 24px/1.65 var(--serif);color:var(--gold-light);margin:25px auto 36px;max-width:610px}
+.signature{color:var(--gold);font-size:11px;font-weight:600;letter-spacing:.3em;margin:0}
+.ornament{display:flex;align-items:center;justify-content:center;gap:14px;color:var(--gold);font-size:17px;margin:0 auto 30px}
+.ornament:before,.ornament:after{content:"";width:75px;height:1px;background:var(--line)}
+.footer{padding:28px 0;color:var(--muted)}
+.footer-inner{display:flex;justify-content:space-between;align-items:center;gap:16px;font-size:11px;letter-spacing:.07em}
+.footer a:hover{color:var(--gold-light)}
+#toast{position:fixed;right:20px;bottom:20px;z-index:20;color:var(--cream);border:1px solid var(--gold);background:#20201e;padding:12px 20px;max-width:calc(100% - 40px);box-shadow:0 10px 40px #0006;font-size:13px}
+@media(max-width:1000px){.wrap{width:calc(100% - 64px)}.hero-inner{min-height:590px;gap:14px}.reflect-grid{gap:40px}.value{padding:25px 18px}.section{padding:85px 0}}
+@media(max-width:760px){.wrap{width:calc(100% - 40px)}.header-inner{height:68px;gap:10px}.brand{font-size:10px}.mark{width:20px;height:20px}nav{gap:14px}nav a{font-size:11px}.nav-share{display:none}.hero-inner{min-height:auto;display:flex;flex-direction:column;align-items:stretch;gap:10px;padding:72px 0 72px}.hero h1{font-size:clamp(56px,12vw,88px)}.hero-caption{font-size:17px;letter-spacing:.07em;margin-top:23px}.hero-copy .desc{margin-bottom:24px}.hero-visual{width:min(100%,430px);margin:auto}.hero-year{font-size:clamp(114px,30vw,185px)}.hero-foot{bottom:16px}.section{padding:65px 0}.section-title{display:block;margin-bottom:28px}.section-title .section-lead{margin-top:15px}.reflect-grid{grid-template-columns:1fr;gap:13px}.reflect-copy{padding-left:20px}.values{grid-template-columns:repeat(2,minmax(0,1fr))}.value{min-height:0;padding:24px 17px}.value:nth-child(2){border-right:0}.value:nth-child(-n+2){border-bottom:1px solid var(--line)}.value-icon{margin-bottom:17px}.value h3{font-size:26px}.clock{margin-top:34px}.unit{padding:20px 4px}.unit-label{font-size:9px;letter-spacing:.06em}.wish{padding:75px 0}.wish .english{font-size:20px}.footer-inner{flex-wrap:wrap}.hero-actions .btn{padding:11px 13px}}
+@media(max-width:375px){nav a:first-child{display:none}.unit .digits{font-size:38px}.hero-caption{font-size:16px}.hero-actions{gap:8px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+@keyframes arrive{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+@media(prefers-reduced-motion:no-preference){.hero-copy{animation:arrive .9s both}.hero-visual{animation:arrive 1.25s .12s both}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">跳至主要內容</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a href="#top" class="wordmark" aria-label="THE NEXT CHAPTER 回到首頁"><span class="mark" aria-hidden="true"></span><span class="brand">THE NEXT CHAPTER<small>2026 — 2027</small></span></a>
+    <nav aria-label="主要導覽">
+      <a href="#reflection">年末回顧</a><a href="#outlook">新年展望</a><a href="#countdown">跨年倒數</a>
+    </nav>
+    <button type="button" class="nav-share" data-share>分享祝福 <span aria-hidden="true">↗</span></button>
+  </div>
+</header>
+<main id="main">
+  <!-- MODULE 01 | Hero: future imagery and seasonal media can be added here -->
+  <section class="hero" id="top" aria-labelledby="hero-title">
+    <canvas id="ambient" aria-hidden="true"></canvas>
+    <div class="wrap hero-inner">
+      <div class="hero-copy">
+        <p class="eyebrow">December 2026 — January 2027</p>
+        <h1 id="hero-title">Farewell, 2026.<em>Hello, 2027.</em></h1>
+        <p class="hero-caption">願所有過往皆為序章。</p>
+        <p class="desc">在時間的交界，向走過的歲月致意，也向即將展開的每一個可能，真誠地說一聲你好。</p>
+        <div class="hero-actions"><a class="btn btn-primary" href="#countdown">迎接新的一年 <span class="btn-arrow" aria-hidden="true">↗</span></a><a class="btn" href="#wish">閱讀祝福 <span class="btn-arrow" aria-hidden="true">↓</span></a></div>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <span class="orbit outer"></span><span class="orbit"></span><span class="orbit inner"></span>
+        <span class="spark one">✦</span><span class="spark two">✧</span><span class="spark three">✦</span>
+        <div class="year-stack"><span class="old-year">A NEW BEGINNING</span><span class="hero-year">2027</span><span class="year-note">THE BEST IS YET TO COME</span></div>
+      </div>
+    </div>
+    <div class="hero-foot" aria-hidden="true">WITH GRATITUDE, HOPE &amp; LOVE</div>
+  </section>
 
+  <!-- MODULE 02 | Year in review: append milestones, gallery or personal stories -->
+  <section class="section reflection" id="reflection" aria-labelledby="reflection-title">
+    <div class="wrap reflect-grid">
+      <div>
+        <p class="eyebrow">Looking Back · 2026</p>
+        <h2 id="reflection-title">A year worth<br><em>remembering.</em></h2>
+        <p class="section-lead">致這一年，努力生活的每一個人。</p>
+        <span class="quote">“Everything becomes part of the story.”</span>
+      </div>
+      <div class="reflect-copy">
+        <p>歲月不居，時節如流。感謝 2026 年所有的相遇與陪伴，也感謝那些不曾預料的挑戰，讓我們成為更成熟、更堅定的自己。</p>
+        <p>無論是收穫或遺憾、順遂或挫折，都將成為迎向未來的珍貴養分。那些努力過的日子，從來不曾白費。</p>
+        <p>謝謝這一年，依然選擇向前的自己。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- MODULE 03 | Outlook: values are independent cards; future goals may be added -->
+  <section class="section outlook" id="outlook" aria-labelledby="outlook-title">
+    <div class="wrap">
+      <div class="section-title">
+        <div><p class="eyebrow">Moving Forward · 2027</p><h2 id="outlook-title">Make room for <em>more.</em></h2></div>
+        <p class="section-lead">不必急著成為更完美的人，只願在新的一年，慢慢走向自己所嚮往的生活。</p>
+      </div>
+      <div class="values">
+        <article class="value"><div class="value-icon" aria-hidden="true">↗</div><h3>Growth</h3><p class="zh">持續成長</p><p>以好奇與勇氣，迎接未知，成為更好的自己。</p></article>
+        <article class="value"><div class="value-icon" aria-hidden="true">✧</div><h3>Health</h3><p class="zh">身心平衡</p><p>珍惜身體與內心的力量，好好照顧自己。</p></article>
+        <article class="value"><div class="value-icon" aria-hidden="true">◇</div><h3>Purpose</h3><p class="zh">事業突破</p><p>讓努力有方向，讓每一步都更接近理想。</p></article>
+        <article class="value"><div class="value-icon" aria-hidden="true">✦</div><h3>Joy</h3><p class="zh">幸福常伴</p><p>在日常裡發現美好，珍惜每一次相聚。</p></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- MODULE 04 | Countdown: configurable target, automatic New Year state -->
+  <section class="section countdown" id="countdown" aria-labelledby="countdown-title">
+    <div class="wrap">
+      <p class="eyebrow">The Moment We Begin Again</p>
+      <h2 id="countdown-title">Counting down to <em>2027.</em></h2>
+      <p class="section-lead" id="countdown-copy">讓我們一起迎接新的起點。</p>
+      <div class="clock" id="clock" role="timer" aria-label="距離2027年台灣跨年的剩餘時間">
+        <div class="unit"><span class="digits" data-unit="days">--</span><span class="unit-label">DAYS · 天</span></div>
+        <div class="unit"><span class="digits" data-unit="hours">--</span><span class="unit-label">HOURS · 時</span></div>
+        <div class="unit"><span class="digits" data-unit="minutes">--</span><span class="unit-label">MINUTES · 分</span></div>
+        <div class="unit"><span class="digits" data-unit="seconds">--</span><span class="unit-label">SECONDS · 秒</span></div>
+      </div>
+      <div id="celebration" class="celebration" role="status" hidden><strong>Happy New Year!</strong><p>新年快樂，願這一年所有美好如期而至。</p></div>
+      <p class="timezone">跨年時間：2027.01.01　00:00 · Taipei (UTC+8)</p>
+      <noscript><p>請開啟 JavaScript 查看即時倒數。</p></noscript>
+    </div>
+  </section>
+
+  <!-- MODULE 05 | Wishes: optional music, photographs, personal letter can follow later -->
+  <section class="section wish" id="wish" aria-labelledby="wish-title">
+    <div class="wrap wish-inner">
+      <div class="ornament" aria-hidden="true">✦</div>
+      <p class="eyebrow">A Wish for You</p>
+      <h2 id="wish-title">May the year ahead<br><em>be kind to you.</em></h2>
+      <p class="blessing">願所行皆坦途，所遇皆美好，<br>所求皆如願，所愛皆安好。</p>
+      <p class="english">May the coming year bring you strength, success, peace, and endless possibilities.</p>
+      <p class="signature">BO-CHEN YEH</p>
+      <p style="color:var(--muted);font-size:12px;margin:7px 0 25px">With gratitude, hope &amp; love.</p>
+      <button type="button" class="btn" data-share>將祝福分享出去 <span class="btn-arrow" aria-hidden="true">↗</span></button>
+    </div>
+  </section>
+</main>
+<footer class="footer"><div class="wrap footer-inner"><span>© 2026–2027 BO-CHEN YEH</span><a href="#top">Back to top ↑</a></div></footer>
+<div id="toast" role="status" hidden></div>
+<script>
+(() => {
+  "use strict";
+  // Configuration: keep the date explicit so visitors worldwide see Taipei's midnight.
+  const CONFIG = Object.freeze({
+    version: "1.0.0",
+    target: "2027-01-01T00:00:00+08:00",
+    url: "https://yehbochen0225-cmd.github.io/1151227/",
+    title: "The Next Chapter — 2027",
+    shareText: "願所有過往皆為序章，所有未來皆值得期待。新年快樂！ — BO-CHEN YEH"
+  });
+
+  // Countdown module — no external dependencies or server-side clock.
+  const target = Date.parse(CONFIG.target);
+  const clock = document.getElementById("clock");
+  const celebration = document.getElementById("celebration");
+  const units = {};
+  document.querySelectorAll("[data-unit]").forEach(el => units[el.dataset.unit] = el);
+  let timer = null;
+  let celebrated = false;
+  function tick(now = Date.now()) {
+    const total = Math.max(0, Math.ceil((target - now) / 1000));
+    const values = {days:Math.floor(total/86400),hours:Math.floor(total/3600)%24,minutes:Math.floor(total/60)%60,seconds:total%60};
+    Object.keys(values).forEach(key => units[key].textContent = String(values[key]).padStart(2,"0"));
+    if (now >= target && !celebrated) {
+      celebrated = true;
+      clock.hidden = true;
+      celebration.hidden = false;
+      document.getElementById("countdown-title").textContent = "Welcome to 2027.";
+      document.getElementById("countdown-copy").textContent = "新的旅程，從此刻開始。";
+      if(timer !== null) window.clearInterval(timer);
+      window.dispatchEvent(new Event("newyear"));
+    }
+    return total;
+  }
+
+  // Share module — native sharing on supported devices, copy or manual fallback.
+  const toast = document.getElementById("toast");
+  let toastTimer;
+  function notify(message) {
+    toast.textContent = message; toast.hidden = false;
+    window.clearTimeout(toastTimer);
+    toastTimer = window.setTimeout(() => { toast.hidden = true; }, 3500);
+  }
+  async function share() {
+    const data = {title:CONFIG.title,text:CONFIG.shareText,url:CONFIG.url};
+    if (navigator.share) {
+      try { await navigator.share(data); return; }
+      catch (error) { if (error && error.name === "AbortError") return; }
+    }
+    if (navigator.clipboard && window.isSecureContext) {
+      try { await navigator.clipboard.writeText(CONFIG.url); notify("網址已複製，將祝福分享給重要的人。"); return; }
+      catch (_) { /* manual fallback below */ }
+    }
+    window.prompt("複製網站網址，分享新年祝福：", CONFIG.url);
+  }
+  document.querySelectorAll("[data-share]").forEach(btn => btn.addEventListener("click",share));
+
+  // Lightweight visual ambience — decorative only, paused when offscreen/hidden.
+  const canvas = document.getElementById("ambient");
+  const ctx = canvas.getContext("2d");
+  const motion = window.matchMedia("(prefers-reduced-motion: reduce)");
+  let width=0,height=0,particles=[],frame=0,visible=true,burst=0;
+  function resize() {
+    if(!ctx)return;
+    const rect=canvas.getBoundingClientRect(),dpr=Math.min(window.devicePixelRatio||1,2);
+    width=rect.width;height=rect.height;
+    canvas.width=Math.round(width*dpr);canvas.height=Math.round(height*dpr);
+    ctx.setTransform(dpr,0,0,dpr,0,0);
+    particles=Array.from({length:Math.min(65,Math.max(20,Math.round(width/23)))},()=>({
+      x:Math.random()*width,y:Math.random()*height,r:.4+Math.random()*1.2,v:.07+Math.random()*.21,phase:Math.random()*Math.PI*2
+    }));
+    if(motion.matches)paint(0,false);
+  }
+  function paint(time,move) {
+    if(!ctx)return;
+    ctx.clearRect(0,0,width,height);
+    particles.forEach(p=>{
+      if(move){p.y-=p.v*(burst>0?2:1);if(p.y<0){p.y=height;p.x=Math.random()*width;}}
+      const alpha=.12+.30*(.5+.5*Math.sin(time*.0006+p.phase));
+      ctx.fillStyle="rgba(222,193,136,"+alpha+")";ctx.beginPath();ctx.arc(p.x,p.y,p.r,0,Math.PI*2);ctx.fill();
+    });
+    if(burst>0)burst--;
+  }
+  function run(time) {frame=0;if(motion.matches||document.hidden||!visible)return;paint(time,true);frame=requestAnimationFrame(run);}
+  function syncMotion(){if(frame){cancelAnimationFrame(frame);frame=0;}if(motion.matches){paint(0,false);}else if(visible&&!document.hidden&&ctx){frame=requestAnimationFrame(run);}}
+  if(ctx){
+    resize();
+    if("ResizeObserver" in window){new ResizeObserver(resize).observe(canvas);}else{window.addEventListener("resize",resize);}
+    if("IntersectionObserver" in window){new IntersectionObserver(entries=>{visible=entries[0].isIntersecting;syncMotion();}).observe(canvas);}
+    document.addEventListener("visibilitychange",syncMotion);
+    if(motion.addEventListener)motion.addEventListener("change",syncMotion);else if(motion.addListener)motion.addListener(syncMotion);
+    window.addEventListener("newyear",()=>{burst=180;});
+    syncMotion();
+  }
+  if(tick()>0)timer=window.setInterval(tick,250);
+})();
+</script>
+</body>
+</html>

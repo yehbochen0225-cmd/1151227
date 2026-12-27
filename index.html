@@ -1214,8 +1214,8 @@ body{background:#101113}
   if(!Array.isArray(guestNotes))guestNotes=[];
   const likeLabel=(key,website=false)=>liked[key]?(website?"♥ 已喜歡網站":"♥ 已喜歡"):(website?"♡ 喜歡這個網站":"♡ 喜歡");
   function updateLikeButton(b,key,website=false){b.setAttribute("aria-pressed",String(!!liked[key]));b.textContent=likeLabel(key,website);}
-  function noteCount(key){return guestNotes.filter(n=>n.photo===key).length;}
-  function updateNoteButton(b,key){const n=noteCount(key);b.textContent=n?"留言 · "+n:"留言";b.setAttribute("aria-label","留言："+(photoData.find(p=>p.name===key)?.zh||"整個網站"));}
+  function guestNoteCount(key){return guestNotes.filter(n=>n.photo===key).length;}
+  function updateNoteButton(b,key){const n=guestNoteCount(key);b.textContent=n?"留言 · "+n:"留言";b.setAttribute("aria-label","留言："+(photoData.find(p=>p.name===key)?.zh||"整個網站"));}
   function toggleLike(key){liked[key]=!liked[key];saveLocal("likesV2",liked);refreshSocial();}
   function goToGuest(key){
     if(galleryDialog.open)closeGallery();

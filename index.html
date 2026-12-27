@@ -280,6 +280,81 @@ html{scroll-padding-top:115px}.header-inner{height:auto;min-height:92px;display:
 @media(max-width:760px){.hero-portrait{min-height:0;width:100%;padding:18px 0 39px}.portrait-frame{width:min(79%,350px)}.hero-portrait .orbit{width:min(95%,440px)}.hero-portrait .orbit.inner{width:min(84%,390px)}.portrait-year{bottom:2%;right:4%;font-size:64px}.gallery-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.gallery-grid[data-filter="all"] .gallery-item:last-child{grid-column:span 2}.gallery-grid[data-filter="all"] .gallery-item:last-child .photo-open{aspect-ratio:2/1}.gallery-caption{padding:11px}.gallery-caption strong{font-size:19px}.gallery-caption .photo-zh{font-size:11px}.gallery-filter{padding:8px 12px;font-size:11px}.gallery-utility{margin-bottom:15px}.dialog-body{grid-template-columns:1fr}.dialog-photo{min-height:0;padding:10px}.dialog-photo img{max-height:48dvh}.dialog-info{padding:18px 21px}.dialog-info h3{font-size:29px}.dialog-info .dialog-zh{font-size:15px;margin-bottom:6px}.dialog-info .dialog-date{margin-bottom:7px}.dialog-nav{margin-top:15px}.gallery-dialog-head{padding:10px 15px}.gallery-dialog{max-height:calc(100dvh - 18px)}}
 @media(max-width:375px){.portrait-caption span{font-size:9px}.portrait-caption a{font-size:10px}.gallery-filter{padding:7px 9px}.gallery-caption strong{font-size:17px}}
 
+
+/* ===== V1.3 | Cinematic photo stories; photoData + storyChapters are the source of truth ===== */
+.story-experience{margin:0 0 54px;border:1px solid var(--line);background:#151515;box-shadow:0 16px 65px #0004}
+.story-intro{padding:clamp(20px,3.4vw,40px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.7fr);gap:20px;align-items:end;border-bottom:1px solid var(--line)}
+.story-intro h3{font:400 clamp(33px,4vw,50px)/1.12 var(--serif);letter-spacing:-.035em;margin:7px 0 3px;color:var(--cream)}
+.story-intro h3 em{color:var(--gold-light);font-weight:400}
+.story-intro p:last-child{margin:0;color:var(--muted);font-size:13px;line-height:1.8}
+.story-stage{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);min-height:520px}
+.story-visual{position:relative;display:grid;place-items:center;overflow:hidden;min-height:520px;isolation:isolate;background:radial-gradient(ellipse at 48% 45%,#292721,#0b0c0d 77%)}
+.story-visual:before{content:"";position:absolute;inset:14px;border:1px solid #c9ad7830;pointer-events:none;z-index:2}
+.story-visual:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#0a0a0bd9 0%,transparent 28%,transparent 75%,#0a0a0b9c 100%);pointer-events:none;z-index:1}
+.story-frame{position:absolute;inset:0;display:grid;place-items:center;overflow:hidden}
+.story-motion-img{width:100%;height:100%;object-fit:contain;min-height:0;min-width:0;display:block;animation:storyMotion 22s ease-in-out both,storyReveal .55s ease-out both;animation-play-state:paused,running;--motion-start:scale(1);--motion-end:scale(1.06)}
+.story-motion-img[data-motion="rise"]{--motion-start:scale(1.045) translateY(1%);--motion-end:scale(1.11) translateY(-2%)}
+.story-motion-img[data-motion="forward"]{--motion-start:scale(1);--motion-end:scale(1.09) translateY(-1%)}
+.story-motion-img[data-motion="lines"]{--motion-start:scale(1.07) translateX(2%);--motion-end:scale(1.07) translateX(-2%)}
+.story-motion-img[data-motion="corridor"]{--motion-start:scale(1);--motion-end:scale(1.09)}
+.story-motion-img[data-motion="city"]{--motion-start:scale(1.065) translateX(-2%);--motion-end:scale(1.075) translateX(2%)}
+.story-motion-img[data-motion="portrait"]{--motion-start:scale(1.0);--motion-end:scale(1.045)}
+.story-motion-img[data-motion="withdraw"]{--motion-start:scale(1.055);--motion-end:scale(1)}
+.story-experience[data-playing="true"] .story-motion-img{animation-play-state:running,running}
+@keyframes storyMotion{from{transform:var(--motion-start)}to{transform:var(--motion-end)}}
+@keyframes storyReveal{from{opacity:.2}to{opacity:1}}
+.story-visual-meta{position:absolute;z-index:3;top:27px;left:30px;right:30px;display:flex;justify-content:space-between;gap:8px;color:#f5e7c5;font-size:10px;letter-spacing:.12em;text-shadow:0 2px 10px #000}
+.story-visual-caption{position:absolute;z-index:3;bottom:26px;left:30px;right:30px;display:flex;justify-content:space-between;align-items:end;gap:10px;text-shadow:0 2px 12px #000}
+.story-visual-caption strong{font:italic 400 clamp(22px,3vw,36px)/1.1 var(--serif);color:#fff9ed}
+.story-visual-caption span{font-size:11px;color:#f5e7c5}
+.story-copy{padding:clamp(25px,4vw,56px);display:flex;flex-direction:column;justify-content:center;min-width:0;background:linear-gradient(145deg,#211e19,#171719 65%)}
+.story-copy .story-chapter-label{color:var(--gold);font-size:10px;letter-spacing:.13em;margin:0 0 13px}
+.story-copy h4{font-size:clamp(23px,2.1vw,32px);font-weight:500;line-height:1.4;letter-spacing:.04em;margin:0 0 16px;overflow-wrap:anywhere}
+.story-copy .story-body p{color:#d4cdc1;font-size:14px;line-height:1.95;margin:0 0 12px}
+.story-quote{color:var(--gold-light);font-size:15px;line-height:1.8;border-left:2px solid var(--gold);padding:2px 0 2px 15px;margin:12px 0 18px}
+.story-copy .story-original{align-self:flex-start;margin-top:10px;padding:7px 0;background:none;border:0;border-bottom:1px solid var(--line);color:var(--gold-light);font-size:12px}
+.story-copy .story-original:hover{border-color:var(--gold)}
+.story-controls{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:13px 22px;padding:18px clamp(16px,3vw,35px);align-items:center;border-top:1px solid var(--line);background:#101113}
+.story-control-actions{display:flex;align-items:center;gap:8px}
+.story-control-btn{background:#171819;color:var(--cream);border:1px solid var(--line);min-height:43px;padding:7px 14px;line-height:1.4;white-space:nowrap;font-size:12px}
+.story-control-btn:hover:not(:disabled){border-color:var(--gold)}
+.story-control-btn.story-play{border-color:var(--gold);color:#15130e;background:var(--gold);font-weight:600;min-width:112px}
+.story-progress-wrap{min-width:0;display:flex;flex-direction:column;gap:6px}
+.story-status{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:11px;letter-spacing:.025em;color:var(--muted)}
+.story-status strong{color:var(--gold-light);font-variant-numeric:tabular-nums}
+.story-progress{width:100%;height:3px;display:block;border:0;background:#34302b;appearance:none;accent-color:var(--gold)}
+.story-progress::-webkit-progress-bar{background:#34302b}.story-progress::-webkit-progress-value{background:var(--gold)}.story-progress::-moz-progress-bar{background:var(--gold)}
+.story-index{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));background:#161719;border-top:1px solid var(--line)}
+.story-group{display:flex;flex-direction:column;gap:13px;padding:19px 14px;min-width:0;border-right:1px solid var(--line)}
+.story-group:last-child{border-right:0}
+.story-group h5{font:400 21px/1.25 var(--serif);margin:0;color:var(--cream)}
+.story-group h5 span{display:block;color:var(--gold);font:400 12px/1.55 var(--sans);margin-top:5px}
+.story-group .chapter-intro{margin:0;min-height:3.2em;color:var(--muted);font-size:11px;line-height:1.65}
+.story-jump{width:100%;min-width:0;display:grid;grid-template-columns:48px minmax(0,1fr);gap:9px;align-items:center;text-align:left;background:#1a1b1d;border:1px solid var(--line);color:var(--cream);padding:6px;transition:border-color .2s,background .2s}
+.story-jump img{width:48px;height:48px;object-fit:cover;display:block}
+.story-jump span{display:block;min-width:0}
+.story-jump .jump-title{font-size:12px;line-height:1.45;overflow-wrap:anywhere}
+.story-jump .jump-meta{font-size:10px;line-height:1.5;margin-top:2px;color:var(--muted)}
+.story-jump[aria-current="true"]{border-color:var(--gold);background:#29241c}.story-jump:hover{border-color:var(--gold)}
+.story-note{margin:0;padding:12px clamp(16px,3vw,35px);border-top:1px solid var(--line);font-size:11px;color:var(--muted);line-height:1.75;background:#141415}
+.gallery-library-head{display:flex;align-items:end;justify-content:space-between;gap:15px;margin-bottom:22px}
+.gallery-library-head h3{font:400 clamp(27px,3vw,38px)/1.15 var(--serif);color:var(--cream);margin:0}
+.gallery-library-head p{font-size:12px;color:var(--muted);margin:0}
+.gallery-caption .photo-story-excerpt{font-size:12px;line-height:1.7;color:#cfc8ba;margin:7px 0 1px}
+.gallery-caption .photo-story-cta{border:0;border-bottom:1px solid var(--line);background:none;color:var(--gold-light);font-size:11px;text-align:left;padding:5px 0 3px;align-self:flex-start}
+.gallery-caption .photo-story-cta:hover{border-color:var(--gold)}
+.dialog-body{grid-template-columns:minmax(0,1fr) minmax(300px,.85fr)}
+.dialog-info{justify-content:flex-start;padding:25px 28px}
+.dialog-info .dialog-headline{font-size:18px;font-weight:500;line-height:1.5; margin:10px 0;color:var(--cream)}
+.dialog-info .dialog-story p{font-size:13px;line-height:1.85;color:#d3cdc1;margin:0 0 10px}
+.dialog-info .story-quote{font-size:13px;margin:7px 0 8px}
+.dialog-info .dialog-date{margin-bottom:5px}
+.dialog-nav{margin-top:15px}
+@media(max-width:920px){.story-stage{min-height:470px}.story-visual{min-height:470px}.story-copy{padding:26px}.story-index{grid-template-columns:repeat(2,minmax(0,1fr))}.story-group:nth-child(2){border-right:0}.story-group:nth-child(-n+2){border-bottom:1px solid var(--line)}}
+@media(max-width:760px){.story-intro{grid-template-columns:1fr;gap:7px}.story-stage{grid-template-columns:1fr;min-height:0}.story-visual{min-height:0;aspect-ratio:1/1}.story-visual-meta{top:23px;left:24px;right:24px}.story-visual-caption{bottom:22px;left:24px;right:24px}.story-copy{padding:24px 21px;min-height:340px}.story-controls{grid-template-columns:1fr;gap:13px}.story-control-actions{justify-content:center}.story-group{padding:14px 10px;gap:10px}.story-group h5{font-size:19px}.story-group .chapter-intro{min-height:3.4em}.story-jump{grid-template-columns:38px minmax(0,1fr);gap:7px}.story-jump img{width:38px;height:42px}.story-jump .jump-title{font-size:11px}.story-jump .jump-meta{font-size:9px}.story-experience{margin-bottom:38px}.gallery-library-head{display:block}.gallery-library-head p{margin-top:6px}.dialog-body{grid-template-columns:1fr}.dialog-info{padding:18px 21px}.gallery-caption .photo-story-excerpt{font-size:11px}}
+@media(max-width:380px){.story-group{padding:11px 7px}.story-jump{grid-template-columns:29px minmax(0,1fr);gap:5px;padding:4px}.story-jump img{width:29px;height:37px}.story-control-btn{padding:8px 12px}.story-control-btn.story-play{min-width:100px}.story-copy{padding:21px 16px}}
+@media(prefers-reduced-motion:reduce){.story-motion-img{animation:none!important;transform:none!important}.story-jump,.photo-open img{transition:none!important}.photo-open:hover img{transform:none!important}}
+
 </style>
 </head>
 <body>
@@ -289,7 +364,7 @@ html{scroll-padding-top:115px}.header-inner{height:auto;min-height:92px;display:
   <div class="wrap header-inner">
     <a href="#top" class="wordmark" aria-label="THE NEXT CHAPTER 回到首頁"><span class="mark" aria-hidden="true"></span><span class="brand">THE NEXT CHAPTER<small>2026 — 2027</small></span></a>
     <nav aria-label="主要導覽">
-      <a href="#reflection">年末回顧</a><a href="#gallery">影像長廊</a><a href="#outlook">新年展望</a><a href="#countdown">跨年倒數</a><a href="#studio">祝福工坊</a>
+      <a href="#reflection">年末回顧</a><a href="#gallery">影像故事</a><a href="#outlook">新年展望</a><a href="#countdown">跨年倒數</a><a href="#studio">祝福工坊</a>
     </nav>
     <button type="button" class="nav-share" data-share>分享祝福 <span aria-hidden="true">↗</span></button>
   </div>
@@ -365,13 +440,49 @@ html{scroll-padding-top:115px}.header-inner{height:auto;min-height:92px;display:
     </div>
   </section>
 
-  <!-- MODULE 07 | Selected photographs from the user's public Instagram account -->
+  <!-- MODULE 07 | V1.3: Photo story player, chapter index, archive + accessible original-image dialog -->
   <section class="section photo-gallery" id="gallery" aria-labelledby="gallery-title">
     <div class="wrap">
       <div class="section-title">
-        <div><p class="eyebrow">Through my lens · 2026</p><h2 id="gallery-title">Moments in <em>focus.</em></h2></div>
-        <p class="section-lead">有些回憶不必用太多文字訴說。從人像、山林、城市與建築，讓光影保留這一年的獨特片刻。</p>
+        <div><p class="eyebrow">Through my lens · 2026</p><h2 id="gallery-title">Moments in <em>motion.</em></h2></div>
+        <p class="section-lead">用影像記住曾經，用故事理解此刻。從山林、建築、城市到人像，一同翻開這一年的影像篇章。</p>
       </div>
+
+      <!-- V1.3 | Story player. All seven chapters are generated from the same photoData records as the archive and dialog. -->
+      <div class="story-experience" id="stories" data-playing="false" aria-labelledby="story-experience-title">
+        <div class="story-intro">
+          <div><p class="eyebrow">A visual diary · 2026</p><h3 id="story-experience-title">Every frame, <em>a story.</em></h3></div>
+          <p>七幅影像，四個主題。依序閱讀，或選擇動態播放，讓這些片刻慢慢走過眼前。</p>
+        </div>
+        <div class="story-stage" id="story-stage">
+          <div class="story-visual">
+            <div class="story-frame" id="story-frame"><img class="story-motion-img" src="assets/gallery/mist-forest.jpg" alt="藍色霧氣中的高聳樹林" loading="lazy" data-motion="rise"></div>
+            <div class="story-visual-meta"><span id="story-frame-no">01 / 07</span><span id="story-date">2026.10.09</span></div>
+            <div class="story-visual-caption"><strong id="story-image-title">Beyond the trees</strong><span id="story-motion-label">林間仰移</span></div>
+          </div>
+          <article class="story-copy" aria-live="polite" aria-atomic="true">
+            <p class="story-chapter-label" id="story-chapter">THE JOURNEY · 探索與未知</p>
+            <h4 id="story-headline">霧裡的世界，也有光</h4>
+            <div class="story-body" id="story-body"><p>藍色薄霧籠罩高聳的樹林，近處的樹幹清晰，遠處逐漸融入寧靜的色調。視線向上延伸，像一封還未讀完的信。</p><p>未知不一定令人不安，也可以是一種留白。年末回望時，把那些尚未明朗的問題暫時交給時間，仍然能在眼前的風景裡找到平靜。</p></div>
+            <blockquote class="story-quote" id="story-quote">即使遠方尚未清晰，心裡仍可以有光。</blockquote>
+            <button class="story-original" type="button" id="story-original">查看完整原圖與貼文 ↗</button>
+          </article>
+        </div>
+        <div class="story-controls" role="group" aria-label="影像故事播放控制">
+          <div class="story-progress-wrap">
+            <div class="story-status"><strong id="story-count">01 / 07</strong><span id="story-state" role="status">自由閱讀 · 選擇播放以啟動動畫</span></div>
+            <progress class="story-progress" id="story-progress" value="0" max="22000" aria-label="本篇故事播放進度"></progress>
+          </div>
+          <div class="story-control-actions">
+            <button class="story-control-btn" type="button" id="story-prev" aria-label="上一篇故事">← 上一篇</button>
+            <button class="story-control-btn story-play" type="button" id="story-play" aria-pressed="false">▶ 動態播放</button>
+            <button class="story-control-btn" type="button" id="story-next" aria-label="下一篇故事">下一篇 →</button>
+          </div>
+        </div>
+        <div class="story-index" id="story-index" aria-label="四個主題與全部故事"></div>
+        <p class="story-note">故事為依據影像意象創作的文學短篇，非 Instagram 原文或個人經歷紀錄。動態播放每篇約 22 秒，可暫停、切換或單篇閱讀；影像原檔不變。</p>
+      </div>
+      <div class="gallery-library-head"><h3>Photo archive.</h3><p>依類別探索所有影像，開啟照片即可閱讀完整故事。</p></div>
       <div class="gallery-utility">
         <div class="gallery-filters" role="group" aria-label="影像主題篩選">
           <button type="button" class="gallery-filter" data-gallery-filter="all" aria-pressed="true">全部</button>
@@ -391,14 +502,14 @@ html{scroll-padding-top:115px}.header-inner{height:auto;min-height:92px;display:
         <figure class="gallery-item" data-category="life"><button class="photo-open" type="button" data-photo="5" aria-label="放大 城市暖光"><img src="assets/gallery/street-lights.jpg" alt="夜間街景、暖色燈光與遠處人群" loading="lazy" decoding="async"></button><figcaption class="gallery-caption"><strong>City afterglow</strong><span class="photo-zh">城市暖光</span><span class="photo-date">2026.10.16</span></figcaption></figure>
         <figure class="gallery-item" data-category="nature"><button class="photo-open" type="button" data-photo="6" aria-label="放大 林間深處"><img src="assets/gallery/mist-forest.jpg" alt="藍色霧氣中的高聳樹林" loading="lazy" decoding="async"></button><figcaption class="gallery-caption"><strong>Beyond the trees</strong><span class="photo-zh">林間深處</span><span class="photo-date">2026.10.09</span></figcaption></figure>
       </div>
-      <div class="gallery-footer"><p>選自 @yehbochen 的公開 Instagram 貼文。點選照片可查看完整影像。</p><a class="source-link" href="https://www.instagram.com/yehbochen/" target="_blank" rel="noopener noreferrer">Instagram · @yehbochen ↗</a></div>
+      <div class="gallery-footer"><p>選自 @yehbochen 的公開 Instagram 貼文。點選照片可查看完整原圖及專屬影像故事。</p><a class="source-link" href="https://www.instagram.com/yehbochen/" target="_blank" rel="noopener noreferrer">Instagram · @yehbochen ↗</a></div>
     </div>
   </section>
   <dialog class="gallery-dialog" id="gallery-dialog" aria-labelledby="dialog-photo-title">
     <div class="gallery-dialog-head"><span class="module-label">The Next Chapter · Photo journal</span><button type="button" class="dialog-close" id="gallery-close" aria-label="關閉照片">×</button></div>
     <div class="dialog-body">
       <div class="dialog-photo"><img id="dialog-image" alt=""></div>
-      <div class="dialog-info"><h3 id="dialog-photo-title"></h3><p class="dialog-zh" id="dialog-photo-zh"></p><p class="dialog-date" id="dialog-date"></p><a class="source-link" id="dialog-source" href="https://www.instagram.com/yehbochen/" target="_blank" rel="noopener noreferrer">查看 Instagram 原始貼文 ↗</a>
+      <div class="dialog-info"><h3 id="dialog-photo-title"></h3><p class="dialog-zh" id="dialog-photo-zh"></p><p class="dialog-date" id="dialog-date"></p><h4 class="dialog-headline" id="dialog-headline"></h4><div class="dialog-story" id="dialog-story"></div><blockquote class="story-quote" id="dialog-quote"></blockquote><a class="source-link" id="dialog-source" href="https://www.instagram.com/yehbochen/" target="_blank" rel="noopener noreferrer">查看 Instagram 原始貼文 ↗</a>
         <div class="dialog-nav"><button type="button" id="gallery-prev" aria-label="上一張">←</button><span id="gallery-position" role="status"></span><button type="button" id="gallery-next" aria-label="下一張">→</button></div>
       </div>
     </div>
@@ -660,23 +771,317 @@ html{scroll-padding-top:115px}.header-inner{height:auto;min-height:92px;display:
 
 
   // V1.2 — gallery controls and full-image viewer. Only local assets are loaded.
-  const photoData=[{"name":"portrait-wolf","id":"DhQDF-ZTVWp","cat":"portrait","title":"Stillness","zh":"靜謐肖像","date":"2026.12.22","alt":"暗色背景下的人物側面肖像與狼"},{"name":"forest-road","id":"Dg2T5qQk0pF","cat":"nature","title":"Into the mist","zh":"霧中的山徑","date":"2026.12.12","alt":"山林與蜿蜒道路"},{"name":"street-portrait","id":"Df_ssGLk5Ay","cat":"portrait","title":"A living moment","zh":"生活中的片刻","date":"2026.11.20","alt":"街頭場景中的人物肖像"},{"name":"heritage","id":"De0VuWfTTfd","cat":"architecture","title":"Through time","zh":"光影廊道","date":"2026.10.22","alt":"木色屋簷與柱列的建築廊道"},{"name":"architecture","id":"DemCBj2Tg06","cat":"architecture","title":"Lines & silence","zh":"空間與線條","date":"2026.10.17","alt":"黑白建築空間與規律線條"},{"name":"street-lights","id":"DejjpxDE62F","cat":"life","title":"City afterglow","zh":"城市暖光","date":"2026.10.16","alt":"夜間街景、暖色燈光與遠處人群"},{"name":"mist-forest","id":"DeTRwW5k2lG","cat":"nature","title":"Beyond the trees","zh":"林間深處","date":"2026.10.09","alt":"藍色霧氣中的高聳樹林"}];
+  const photoData=[
+  {
+    "name": "portrait-wolf",
+    "id": "DhQDF-ZTVWp",
+    "cat": "portrait",
+    "title": "Stillness",
+    "zh": "靜謐肖像",
+    "date": "2026.12.22",
+    "alt": "暗色背景下的人物側面肖像與狼",
+    "chapter": "renewal",
+    "headline": "在沉默裡，與自己並肩",
+    "body": [
+      "暗色之中，人的側影與狼相對而立。光停在輪廓邊緣，沒有多餘的喧鬧，卻讓目光多了幾分沉著。",
+      "這幅影像像是歲末的一次停頓：把不必解釋的過往留在身後，保有溫柔，也保有面對未知的力量。"
+    ],
+    "quote": "願新的一年，仍有自己的步伐，也有不必逞強的勇氣。",
+    "motion": "withdraw",
+    "motionName": "沉靜拉遠"
+  },
+  {
+    "name": "forest-road",
+    "id": "Dg2T5qQk0pF",
+    "cat": "nature",
+    "title": "Into the mist",
+    "zh": "霧中的山徑",
+    "date": "2026.12.12",
+    "alt": "山林與蜿蜒道路",
+    "chapter": "journey",
+    "headline": "看不見終點，也值得出發",
+    "body": [
+      "蜿蜒的道路從山林中延伸，霧氣遮住遠方，只把眼前的一小段路交給觀看者。綠意與層層山影，讓前方顯得未知，卻並不急迫。",
+      "有時人生不需要先看清全程，才能決定出發。走過每一個轉彎，答案也許會在行進之中慢慢出現。"
+    ],
+    "quote": "不必看見整條路，只要願意走出下一步。",
+    "motion": "forward",
+    "motionName": "沿路慢推"
+  },
+  {
+    "name": "street-portrait",
+    "id": "Df_ssGLk5Ay",
+    "cat": "portrait",
+    "title": "A living moment",
+    "zh": "生活中的片刻",
+    "date": "2026.11.20",
+    "alt": "街頭場景中的人物肖像",
+    "chapter": "everyday",
+    "headline": "把普通的一刻留給自己",
+    "body": [
+      "街頭的光落在人像與生活的背景之間。畫面沒有刻意追求盛大的場景，卻讓平常的一瞬間有了自己的位置。",
+      "在忙碌與期待之間，仍值得為自己停留。生活並非只有達成目標的日子才值得記住，那些不經意的片刻也是歲月的一部分。"
+    ],
+    "quote": "不必等到完美，今天的自己就值得被記得。",
+    "motion": "portrait",
+    "motionName": "人像緩推"
+  },
+  {
+    "name": "heritage",
+    "id": "De0VuWfTTfd",
+    "cat": "architecture",
+    "title": "Through time",
+    "zh": "光影廊道",
+    "date": "2026.10.22",
+    "alt": "木色屋簷與柱列的建築廊道",
+    "chapter": "time",
+    "headline": "穿過光影，也穿過時間",
+    "body": [
+      "木色屋簷與排列的柱列延展出深長的廊道。光影沿著建築的節奏落下，彷彿把時間分成一段段可以凝望的距離。",
+      "空間讓人感受到持續與變化並存：有些事物值得保留，有些路則必須向前。歲月的美，不只在嶄新，也在留下痕跡之後的溫度。"
+    ],
+    "quote": "讓歲月留下深度，讓前行保有從容。",
+    "motion": "corridor",
+    "motionName": "廊道縱深"
+  },
+  {
+    "name": "architecture",
+    "id": "DemCBj2Tg06",
+    "cat": "architecture",
+    "title": "Lines & silence",
+    "zh": "空間與線條",
+    "date": "2026.10.17",
+    "alt": "黑白建築空間與規律線條",
+    "chapter": "time",
+    "headline": "在秩序之中，找到自由",
+    "body": [
+      "黑白建築的線條彼此交錯，比例、方向與留白構成清晰的秩序。當色彩退到背景，結構本身就成為畫面的語言。",
+      "就像為生活建立一個可靠的框架，秩序不必是束縛。它可以讓人分清真正重要的事，留出足夠空間給未知的可能。"
+    ],
+    "quote": "越清楚自己珍惜什麼，越能自由地向前。",
+    "motion": "lines",
+    "motionName": "線條橫移"
+  },
+  {
+    "name": "street-lights",
+    "id": "DejjpxDE62F",
+    "cat": "life",
+    "title": "City afterglow",
+    "zh": "城市暖光",
+    "date": "2026.10.16",
+    "alt": "夜間街景、暖色燈光與遠處人群",
+    "chapter": "everyday",
+    "headline": "城市的夜，有自己的溫度",
+    "body": [
+      "夜色中的街景被暖光點亮，遠處人影和燈火讓深色的畫面多了一份生活氣息。城市在一天接近尾聲時，仍保留著小小的熱鬧。",
+      "不必每一次相遇都轟轟烈烈。一盞燈、一段路，或是身旁存在的陪伴，都可能讓平常的夜晚成為值得收藏的一頁。"
+    ],
+    "quote": "願每一段平凡日常，都能留下一盞溫暖的燈。",
+    "motion": "city",
+    "motionName": "暖光橫移"
+  },
+  {
+    "name": "mist-forest",
+    "id": "DeTRwW5k2lG",
+    "cat": "nature",
+    "title": "Beyond the trees",
+    "zh": "林間深處",
+    "date": "2026.10.09",
+    "alt": "藍色霧氣中的高聳樹林",
+    "chapter": "journey",
+    "headline": "霧裡的世界，也有光",
+    "body": [
+      "藍色薄霧籠罩高聳的樹林，近處的樹幹清晰，遠處逐漸融入寧靜的色調。視線向上延伸，像一封還未讀完的信。",
+      "未知不一定令人不安，也可以是一種留白。年末回望時，把那些尚未明朗的問題暫時交給時間，仍然能在眼前的風景裡找到平靜。"
+    ],
+    "quote": "即使遠方尚未清晰，心裡仍可以有光。",
+    "motion": "rise",
+    "motionName": "林間仰移"
+  }
+];
+  // Chapter order is editorial, not post chronology. Each story is defined once above.
+  // Add an image record, story fields and its photo index to the appropriate chapter to extend the experience.
+  const storyChapters=[
+  {
+    "id": "journey",
+    "en": "The Journey",
+    "zh": "探索與未知",
+    "intro": "穿越霧氣，學會在不確定中前行。",
+    "photos": [
+      6,
+      1
+    ]
+  },
+  {
+    "id": "time",
+    "en": "Time & Order",
+    "zh": "時間與秩序",
+    "intro": "從建築的線條與光影，看見歲月留下的深度。",
+    "photos": [
+      4,
+      3
+    ]
+  },
+  {
+    "id": "everyday",
+    "en": "Everyday Grace",
+    "zh": "日常與溫度",
+    "intro": "為城市、人像，以及不經意的美好留下一頁。",
+    "photos": [
+      5,
+      2
+    ]
+  },
+  {
+    "id": "renewal",
+    "en": "Into 2027",
+    "zh": "沉著與新生",
+    "intro": "以靜謐的力量，迎向下一個篇章。",
+    "photos": [
+      0
+    ]
+  }
+];
+  // MODULE 07 | Story engine. Add photoData records + chapter references; archive, player and dialog update together.
   const galleryGrid=byId("gallery-grid"),galleryDialog=byId("gallery-dialog");
-  const galleryItems=[...document.querySelectorAll(".gallery-item")],galleryFilters=[...document.querySelectorAll("[data-gallery-filter]")];
-  let galleryFilter="all",visiblePhotos=photoData.map((_,i)=>i),photoIndex=0,returnFocus=null;
-  function renderGallery(){galleryGrid.dataset.filter=galleryFilter;visiblePhotos=photoData.map((_,i)=>i).filter(i=>galleryFilter==="all"||photoData[i].cat===galleryFilter);galleryItems.forEach((item,i)=>item.hidden=!visiblePhotos.includes(i));galleryFilters.forEach(button=>button.setAttribute("aria-pressed",String(button.dataset.galleryFilter===galleryFilter)));byId("gallery-count").textContent=visiblePhotos.length+" 張影像 · October — December 2026";}
+  const galleryFilters=[...document.querySelectorAll("[data-gallery-filter]")];
+  const storyOrder=storyChapters.flatMap(chapter=>chapter.photos);
+  const storyExperience=byId("stories"),storyProgress=byId("story-progress");
+  const storyDuration=22000;
+  let galleryFilter="all",visiblePhotos=photoData.map((_,i)=>i),photoIndex=0,returnFocus=null,dialogSequence=[];
+  let storyPosition=0,storyPlaying=false,storyElapsed=0,storyStart=0,storyFrameId=0;
+  const photoPath=p=>"assets/gallery/"+p.name+".jpg";
+  const postLink=p=>"https://www.instagram.com/yehbochen/p/"+p.id+"/";
+  const chapterFor=p=>storyChapters.find(chapter=>chapter.id===p.chapter);
+  const numberText=n=>String(n).padStart(2,"0");
+  function makeStoryElement(tag,cls,value){const el=document.createElement(tag);if(cls)el.className=cls;if(value!==undefined)el.textContent=value;return el;}
+  function writeStoryBody(el,paragraphs){el.replaceChildren(...paragraphs.map(t=>makeStoryElement("p",null,t)));}
+  function buildGallery(){
+    const cards=photoData.map((p,i)=>{
+      const figure=makeStoryElement("figure","gallery-item");figure.dataset.category=p.cat;figure.dataset.index=String(i);
+      const open=makeStoryElement("button","photo-open");open.type="button";open.dataset.photo=i;open.setAttribute("aria-label","查看完整影像及故事："+p.zh);
+      const img=makeStoryElement("img");img.src=photoPath(p);img.alt=p.alt;img.loading="lazy";img.decoding="async";open.append(img);
+      const caption=makeStoryElement("figcaption","gallery-caption");
+      const read=makeStoryElement("button","photo-story-cta","閱讀完整故事 ↗");read.type="button";read.dataset.photo=i;read.setAttribute("aria-label","閱讀故事："+p.headline);
+      caption.append(makeStoryElement("strong",null,p.title),makeStoryElement("span","photo-zh",p.zh),makeStoryElement("span","photo-date",p.date),makeStoryElement("p","photo-story-excerpt",p.headline),read);
+      figure.append(open,caption);return figure;
+    });
+    galleryGrid.replaceChildren(...cards);
+  }
+  buildGallery();
+  const galleryItems=[...galleryGrid.querySelectorAll(".gallery-item")];
+  function renderGallery(){
+    galleryGrid.dataset.filter=galleryFilter;
+    visiblePhotos=photoData.map((_,i)=>i).filter(i=>galleryFilter==="all"||photoData[i].cat===galleryFilter);
+    galleryItems.forEach((item,i)=>item.hidden=!visiblePhotos.includes(i));
+    galleryFilters.forEach(button=>button.setAttribute("aria-pressed",String(button.dataset.galleryFilter===galleryFilter)));
+    byId("gallery-count").textContent=visiblePhotos.length+" 張影像 · 2026";
+  }
   galleryFilters.forEach(button=>button.addEventListener("click",()=>{galleryFilter=button.dataset.galleryFilter;renderGallery();}));
-  function showPhoto(i){photoIndex=i;const p=photoData[i];const image=byId("dialog-image");image.src="assets/gallery/"+p.name+".jpg";image.alt=p.alt;byId("dialog-photo-title").textContent=p.title;byId("dialog-photo-zh").textContent=p.zh;byId("dialog-date").textContent=p.date+" · @yehbochen";byId("dialog-source").href="https://www.instagram.com/yehbochen/p/"+p.id+"/";byId("gallery-position").textContent=(visiblePhotos.indexOf(i)+1)+" / "+visiblePhotos.length;byId("gallery-prev").disabled=visiblePhotos.length<=1;byId("gallery-next").disabled=visiblePhotos.length<=1;}
-  function openPhoto(i,button){returnFocus=button;showPhoto(i);if(typeof galleryDialog.showModal==="function")galleryDialog.showModal();else galleryDialog.setAttribute("open","");byId("gallery-close").focus();}
+  function showPhoto(i){
+    photoIndex=i;const p=photoData[i],image=byId("dialog-image");
+    image.src=photoPath(p);image.alt=p.alt;
+    byId("dialog-photo-title").textContent=p.title;byId("dialog-photo-zh").textContent=p.zh;
+    byId("dialog-date").textContent=p.date+" · "+chapterFor(p).zh;
+    byId("dialog-headline").textContent=p.headline;writeStoryBody(byId("dialog-story"),p.body);byId("dialog-quote").textContent=p.quote;
+    byId("dialog-source").href=postLink(p);
+    byId("gallery-position").textContent=(dialogSequence.indexOf(i)+1)+" / "+dialogSequence.length;
+    byId("gallery-prev").disabled=dialogSequence.length<=1;byId("gallery-next").disabled=dialogSequence.length<=1;
+    galleryDialog.scrollTop=0;
+  }
+  function openPhoto(i,button,sequence=visiblePhotos){
+    pauseStory();returnFocus=button;dialogSequence=sequence.slice();
+    showPhoto(i);if(typeof galleryDialog.showModal==="function")galleryDialog.showModal();else galleryDialog.setAttribute("open","");
+    byId("gallery-close").focus();
+  }
   function closeGallery(){if(typeof galleryDialog.close==="function")galleryDialog.close();else{galleryDialog.removeAttribute("open");if(returnFocus)returnFocus.focus();}}
-  function movePhoto(direction){const pos=visiblePhotos.indexOf(photoIndex);if(visiblePhotos.length>1)showPhoto(visiblePhotos[(pos+direction+visiblePhotos.length)%visiblePhotos.length]);}
-  document.querySelectorAll("[data-photo]").forEach(button=>button.addEventListener("click",()=>openPhoto(Number(button.dataset.photo),button)));
+  function movePhoto(direction){const pos=dialogSequence.indexOf(photoIndex);if(dialogSequence.length>1)showPhoto(dialogSequence[(pos+direction+dialogSequence.length)%dialogSequence.length]);}
+  galleryGrid.querySelectorAll("[data-photo]").forEach(button=>button.addEventListener("click",()=>openPhoto(Number(button.dataset.photo),button)));
   byId("gallery-close").addEventListener("click",closeGallery);
   byId("gallery-prev").addEventListener("click",()=>movePhoto(-1));byId("gallery-next").addEventListener("click",()=>movePhoto(1));
   galleryDialog.addEventListener("click",e=>{if(e.target===galleryDialog){const r=galleryDialog.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)closeGallery();}});
   galleryDialog.addEventListener("keydown",e=>{if(e.key==="ArrowLeft"){e.preventDefault();movePhoto(-1);}else if(e.key==="ArrowRight"){e.preventDefault();movePhoto(1);}});
   galleryDialog.addEventListener("close",()=>{if(returnFocus)returnFocus.focus();});
   renderGallery();
+
+  // A deterministic, user-controlled 22-second timeline. The original source files are never transformed.
+  function buildStoryIndex(){
+    const groups=storyChapters.map(chapter=>{
+      const group=makeStoryElement("section","story-group");
+      const heading=makeStoryElement("h5",null,chapter.en);
+      heading.append(makeStoryElement("span",null,chapter.zh));
+      group.append(heading,makeStoryElement("p","chapter-intro",chapter.intro));
+      chapter.photos.forEach(i=>{
+        const p=photoData[i],position=storyOrder.indexOf(i);
+        const button=makeStoryElement("button","story-jump");button.type="button";button.dataset.storyPosition=position;
+        button.setAttribute("aria-label","閱讀第 "+(position+1)+" 篇："+p.headline);
+        const img=makeStoryElement("img");img.src=photoPath(p);img.alt="";img.loading="lazy";img.decoding="async";
+        const copy=makeStoryElement("span");
+        copy.append(makeStoryElement("span","jump-title",p.zh),makeStoryElement("span","jump-meta",numberText(position+1)+" · "+p.title));
+        button.append(img,copy);button.addEventListener("click",()=>selectStory(position));group.append(button);
+      });
+      return group;
+    });
+    byId("story-index").replaceChildren(...groups);
+  }
+  function updateStoryControls(){
+    storyExperience.dataset.playing=String(storyPlaying);
+    const play=byId("story-play"),atEnd=storyPosition===storyOrder.length-1&&storyElapsed>=storyDuration;
+    play.setAttribute("aria-pressed",String(storyPlaying));
+    play.textContent=storyPlaying?"Ⅱ 暫停":atEnd?"↻ 重新播放":"▶ 動態播放";
+    byId("story-prev").disabled=storyPosition===0;
+    byId("story-next").disabled=storyPosition>=storyOrder.length-1;
+    byId("story-state").textContent=storyPlaying?"播放中 · 每篇 22 秒":atEnd?"完整故事已播放完畢":storyElapsed>0?"已暫停 · 可繼續播放":"自由閱讀 · 選擇播放以啟動動畫";
+  }
+  function selectStory(position){
+    if(!Number.isInteger(position)||position<0||position>=storyOrder.length)return;
+    if(storyFrameId){cancelAnimationFrame(storyFrameId);storyFrameId=0;}
+    storyPosition=position;storyElapsed=0;storyProgress.value=0;
+    const p=photoData[storyOrder[position]],chapter=chapterFor(p);
+    const img=makeStoryElement("img","story-motion-img");img.src=photoPath(p);img.alt=p.alt;img.dataset.motion=p.motion;img.decoding="async";
+    byId("story-frame").replaceChildren(img);
+    const count=numberText(position+1)+" / "+numberText(storyOrder.length);
+    byId("story-frame-no").textContent=count;byId("story-count").textContent=count;
+    byId("story-image-title").textContent=p.title;byId("story-date").textContent=p.date;
+    byId("story-motion-label").textContent=p.motionName;byId("story-chapter").textContent=chapter.en.toUpperCase()+" · "+chapter.zh;
+    byId("story-headline").textContent=p.headline;writeStoryBody(byId("story-body"),p.body);byId("story-quote").textContent=p.quote;
+    byId("story-index").querySelectorAll("[data-story-position]").forEach(button=>{if(Number(button.dataset.storyPosition)===position)button.setAttribute("aria-current","true");else button.removeAttribute("aria-current");});
+    updateStoryControls();
+    if(storyPlaying){storyStart=performance.now();storyFrameId=requestAnimationFrame(storyTick);}
+  }
+  function storyTick(now){
+    storyFrameId=0;if(!storyPlaying)return;
+    storyElapsed=Math.min(storyDuration,now-storyStart);storyProgress.value=storyElapsed;
+    if(storyElapsed>=storyDuration){
+      if(storyPosition<storyOrder.length-1)selectStory(storyPosition+1);
+      else{storyPlaying=false;updateStoryControls();}
+    }else storyFrameId=requestAnimationFrame(storyTick);
+  }
+  function pauseStory(){
+    if(!storyPlaying)return;
+    storyElapsed=Math.min(storyDuration,Math.max(0,performance.now()-storyStart));
+    storyProgress.value=storyElapsed;storyPlaying=false;
+    if(storyFrameId){cancelAnimationFrame(storyFrameId);storyFrameId=0;}
+    updateStoryControls();
+  }
+  function playStory(){
+    if(storyPlaying){pauseStory();return;}
+    if(storyElapsed>=storyDuration)selectStory(storyPosition===storyOrder.length-1?0:storyPosition+1);
+    storyPlaying=true;storyStart=performance.now()-storyElapsed;updateStoryControls();storyFrameId=requestAnimationFrame(storyTick);
+  }
+  buildStoryIndex();selectStory(0);
+  byId("story-play").addEventListener("click",playStory);
+  byId("story-prev").addEventListener("click",()=>selectStory(storyPosition-1));
+  byId("story-next").addEventListener("click",()=>selectStory(storyPosition+1));
+  byId("story-original").addEventListener("click",e=>openPhoto(storyOrder[storyPosition],e.currentTarget,storyOrder));
+  storyExperience.addEventListener("keydown",e=>{
+    if(e.altKey||e.ctrlKey||e.metaKey)return;
+    if(e.key==="ArrowLeft"){e.preventDefault();selectStory(storyPosition-1);}
+    else if(e.key==="ArrowRight"){e.preventDefault();selectStory(storyPosition+1);}
+  });
+  document.addEventListener("visibilitychange",()=>{if(document.hidden)pauseStory();});
+  // Stop background playback outside the story section; resume only with an explicit user click.
+  if("IntersectionObserver" in window){new IntersectionObserver(entries=>{if(!entries[0].isIntersecting)pauseStory();},{threshold:0}).observe(storyExperience);}
 
   // Lightweight visual ambience — decorative only, paused when offscreen/hidden.
   const canvas = document.getElementById("ambient");

@@ -1,0 +1,60 @@
+{
+  "version": "2.9",
+  "title": "共鳴之旅：旅人狀態與頁面勾稽",
+  "implementation": "preview-v22/index.html",
+  "status": "browser-local interactive prototype; not a deployed database or live AI",
+  "source_study": "assets/research/arcana-v28-source-study.json",
+  "asset_strategy": {
+    "new_image_generation": 0,
+    "new_music_generation": 0,
+    "new_downloads": 0,
+    "historical_tarot": "reuse 78 verified source illustrations and six atlases",
+    "chapter_art": "reuse existing chapter-specific artwork and guardian atlas",
+    "audio": "reuse 16 existing independent tracks with existing transition controller",
+    "private_portraits": "only embedded in private acceptance HTML; original JPEG bytes, no pixel alterations, no public repository upload"
+  },
+  "actual_state": {
+    "storage": "localStorage arcana-v22-stage1",
+    "chapter_choice": "progress[world_id][scene_index] -> choice, result, evidence, informed, route, usedRelic, day, seq",
+    "chapter_seal": "chapterSeals[world_id] -> signature, seq, day; four binary choices, exact route required",
+    "observations": "inspected[world_id:scene_index] -> unique clue indices 0 or 1",
+    "relic_and_secret": "relic derived from first choice; relicUses[world_id:scene_index], secrets[world_id]",
+    "history": "history -> sequence-ordered story, revision, complete, event records; revisions include removed route records and prior seal",
+    "interpreted_daily": "daily[Asia/Taipei day], blessings[day], starHistory[day:sign], sign",
+    "pending_oracle": "openEvent -> topic, spread, unique cards, revealed indices, flipped; raw question is session-memory only",
+    "resume": "resumeChapter, visitedWorlds; twinProjection is derived, not a second persisted truth"
+  },
+  "actual_flows": {
+    "home": "journeyRecommendation: unfinished oracle, active current chapter, another active chapter, daily civilization card, next unexplored chapter, finale",
+    "map_book_journal": "shared twinProjection and append-only-in-normal-use history; map distinguishes new, active, unsealed and sealed",
+    "ritual_bridges": "civilization blessing, daily tarot suit, zodiac and classified question topic link into existing chapter scene; finance and health topics have no forced chapter",
+    "constellation": "chart and zodiac share one selected sign and one record per date/sign; symbolic reflection only, not ephemeris",
+    "reverse": "show consequences; on changed choice append prior route snapshot, clear only subsequent choices/evidence/relic uses in that chapter, invalidate its seal, preserve other worlds and daily/oracle records",
+    "gate": "4 completed scenes + exact signature to seal; 9 sealed worlds to open finale; replaying identical choice writes no duplicate history"
+  },
+  "future_backend_contract_not_implemented": {
+    "entities": [
+      "Player(id) 1:N Journey(id,player_id,version)",
+      "Journey 1:N SceneChoice(journey_id,world_id,scene_index,revision,choice,evidence)",
+      "Journey 1:N WorldSeal(journey_id,world_id,route_signature,revision)",
+      "Journey 1:N JourneyEvent(journey_id,sequence,kind,previous_snapshot)",
+      "Journey 1:N DailyRitual(journey_id,local_date,kind,sign_or_deck_key)",
+      "Journey 1:N OracleSession(journey_id,id,topic,spread,status); OracleSession 1:N OracleCard(session_id,position,card_id,orientation,revealed)"
+    ],
+    "routes": [
+      "GET /api/journeys/{id}/projection",
+      "POST /api/journeys/{id}/worlds/{world}/choices",
+      "POST /api/journeys/{id}/worlds/{world}/seal",
+      "POST /api/journeys/{id}/rituals/{kind}/draw",
+      "POST /api/journeys/{id}/oracles",
+      "PATCH /api/journeys/{id}/oracles/{id}/reveal",
+      "POST /api/journeys/{id}/oracles/{id}/save"
+    ],
+    "invariants": "authenticate owner, optimistic version, idempotency key, server-side validation and single transaction for revision plus downstream invalidation, timezone Asia/Taipei for daily uniqueness, no raw question by default, explicit export/delete and asset rights validation"
+  },
+  "automated_acceptance": {
+    "script": "node tests/arcana-preview-smoke.cjs",
+    "scope": "runtime state and event tests, 9 worlds, 36 scenes, 72 clues, 78 cards, 156 reflections, 12 signs, 7 spreads, 16 audio tracks, migration, same-ending-different-route seal, privacy, day rollover",
+    "limitations": "no real database, no server API, no real astronomical calculations, no cross-device synchronization, no live browser visual or physical audio verification"
+  }
+}

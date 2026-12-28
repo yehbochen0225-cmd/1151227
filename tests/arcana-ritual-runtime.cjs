@@ -12,7 +12,7 @@ function boot(){
  const ctx={document:{getElementById:node,querySelectorAll(){return[]},addEventListener(type,fn){listeners[type]=fn}},window:{ARC_MEDIA:[],scrollTo(){}},localStorage:{getItem:k=>stored[k]||null,setItem:(k,v)=>stored[k]=v},crypto,console,Date:TestDate,setTimeout:()=>1,clearTimeout(){},Audio:class{pause(){} play(){return Promise.resolve()}},confirm:()=>true};
  vm.createContext(ctx);const run=s=>vm.runInContext(s,ctx);
  for(let s of pack)run(s);run(code);
- return {run,node,click:dataset=>listeners.click({target:{closest:()=>({dataset,disabled:false})}}),submit:q=>{node('question').value=q;listeners.submit({target:{id:'oracle-question'},preventDefault(){}})}};
+ return {run,node,click:dataset=>listeners.click({target:{closest:()=>({dataset,disabled:false})}}),submit:q=>{node('question').value=q;listeners.submit({target:{id:'oracle-question'},preventDefault(){}})},changeSpread:k=>listeners.change({target:{id:'spread-choice',value:k,closest:()=>null}})};
 }
 let app=boot(),r=app.run;
 assert.equal(r('D.deck.length'),78);
@@ -56,4 +56,26 @@ for(const page of ['home','map','book','settings','journal','daily','event','zod
 app.click({go:'book'});for(let i=0;i<5;i++)app.click({act:'turn'});assert.equal(r('bookFace'),0);
 const key=r('KEY');let old=JSON.parse(stored[key]);old.history.push({kind:'event',topic:'感情 OLD_PRIVATE',day:'2026-12-28',cards:[{id:0,rev:false},{id:1,rev:true},{id:2,rev:false}],seq:++old.seq});old.openEvent={topic:'薪水 OLD_PRIVATE',cards:[{id:0,rev:false},{id:1,rev:true},{id:2,rev:false}],flipped:false};stored[key]=JSON.stringify(old);app=boot();r=app.run;assert(stored[key].includes('OLD_PRIVATE'));assert.equal(r('S.openEvent.topic'),'薪水 OLD_PRIVATE');app.click({go:'event'});app.click({act:'eventReveal0'});app.click({act:'eventReveal1'});app.click({act:'eventReveal2'});app.click({act:'eventSave'});assert.equal(r('S.history.at(-1).topic'),'財務');
 app.click({go:'settings'});app.click({act:'reset'});assert.equal(r('Object.keys(S.daily).length'),0);assert.equal(r('S.history.length'),0);assert.equal(r('privateQuestion'),'');
+
+app.click({go:'event'});
+assert.equal(r('Object.keys(SPREADS).length'),7);
+for(const [key,n] of [['one',1],['three',3],['decision',4],['relationship',4],['five',5],['seven',7],['ten',10]]){
+ app.changeSpread(key);app.click({topic:'2'});assert.equal(r('S.openEvent.cards.length'),n);assert.equal(r('new Set(S.openEvent.cards.map(x=>x.id)).size'),n);
+ const snapshot=r('JSON.stringify(S.openEvent.cards)');app.click({act:'eventReveal0'});app.click({act:'eventReveal0'});assert.equal(r('S.openEvent.revealed.length'),1);
+ if(n>1){assert.equal(r('S.openEvent.flipped'),false);app.click({act:'eventSave'});assert(r('S.openEvent'))}
+ app.click({go:'home'});app.click({go:'event'});assert.equal(r('JSON.stringify(S.openEvent.cards)'),snapshot);
+ for(let i=1;i<n;i++)app.click({act:'eventReveal'+i});
+ assert.equal(r('S.openEvent.flipped'),true);app.click({act:'eventSave'});assert.equal(r('S.history.at(-1).spread'),key);assert.equal(r('S.history.at(-1).cards.length'),n);
+ app.click({go:'event'});
+}
+app.click({go:'journal'});assert(app.node('screen').innerHTML.includes('重閱牌陣'));assert.equal(r('S.history.filter(h=>h.kind==="event").length'),7);
+for (let i=0;i<78;i++){
+ const h=r('tarot({id:'+i+',rev:false})');
+ assert(h.includes('cardpic'));
+ assert(!h.includes('概念牌面'));
+}
+assert.equal(r('new Set([0,1,2,3].map(x=>legacyTile(22+x*14).pos)).size'),4)
+const checks=[['home','main'],['pre','pre'],['daily','daily'],['event','event'],['zodiac','zodiac'],['book','book']];
+for(const [pg,key] of checks){app.click({go:pg});assert.equal(r('audioTrack()[0]'),key)}app.click({ch:'0'});assert.equal(r('audioTrack()[0]'),'forest');
+console.log('PASS · 7 spreads (34 card positions), all unique draws and save/review · 78 cards with illustration references · 7 audio scene assignments');
 console.log('PASS · 78 cards/156 unique reflections · 9 chapters/36 scenes · same-day daily and blessing · independent three-card flip · question privacy and escaping · reload continuation · journal · 12 zodiac readings and Taipei midnight rollover · 9 chapter finale, divergent replay · 13 views · 5 book faces · legacy history preservation · reset');

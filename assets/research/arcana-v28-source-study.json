@@ -1,0 +1,44 @@
+{
+  "version": "2.8",
+  "research_date": "2026-12-28",
+  "principle": "先重用現有素材，查找視覺參考，再逐項確認來源與使用標示；僅納入可驗證授權或使用者提供素材。不得將 Pinterest 搜尋圖視為自動取得授權。",
+  "observations": [
+    {
+      "source": "Pinterest",
+      "url": "https://www.pinterest.com/search/pins/?q=gothic%20medieval%20game%20ui",
+      "status": "opened_in_browser",
+      "scope": "未登入搜尋頁可見哥德中古遊戲 UI 的參考縮圖，登入提示遮蔽細節，未進入單張作品、未下載或採用其圖資。",
+      "design_translation": ["細窄雙線古金框與菱形端飾", "低對比深色金屬質地", "保持觸控區域、既有導覽與少打字原則"],
+      "rights": "reference_only"
+    },
+    {
+      "source": "House of White Tarot Museum & Research Library",
+      "url": "https://waitesmith.org/original-tarot-images/",
+      "status": "downloaded_verified_integrated",
+      "scope": "Pamela Colman Smith 1909 牌面設計，1922 年 The Pictorial Key to the Tarot 原始線稿掃描，78 張 PNG；原始包 SHA-256 及 78 件內含校驗碼全部驗證。",
+      "rights": "public_domain_as_stated_by_source",
+      "implementation": "assets/tarot/arcana-v28/manifest.json"
+    },
+    {
+      "source": "The Metropolitan Museum of Art Open Access",
+      "url": "https://www.metmuseum.org/hubs/open-access",
+      "status": "source_policy_verified_candidate_not_downloaded",
+      "scope": "後續古希臘、羅馬雕塑與中國日本器物候選來源，逐件確認 Open Access 標示。"
+    },
+    {
+      "source": "Digital Walters",
+      "url": "https://ml.thedigitalwalters.org/01_ACCESS_WALTERS_MANUSCRIPTS.html",
+      "status": "source_policy_verified_candidate_not_downloaded",
+      "scope": "古書書頁、手稿花飾及中世紀書籍材質候選來源，網站說明手稿圖像 CC0。"
+    },
+    {
+      "source": "Rijksmuseum Collection Online",
+      "url": "https://data.rijksmuseum.nl/about/",
+      "status": "source_policy_verified_candidate_not_downloaded",
+      "scope": "巴洛克與洛可可畫框、美術裝飾候選來源，逐件確認 Public Domain 或 CC0 標示。"
+    }
+  ],
+  "new_generated_images": 0,
+  "new_generated_audio": 0,
+  "private_photos": "僅私有驗收網頁嵌入兩張已提供原始 JPEG，未置入公開來源清冊與 GitHub 增量。"
+}

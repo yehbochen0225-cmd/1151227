@@ -1,0 +1,778 @@
+{
+  "version": "2.8",
+  "source_title": "Original tarot images: the Waite-Smith line art",
+  "source_url": "https://waitesmith.org/original-tarot-images/",
+  "source_edition": "The Pictorial Key to the Tarot, William Rider & Son, London, 1922",
+  "illustrator": "Pamela Colman Smith (1878–1951)",
+  "design_year": 1909,
+  "rights": "Public domain, as stated by the House of White Tarot Museum & Research Library",
+  "acquired": "2026-12-28",
+  "package_sha256": "9300b526261c79ccb85b34b8d91b843e01bba024922abbc92749936a0007f98f",
+  "processing": "All 78 original PNG checksums verified. Contain-resize to 300×500, white padding, assemble six WebP atlases; no redraw or generated art. Background paper tone applied via CSS only.",
+  "atlases": [
+    {
+      "path": "assets/tarot/arcana-v28/major-a.webp",
+      "key": "major-a",
+      "cols": 6,
+      "rows": 2,
+      "width": 1800,
+      "height": 1000,
+      "bytes": 536810,
+      "sha256": "1876b8de6db79fc92a019e07f4e20fdc95dd555338103e2f045f213bf85b4d63"
+    },
+    {
+      "path": "assets/tarot/arcana-v28/major-b.webp",
+      "key": "major-b",
+      "cols": 6,
+      "rows": 2,
+      "width": 1800,
+      "height": 1000,
+      "bytes": 435562,
+      "sha256": "95b57f98205c62afceff8260d7427137e3cbc183e8f3775efb8ac8cd3e2f7015"
+    },
+    {
+      "path": "assets/tarot/arcana-v28/wands.webp",
+      "key": "wands",
+      "cols": 7,
+      "rows": 2,
+      "width": 2100,
+      "height": 1000,
+      "bytes": 483276,
+      "sha256": "a105d568d9f9b373640428934c0adc9c1db559e979ae07d2d803eb166025eab6"
+    },
+    {
+      "path": "assets/tarot/arcana-v28/cups.webp",
+      "key": "cups",
+      "cols": 7,
+      "rows": 2,
+      "width": 2100,
+      "height": 1000,
+      "bytes": 505748,
+      "sha256": "495a9d87e8459e670d9707060601e7686b806e0872263fc8e274b076844e7efa"
+    },
+    {
+      "path": "assets/tarot/arcana-v28/swords.webp",
+      "key": "swords",
+      "cols": 7,
+      "rows": 2,
+      "width": 2100,
+      "height": 1000,
+      "bytes": 449376,
+      "sha256": "48fc711ea8e264b23b782d44b6aef522703ea3a87b5dc48effd654dede7fab93"
+    },
+    {
+      "path": "assets/tarot/arcana-v28/pentacles.webp",
+      "key": "pentacles",
+      "cols": 7,
+      "rows": 2,
+      "width": 2100,
+      "height": 1000,
+      "bytes": 551048,
+      "sha256": "b24e3e3e31425ed8df791bc0c5bc551c85c9071816ce95fceb56946277873b33"
+    }
+  ],
+  "cards": [
+    {
+      "id": 0,
+      "source_id": "T00",
+      "source_file": "T00-Fool.png",
+      "source_sha256": "bd31000febf150edfc0a7111b0e758be27940aff0ca45caec6fa117dad2c507f",
+      "atlas": "major-a",
+      "col": 0,
+      "row": 0
+    },
+    {
+      "id": 1,
+      "source_id": "T01",
+      "source_file": "T01-Magician.png",
+      "source_sha256": "ef4c571e116a6b525a7d7bcf25531742d87e4f7fe8ce8a80fc38f9e6154f8236",
+      "atlas": "major-a",
+      "col": 1,
+      "row": 0
+    },
+    {
+      "id": 2,
+      "source_id": "T02",
+      "source_file": "T02-High-Priestess.png",
+      "source_sha256": "a1753094af3e273c5e38d0955f8ef05f77e91627aec722f0c9c636b2f16e9008",
+      "atlas": "major-a",
+      "col": 2,
+      "row": 0
+    },
+    {
+      "id": 3,
+      "source_id": "T03",
+      "source_file": "T03-Empress.png",
+      "source_sha256": "e18553068c1386f9b7afedf4cdd8073ed4bdbcf29df2f02d74a84423b528a1e9",
+      "atlas": "major-a",
+      "col": 3,
+      "row": 0
+    },
+    {
+      "id": 4,
+      "source_id": "T04",
+      "source_file": "T04-Emperor.png",
+      "source_sha256": "a4154bb7e8c7987b28a9754fe2a03df92f3994b043f59ab6dcbbb3180465703b",
+      "atlas": "major-a",
+      "col": 4,
+      "row": 0
+    },
+    {
+      "id": 5,
+      "source_id": "T05",
+      "source_file": "T05-Hierophant.png",
+      "source_sha256": "56cacd75b788e9fdce128dc02cee871ebe97139fa5bb467b72cf34463ec67cfd",
+      "atlas": "major-a",
+      "col": 5,
+      "row": 0
+    },
+    {
+      "id": 6,
+      "source_id": "T06",
+      "source_file": "T06-Lovers.png",
+      "source_sha256": "728534dca3c22629693348488b8e8ea3548d377893a2e4e53953f214714b089c",
+      "atlas": "major-a",
+      "col": 0,
+      "row": 1
+    },
+    {
+      "id": 7,
+      "source_id": "T07",
+      "source_file": "T07-Chariot.png",
+      "source_sha256": "7982e485d5e919bee408b82301639e954c6c18edada5fefceb3ca0567595fd3a",
+      "atlas": "major-a",
+      "col": 1,
+      "row": 1
+    },
+    {
+      "id": 8,
+      "source_id": "T08",
+      "source_file": "T08-Strength.png",
+      "source_sha256": "0602129897bbe13839bcb55938ecee6fe5c9ed57749c1c59e04bf0f577194e1b",
+      "atlas": "major-a",
+      "col": 2,
+      "row": 1
+    },
+    {
+      "id": 9,
+      "source_id": "T09",
+      "source_file": "T09-Hermit.png",
+      "source_sha256": "c3ec1c880aadbceff6a5a9fa1674977bdfcf076e30fd4c1674f0b032b6bda7b9",
+      "atlas": "major-a",
+      "col": 3,
+      "row": 1
+    },
+    {
+      "id": 10,
+      "source_id": "T10",
+      "source_file": "T10-Wheel-of-Fortune.png",
+      "source_sha256": "e32645fb84bd73fea6933b9ba6794cd678281768ba251392d041c96a5d9daaf6",
+      "atlas": "major-a",
+      "col": 4,
+      "row": 1
+    },
+    {
+      "id": 11,
+      "source_id": "T11",
+      "source_file": "T11-Justice.png",
+      "source_sha256": "25ae320796236ada91980d607a6f725121f1664b405a2dc9b8b136f1a1cd2cf8",
+      "atlas": "major-a",
+      "col": 5,
+      "row": 1
+    },
+    {
+      "id": 12,
+      "source_id": "T12",
+      "source_file": "T12-Hanged-Man.png",
+      "source_sha256": "b0e90b8b6de41a4f6bb7e035de4e4f4fbacbc236f150296458c8a44d184f6a5a",
+      "atlas": "major-b",
+      "col": 0,
+      "row": 0
+    },
+    {
+      "id": 13,
+      "source_id": "T13",
+      "source_file": "T13-Death.png",
+      "source_sha256": "27ed3c755fe3c256300d5a18174e0e9319e09dae469a2dcaf92dd5730638aef0",
+      "atlas": "major-b",
+      "col": 1,
+      "row": 0
+    },
+    {
+      "id": 14,
+      "source_id": "T14",
+      "source_file": "T14-Temperance.png",
+      "source_sha256": "e4616d2fa72ac03d3d4974ed976ef5e5b1a6b849db7e13632b299be642699835",
+      "atlas": "major-b",
+      "col": 2,
+      "row": 0
+    },
+    {
+      "id": 15,
+      "source_id": "T15",
+      "source_file": "T15-Devil.png",
+      "source_sha256": "5134f60fb29356a2b490f8917b38e38db9915f6ac192d08da2d5ca5133ae4497",
+      "atlas": "major-b",
+      "col": 3,
+      "row": 0
+    },
+    {
+      "id": 16,
+      "source_id": "T16",
+      "source_file": "T16-Tower.png",
+      "source_sha256": "981127773b26cafe2c497dc94e8303050d3eb68c40b3cfd9a55b15bf13777f1f",
+      "atlas": "major-b",
+      "col": 4,
+      "row": 0
+    },
+    {
+      "id": 17,
+      "source_id": "T17",
+      "source_file": "T17-Star.png",
+      "source_sha256": "eae2e5b9847515b60fbf5d252cd4f745e2f2dd18a2bc016f23ef0b6bfb7168ba",
+      "atlas": "major-b",
+      "col": 5,
+      "row": 0
+    },
+    {
+      "id": 18,
+      "source_id": "T18",
+      "source_file": "T18-Moon.png",
+      "source_sha256": "1a460e930f0e96596ebc99b184a5567da85bc8640bddf0e1e71eaf4f8795feab",
+      "atlas": "major-b",
+      "col": 0,
+      "row": 1
+    },
+    {
+      "id": 19,
+      "source_id": "T19",
+      "source_file": "T19-Sun.png",
+      "source_sha256": "8cdea395c9f06ed1e6d58f1f5bcf0ed0a310f9b4dd3019472196a69ec020cef0",
+      "atlas": "major-b",
+      "col": 1,
+      "row": 1
+    },
+    {
+      "id": 20,
+      "source_id": "T20",
+      "source_file": "T20-Judgement.png",
+      "source_sha256": "0e8dbe84a77abd0a760ab2b56f3d1b3bfcf5bd18488bc2907e23c071542e7bbe",
+      "atlas": "major-b",
+      "col": 2,
+      "row": 1
+    },
+    {
+      "id": 21,
+      "source_id": "T21",
+      "source_file": "T21-World.png",
+      "source_sha256": "97042e2a4ae91acad8cf1b66d4de3ff0bc53650fd764ad4a9ca3d9b6c23dde27",
+      "atlas": "major-b",
+      "col": 3,
+      "row": 1
+    },
+    {
+      "id": 22,
+      "source_id": "W01",
+      "source_file": "W01-Ace-of-Wands.png",
+      "source_sha256": "09af7a9167eabc482aa53e315033c49af5b0a8d89c3ca454d07eb6bf3d9e6cbb",
+      "atlas": "wands",
+      "col": 0,
+      "row": 0
+    },
+    {
+      "id": 23,
+      "source_id": "W02",
+      "source_file": "W02-2-of-Wands.png",
+      "source_sha256": "5456bb69fd4adf4a2175367f6fa82699679e918993789990b53d831d053df363",
+      "atlas": "wands",
+      "col": 1,
+      "row": 0
+    },
+    {
+      "id": 24,
+      "source_id": "W03",
+      "source_file": "W03-3-of-Wands.png",
+      "source_sha256": "55fe48493810bbb50f689b15c7d5692c28da54ed3c9d16844bfd75c461ae70ec",
+      "atlas": "wands",
+      "col": 2,
+      "row": 0
+    },
+    {
+      "id": 25,
+      "source_id": "W04",
+      "source_file": "W04-4-of-Wands.png",
+      "source_sha256": "b07a43f2ced9b7a377b98b65a218c03e205973a0a5c72c80fc8223fe08e5e343",
+      "atlas": "wands",
+      "col": 3,
+      "row": 0
+    },
+    {
+      "id": 26,
+      "source_id": "W05",
+      "source_file": "W05-5-of-Wands.png",
+      "source_sha256": "c5bcbf366fd1bd6c2d7848b89f4bf865b42127b4a9b992a81de5f292b3801bfd",
+      "atlas": "wands",
+      "col": 4,
+      "row": 0
+    },
+    {
+      "id": 27,
+      "source_id": "W06",
+      "source_file": "W06-6-of-Wands.png",
+      "source_sha256": "5419e2373e32e4e5e127e90fe9731e66e0f20937a6db18ea9323fb3e2e139bed",
+      "atlas": "wands",
+      "col": 5,
+      "row": 0
+    },
+    {
+      "id": 28,
+      "source_id": "W07",
+      "source_file": "W07-7-of-Wands.png",
+      "source_sha256": "fbc3650f725d33e58ba163717ced8eeb9966ffa4ffe90a9c7779c962f896d030",
+      "atlas": "wands",
+      "col": 6,
+      "row": 0
+    },
+    {
+      "id": 29,
+      "source_id": "W08",
+      "source_file": "W08-8-of-Wands.png",
+      "source_sha256": "8a74b3264ba3389662f58339f14314571092afe761c0607c89fc317bdcec2bd7",
+      "atlas": "wands",
+      "col": 0,
+      "row": 1
+    },
+    {
+      "id": 30,
+      "source_id": "W09",
+      "source_file": "W09-9-of-Wands.png",
+      "source_sha256": "0a30cdfb9e72fffd389283f97109a6dfe6deb655544d28229168d5500bc20d05",
+      "atlas": "wands",
+      "col": 1,
+      "row": 1
+    },
+    {
+      "id": 31,
+      "source_id": "W10",
+      "source_file": "W10-10-of-Wands.png",
+      "source_sha256": "c8f4e7da1a9e51d7cffcbdd442a68b88ebc2fdd04ccf1ae97eab7da33da28c5f",
+      "atlas": "wands",
+      "col": 2,
+      "row": 1
+    },
+    {
+      "id": 32,
+      "source_id": "W11",
+      "source_file": "W11-Page-of-Wands.png",
+      "source_sha256": "753a011c87da162728b51d4b867a6a8801de9927d43d818b20809c2b47197861",
+      "atlas": "wands",
+      "col": 3,
+      "row": 1
+    },
+    {
+      "id": 33,
+      "source_id": "W12",
+      "source_file": "W12-Knight-of-Wands.png",
+      "source_sha256": "a42b8ec4e364e9b458a08fe0f02c441ce52822f0dd8bda8e2c54673ae024dc37",
+      "atlas": "wands",
+      "col": 4,
+      "row": 1
+    },
+    {
+      "id": 34,
+      "source_id": "W13",
+      "source_file": "W13-Queen-of-Wands.png",
+      "source_sha256": "6b77f85e8c136fe8d701152b9a8731f3821bc772a74bf2d3cfc7fbf9ec6d0a5c",
+      "atlas": "wands",
+      "col": 5,
+      "row": 1
+    },
+    {
+      "id": 35,
+      "source_id": "W14",
+      "source_file": "W14-King-of-Wands.png",
+      "source_sha256": "cacc6a20146c3b3d2a06ead8f98e1164ca543ff44f6b0f0693aec7fea6f1e64a",
+      "atlas": "wands",
+      "col": 6,
+      "row": 1
+    },
+    {
+      "id": 36,
+      "source_id": "C01",
+      "source_file": "C01-Ace-of-Cups.png",
+      "source_sha256": "821e7306fa33329f452a0a022d110d1b8e4ee13a022ba6860ae56ec39f50aa45",
+      "atlas": "cups",
+      "col": 0,
+      "row": 0
+    },
+    {
+      "id": 37,
+      "source_id": "C02",
+      "source_file": "C02-2-of-Cups.png",
+      "source_sha256": "4cc234c01e8b5f116a8af972c3b5e3b1793857458d2452ef0a99c7f8fad44fdf",
+      "atlas": "cups",
+      "col": 1,
+      "row": 0
+    },
+    {
+      "id": 38,
+      "source_id": "C03",
+      "source_file": "C03-3-of-Cups.png",
+      "source_sha256": "13178bd2d426fccda6483d2658c72d594fa80c3cae261fdcaa8f056a8d2a0cbe",
+      "atlas": "cups",
+      "col": 2,
+      "row": 0
+    },
+    {
+      "id": 39,
+      "source_id": "C04",
+      "source_file": "C04-4-of-Cups.png",
+      "source_sha256": "d1215aedf3cf3512c4a9cee4e7f3ba2c5c3ea87dfd67e261698b3324e11c3b4d",
+      "atlas": "cups",
+      "col": 3,
+      "row": 0
+    },
+    {
+      "id": 40,
+      "source_id": "C05",
+      "source_file": "C05-5-of-Cups.png",
+      "source_sha256": "e201d3db858d231690372b2d63b8b540e6edc32eacb88bf20d26eb774002c374",
+      "atlas": "cups",
+      "col": 4,
+      "row": 0
+    },
+    {
+      "id": 41,
+      "source_id": "C06",
+      "source_file": "C06-6-of-Cups.png",
+      "source_sha256": "6b5a9181a99d207bf9b3232ad95ed476c772f3029e8461170d371f9ac4b00530",
+      "atlas": "cups",
+      "col": 5,
+      "row": 0
+    },
+    {
+      "id": 42,
+      "source_id": "C07",
+      "source_file": "C07-7-of-Cups.png",
+      "source_sha256": "74bff6859b083822b6dde6df4f32689812d52c4a0c39b4209e1acd30dd9b83c8",
+      "atlas": "cups",
+      "col": 6,
+      "row": 0
+    },
+    {
+      "id": 43,
+      "source_id": "C08",
+      "source_file": "C08-8-of-Cups.png",
+      "source_sha256": "c2d48a89058b2054c1524ece70a984cefc32e7c376f55e1e3f8fcbe9f2e5a67c",
+      "atlas": "cups",
+      "col": 0,
+      "row": 1
+    },
+    {
+      "id": 44,
+      "source_id": "C09",
+      "source_file": "C09-9-of-Cups.png",
+      "source_sha256": "95977d0470e1d25297694aa66f6d994488e61062a90d36495d5e471bb374fc0d",
+      "atlas": "cups",
+      "col": 1,
+      "row": 1
+    },
+    {
+      "id": 45,
+      "source_id": "C10",
+      "source_file": "C10-10-of-Cups.png",
+      "source_sha256": "1d3f4e8faadfd0596e71487d9547799111bb3d78a922288e62b0e776b7c5908d",
+      "atlas": "cups",
+      "col": 2,
+      "row": 1
+    },
+    {
+      "id": 46,
+      "source_id": "C11",
+      "source_file": "C11-Page-of-Cups.png",
+      "source_sha256": "1fce16255bc741f4659a3479f7e63cc81f80deb77c60c8f724be072f2b9cea80",
+      "atlas": "cups",
+      "col": 3,
+      "row": 1
+    },
+    {
+      "id": 47,
+      "source_id": "C12",
+      "source_file": "C12-Knight-of-Cups.png",
+      "source_sha256": "eacd2403a287f8258b09b16f382dafe15a802316f9794157f3d8f1bce57a4c2e",
+      "atlas": "cups",
+      "col": 4,
+      "row": 1
+    },
+    {
+      "id": 48,
+      "source_id": "C13",
+      "source_file": "C13-Queen-of-Cups.png",
+      "source_sha256": "4c66afd69f7ff74b4a1efbc582779f9f4a17569e766ba170bedfd0d20bca3d4f",
+      "atlas": "cups",
+      "col": 5,
+      "row": 1
+    },
+    {
+      "id": 49,
+      "source_id": "C14",
+      "source_file": "C14-King-of-Cups.png",
+      "source_sha256": "e246d0ad1a55991a8014039b3ae822818d4d582c4a62a8e5a728dde00acb62de",
+      "atlas": "cups",
+      "col": 6,
+      "row": 1
+    },
+    {
+      "id": 50,
+      "source_id": "S01",
+      "source_file": "S01-Ace-of-Swords.png",
+      "source_sha256": "5c3cd744916bd024dcaaebeba44534f61de745d491ca3df971d66ecd3932e59f",
+      "atlas": "swords",
+      "col": 0,
+      "row": 0
+    },
+    {
+      "id": 51,
+      "source_id": "S02",
+      "source_file": "S02-2-of-Swords.png",
+      "source_sha256": "1bc99f25461c38049ec4e386ab9a721f5a9af705d54af93909d44aa285a28c81",
+      "atlas": "swords",
+      "col": 1,
+      "row": 0
+    },
+    {
+      "id": 52,
+      "source_id": "S03",
+      "source_file": "S03-3-of-Swords.png",
+      "source_sha256": "206e5bd4a729b1b8b1e863b3ea56efc2412fc7275a150ca5c5ef87d6adaa3c41",
+      "atlas": "swords",
+      "col": 2,
+      "row": 0
+    },
+    {
+      "id": 53,
+      "source_id": "S04",
+      "source_file": "S04-4-of-Swords.png",
+      "source_sha256": "8f5d4c91f4cd0751a561b8ba67cb89afd4c54b0a9754412f930ad4d04710e3bb",
+      "atlas": "swords",
+      "col": 3,
+      "row": 0
+    },
+    {
+      "id": 54,
+      "source_id": "S05",
+      "source_file": "S05-5-of-Swords.png",
+      "source_sha256": "cddf8d1b6a3faf88f5b23ee46d0f43dba408149b0d29ef61713fa541443953ad",
+      "atlas": "swords",
+      "col": 4,
+      "row": 0
+    },
+    {
+      "id": 55,
+      "source_id": "S06",
+      "source_file": "S06-6-of-Swords.png",
+      "source_sha256": "821aa3ea67fbf2842438426a9f6dd7156182d76240c0cf2302112b07a1af434e",
+      "atlas": "swords",
+      "col": 5,
+      "row": 0
+    },
+    {
+      "id": 56,
+      "source_id": "S07",
+      "source_file": "S07-7-of-Swords.png",
+      "source_sha256": "e4a7c831be7fcd41023291cddd1c06df6f1b6daff3b29e6cbf223cce0fe2c1ea",
+      "atlas": "swords",
+      "col": 6,
+      "row": 0
+    },
+    {
+      "id": 57,
+      "source_id": "S08",
+      "source_file": "S08-8-of-Swords.png",
+      "source_sha256": "f89f516d4fe8e896f9c78e82cd49602398fa587f48fc783bd4cf56d43b891700",
+      "atlas": "swords",
+      "col": 0,
+      "row": 1
+    },
+    {
+      "id": 58,
+      "source_id": "S09",
+      "source_file": "S09-9-of-Swords.png",
+      "source_sha256": "4d991d3f0bdeaea72e7e34d8d0f4bcdb15faf3afd86d74dbdfc3c4e53cb1dbec",
+      "atlas": "swords",
+      "col": 1,
+      "row": 1
+    },
+    {
+      "id": 59,
+      "source_id": "S10",
+      "source_file": "S10-10-of-Swords.png",
+      "source_sha256": "bea33525f7675d13991dc752a8181de71504e4b9093ccd6d056dde9408a74844",
+      "atlas": "swords",
+      "col": 2,
+      "row": 1
+    },
+    {
+      "id": 60,
+      "source_id": "S11",
+      "source_file": "S11-Page-of-Swords.png",
+      "source_sha256": "60b2518adad5c94acd1462e3a6fabfd04b3d58a89626836a13dc1a79fa8660db",
+      "atlas": "swords",
+      "col": 3,
+      "row": 1
+    },
+    {
+      "id": 61,
+      "source_id": "S12",
+      "source_file": "S12-Knight-of-Swords.png",
+      "source_sha256": "c030fe3535c19e950877d7c2f141425f56fc59601151ccd65ede792fc943b078",
+      "atlas": "swords",
+      "col": 4,
+      "row": 1
+    },
+    {
+      "id": 62,
+      "source_id": "S13",
+      "source_file": "S13-Queen-of-Swords.png",
+      "source_sha256": "d9b7d7cce2a2d85c79f0d7024aa34d1d507bc8111b121a7f2a3eb1a048ae9648",
+      "atlas": "swords",
+      "col": 5,
+      "row": 1
+    },
+    {
+      "id": 63,
+      "source_id": "S14",
+      "source_file": "S14-King-of-Swords.png",
+      "source_sha256": "4a516e4203ebb2fcca4c51ad7ee6c73e7f1efa5df1f39277be25e6d0701b9aad",
+      "atlas": "swords",
+      "col": 6,
+      "row": 1
+    },
+    {
+      "id": 64,
+      "source_id": "P01",
+      "source_file": "P01-Ace-of-Pentacles.png",
+      "source_sha256": "384ce47dc5d19c07b8d8c3178c5b6d30cd92bceda5d5233c5f7fdccc4628b42f",
+      "atlas": "pentacles",
+      "col": 0,
+      "row": 0
+    },
+    {
+      "id": 65,
+      "source_id": "P02",
+      "source_file": "P02-2-of-Pentacles.png",
+      "source_sha256": "7680c14e6786a0c645fb9d85e755472e6b54260284dd00aab7827304c9ecab04",
+      "atlas": "pentacles",
+      "col": 1,
+      "row": 0
+    },
+    {
+      "id": 66,
+      "source_id": "P03",
+      "source_file": "P03-3-of-Pentacles.png",
+      "source_sha256": "cb4c58b7b8d94b208cee7d0a3bf1fa192771e8daab606916a58903b17b420b30",
+      "atlas": "pentacles",
+      "col": 2,
+      "row": 0
+    },
+    {
+      "id": 67,
+      "source_id": "P04",
+      "source_file": "P04-4-of-Pentacles.png",
+      "source_sha256": "f71897dbbac1fd6cd5ded0c75ce951ae1e9b601eb459612951744b0a2aace7f2",
+      "atlas": "pentacles",
+      "col": 3,
+      "row": 0
+    },
+    {
+      "id": 68,
+      "source_id": "P05",
+      "source_file": "P05-5-of-Pentacles.png",
+      "source_sha256": "67ca73b71fd33a666338ea9c84ddade42362fe75c63e80a50e9d1901571e603a",
+      "atlas": "pentacles",
+      "col": 4,
+      "row": 0
+    },
+    {
+      "id": 69,
+      "source_id": "P06",
+      "source_file": "P06-6-of-Pentacles.png",
+      "source_sha256": "712a95315dc196207182411af3fc570aa6cee575732c09266edeea8cd25fdfa5",
+      "atlas": "pentacles",
+      "col": 5,
+      "row": 0
+    },
+    {
+      "id": 70,
+      "source_id": "P07",
+      "source_file": "P07-7-of-Pentacles.png",
+      "source_sha256": "32fd8bddda5b639a4b25b7ba3eaec3064247585bf60cee1bf5c55dd123010c0e",
+      "atlas": "pentacles",
+      "col": 6,
+      "row": 0
+    },
+    {
+      "id": 71,
+      "source_id": "P08",
+      "source_file": "P08-8-of-Pentacles.png",
+      "source_sha256": "f6bc946cac1c78ec4befdd9eec198bc8a5790320d71b8ddd8728c06a35e0cfa6",
+      "atlas": "pentacles",
+      "col": 0,
+      "row": 1
+    },
+    {
+      "id": 72,
+      "source_id": "P09",
+      "source_file": "P09-9-of-Pentacles.png",
+      "source_sha256": "90741633f35c0dc91667362d62cf18d7e8caf3f05fd93288cf42fca2494b6faf",
+      "atlas": "pentacles",
+      "col": 1,
+      "row": 1
+    },
+    {
+      "id": 73,
+      "source_id": "P10",
+      "source_file": "P10-10-of-Pentacles.png",
+      "source_sha256": "9fd356f17ee5312d2b404e3eb86dc706f9a2e2946d92c9a1300e5ac12973e4cb",
+      "atlas": "pentacles",
+      "col": 2,
+      "row": 1
+    },
+    {
+      "id": 74,
+      "source_id": "P11",
+      "source_file": "P11-Page-of-Pentacles.png",
+      "source_sha256": "19369aa6172ead5ea5b84c8a5fb472e6a6976e7e3e3578f9678c24317cf1c00e",
+      "atlas": "pentacles",
+      "col": 3,
+      "row": 1
+    },
+    {
+      "id": 75,
+      "source_id": "P12",
+      "source_file": "P12-Knight-of-Pentacles.png",
+      "source_sha256": "b1418bdc6e12e4ead649fb37f1cd79d8d9cf6f64e04ad659bfd05ee67ac5fca1",
+      "atlas": "pentacles",
+      "col": 4,
+      "row": 1
+    },
+    {
+      "id": 76,
+      "source_id": "P13",
+      "source_file": "P13-Queen-of-Pentacles.png",
+      "source_sha256": "ab8a548db96e837d26f2ddcd8c62270fba6c29bc8ffab315168ddc012e7bfbee",
+      "atlas": "pentacles",
+      "col": 5,
+      "row": 1
+    },
+    {
+      "id": 77,
+      "source_id": "P14",
+      "source_file": "P14-King-of-Pentacles.png",
+      "source_sha256": "189ebc805962d2d8d31832ae6f984e59286199dcb0f74e0d51f2d3f0ea760167",
+      "atlas": "pentacles",
+      "col": 6,
+      "row": 1
+    }
+  ]
+}

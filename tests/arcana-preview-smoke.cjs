@@ -14,3 +14,5 @@ require('./arcana-ritual-runtime.cjs');
 require('./arcana-audio-runtime.cjs');
 
 require('./arcana-art-runtime.cjs');
+
+require('./arcana-archive-runtime.cjs');

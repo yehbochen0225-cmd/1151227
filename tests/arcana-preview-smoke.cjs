@@ -12,3 +12,5 @@ console.log('PASS: asset references, bundle JSON, 9 chapters, 78 unique cards, 1
 require('./arcana-ritual-runtime.cjs');
 
 require('./arcana-audio-runtime.cjs');
+
+require('./arcana-art-runtime.cjs');

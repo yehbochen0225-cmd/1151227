@@ -10,3 +10,5 @@ for(const name of ['tarot/major-a.webp','tarot/major-b.webp','tarot/suits.webp',
 console.log('PASS: asset references, bundle JSON, 9 chapters, 78 unique cards, 12 signs, inline JavaScript syntax');
 
 require('./arcana-ritual-runtime.cjs');
+
+require('./arcana-audio-runtime.cjs');

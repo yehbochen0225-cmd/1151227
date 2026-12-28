@@ -1,0 +1,64 @@
+{
+  "version": "3.0",
+  "title": "文明織夢：文明回聲、旅伴記憶與古書",
+  "baseline": "2.9",
+  "implementation": "preview-v22/index.html",
+  "status": "local browser interactive prototype; no deployed server or live AI",
+  "source_reuse": {
+    "reference": "assets/research/arcana-v28-source-study.json",
+    "new_generated_images": 0,
+    "new_generated_audio": 0,
+    "new_downloads": 0,
+    "private_photo": "two personally provided JPEGs retained byte-identically in the private offline review; public preview keeps profile null"
+  },
+  "state_and_relations": [
+    {
+      "entity": "CivilizationThread",
+      "key": "target_world_id",
+      "references": ["source_world_id", "target_world_id"],
+      "actual": "THREADS: 9 links, from previous chapter and last-to-first retrospective ring, each with two first-choice and two last-choice clauses (36 unique clauses)",
+      "display": ["chapter scene 1", "enriched observation", "atlas ribbon", "book thread list", "finale ring closure"]
+    },
+    {
+      "entity": "CurrentWorldEcho",
+      "key": "target_world_id",
+      "actual": "derived from sealed source chapter exact signature, seal sequence, relic and ending; no duplicate persistence",
+      "invalidations": "if source seal invalid, current echo disappears immediately, later chapter's own choices/seal/journal remain unchanged"
+    },
+    {
+      "entity": "RecordedWorldEcho",
+      "key": ["world_id", "scene_index=0", "choice_sequence"],
+      "actual": "choice record echo snapshot or null, stored at actual first scene choice; archive includes original snapshot on revision",
+      "display": ["chapter source comparison", "journal historical choice", "journal revision"],
+      "migration": "do not invent past echoes for V2.9 records; current projection can be read without rewriting old record"
+    },
+    {
+      "entity": "GuardianMemory",
+      "key": ["world_id", "scene_index", "clue_index"],
+      "actual": "local guardianMemories[world:scene:clue] -> world, scene, clue, Asia/Taipei day; created only when guardian finds a not-yet-seen clue",
+      "bounds": "9 worlds * 4 scenes * 2 clues = 72 unique memories; repeated clicks create no record; revisiting downstream scenes preserves memories; no penalties or required streak",
+      "derived_levels": {"initial": 0, "同行": 1, "默契": 3, "共鳴": 6},
+      "display": ["existing chapter guardian illustration is clickable", "existing floating guardian", "book guardian memory grid"],
+      "migration": "legacy manual or companion discovery provenance unavailable; no inferred memories"
+    }
+  ],
+  "future_backend_contract_not_implemented": {
+    "entities": [
+      "CivilizationThread(target_world_id PK, source_world_id FK, first_a, first_b, last_a, last_b, content_version)",
+      "RecordedWorldEcho(choice_id PK/FK, source_world_id FK, source_route_signature, source_seal_sequence, relic, ending, narrative_snapshot)",
+      "GuardianMemory(journey_id FK, world_id, scene_index, clue_index, discovered_at, UNIQUE(journey_id,world_id,scene_index,clue_index))"
+    ],
+    "api": [
+      "GET /api/journeys/{id}/projection -> echoes[], guardianDiscoveries, guardian memory view",
+      "POST /api/journeys/{id}/worlds/{world}/scenes/{scene}/guardian-discover -> server verifies active scene and first unseen clue, atomic idempotent observation + guardian memory",
+      "POST /api/journeys/{id}/worlds/{world}/choices -> snapshot current source echo on first-scene choice in same transaction"
+    ],
+    "guards": "auth journey ownership; source seal exact signature; immutable saved echoes; no cascading deletion of other worlds; no point inflation; storage reset requires explicit confirmation"
+  },
+  "tests": {
+    "command": "node tests/arcana-preview-smoke.cjs",
+    "new_suite": "tests/arcana-fusion-runtime.cjs",
+    "verified": "9 links/36 unique narrative clauses; rendered contextual clue; source invalidation and reseal; old echo snapshot unchanged; 72 unique guardian discoveries; persistence/migration; circular finale; reset; full V2.9 regression",
+    "limits": "visual rendering and audio playback not manually verified in a real browser; no real astronomical calculation, cross-device sync or live database"
+  }
+}

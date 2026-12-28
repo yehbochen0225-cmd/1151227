@@ -18,3 +18,5 @@ require('./arcana-art-runtime.cjs');
 require('./arcana-archive-runtime.cjs');
 
 require('./arcana-twin-runtime.cjs');
+
+require('./arcana-fusion-runtime.cjs');

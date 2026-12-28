@@ -1,0 +1,94 @@
+[
+  {
+    "key": "overture",
+    "title": "中央聖堂｜秘典序曲",
+    "duration": 46.0,
+    "file": "overture.mp3",
+    "bytes": 460583,
+    "sha256": "d3125057eecb45ffae92299579d818630c7e6a6806ab4ab19cf84c749e85a4ee",
+    "source": "Original instrumental generated for Arcana with Sound; WAV and continuation retained privately",
+    "direction": "Original cinematic chamber instrumental for a solemn weathered Gothic library main menu. 64 BPM. Pipe organ and low viola da gamba establish a new restrained modal motif, harp and intimate strings add early-classical dignity; at the middle, a very subtle distant Chinese xiao breath and Japanese shakuhachi response, never a mashup, then return to the organ, bells and gentle strings. Spacious cathedral reverberation, rich age-worn warmth, mysterious and contemplative, not horror. No vocals, no percussion hits, no recognizable existing melody, steady bed for game UI, restrained ending returning to opening harmony with a soft loop seam."
+  },
+  {
+    "key": "stone",
+    "title": "石庭誓約｜石柱與誓言",
+    "duration": 34.0,
+    "file": "stone.mp3",
+    "bytes": 340681,
+    "sha256": "42661e42d15ad666965b83cc3a062a48dc239cfc6a6e7f32eac4aad725c63254",
+    "source": "Original instrumental generated for Arcana with Sound; WAV and continuation retained privately",
+    "direction": "Original instrumental atmosphere for a historically inspired ancient Greek and Roman marble courtyard. 76 BPM, measured Dorian-like modal phrases played on plucked lyre and kithara, a single soft frame drum, distant low bowed-string drone used as cinematic support. Dry warm courtyard acoustics, solemn, noble, deliberate. Ancient-inspired rather than a claim of authentic reconstruction. No modern electronic beat, no vocals. Quiet opening motif returns at end for looping; no known melody."
+  },
+  {
+    "key": "rose",
+    "title": "玫瑰回廊｜玫瑰與銀弦",
+    "duration": 34.0,
+    "file": "rose.mp3",
+    "bytes": 340681,
+    "sha256": "2bf2920095045940a4fa9ca8ddb1256cb7d3db749b3c5290b6fb42976141cdd9",
+    "source": "Original instrumental generated for Arcana with Sound; WAV and continuation retained privately",
+    "direction": "Original elegant late Baroque / Rococo chamber instrumental for a French rose gallery. Delicate 3/4 at 86 BPM, harpsichord, small harp, flute and restrained violin duet with elegant ornamentation, luminous garden light yet intimate reflective melancholy. No quotation of classical repertoire, no vocals, no grand climax. Cadence returns to first chord for a gentle game loop."
+  },
+  {
+    "key": "lantern",
+    "title": "歸家燈火｜古琴與歸人",
+    "duration": 31,
+    "file": "lantern.mp3",
+    "bytes": 310640,
+    "sha256": "39b56814c21a38dbca1f8a129a40131a97f26ea7badeec86244eb580dc183743",
+    "source": "Original instrumental generated for Arcana with Sound; WAV and continuation retained privately",
+    "direction": "Original Chinese classical-inspired instrumental for a lantern-lit traditional garden at dusk. 62 BPM with flexible understated pulse, warm guqin harmonics and plucked strings, spacious xiao flute phrases, soft low pipa accents, occasional distant wooden chime. Warm, familial, contemplative. Pentatonic modal language, no familiar folk melody or modern pop rhythm, no voices. Leave silence between phrases; loop-friendly soft return.",
+    "sourceDuration": 34,
+    "edit": "Trimmed long near-silent tail for game playback; original WAV retained."
+  },
+  {
+    "key": "tea",
+    "title": "旅人茶庭｜苔庭茶煙",
+    "duration": 34.0,
+    "file": "tea.mp3",
+    "bytes": 340681,
+    "sha256": "4c945aa673540eda1d9104f9953103264570cf213ec59072c64bdfa009917880",
+    "source": "Original instrumental generated for Arcana with Sound; WAV and continuation retained privately",
+    "direction": "Original Japanese Edo-era inspired instrumental for a tranquil tea garden. Sparse shakuhachi breath, subtle koto plucks and very light wooden percussion, irregular but gentle 64 BPM walking pulse. Weathered wood, rain-still air, hospitality and quiet companionship, natural small-room space. Not anime music or pop. No vocals, no recognizable Japanese traditional song melody. End gently with same sonic texture as opening."
+  },
+  {
+    "key": "ink",
+    "title": "水墨岔路｜山水渡口",
+    "duration": 34.0,
+    "file": "ink.mp3",
+    "bytes": 340681,
+    "sha256": "d5456b50ad2ab142c5c75d42dfde204aae781e9549e0b163e80a046a5e1e7cdc",
+    "source": "Original instrumental generated for Arcana with Sound; WAV and continuation retained privately",
+    "direction": "Original Chinese shan shui inspired instrumental for misty mountain crossing, distinct from warm lantern music. Free-flowing 56 BPM feel, deep guqin slides, soft dizi breath, restrained low bowed erhu and sparse temple woodblock; wide quiet valleys, choices, uncertainty resolved with a clear small ascending phrase. No vocals, no pre-existing tune, no synthetic beat. Loop back to opening drone naturally."
+  },
+  {
+    "key": "moon",
+    "title": "靜夜花園｜月下枯山水",
+    "duration": 34.0,
+    "file": "moon.mp3",
+    "bytes": 340681,
+    "sha256": "10c3d66adfd11fe1e8a0e2b25f90d2d9b9b932ccae86d7721b5bb90af04b8772",
+    "source": "Original instrumental generated for Arcana with Sound; WAV and continuation retained privately",
+    "direction": "Original quiet Japanese Zen garden nighttime instrumental, distinct from tea garden. 48 BPM spacious sparse koto and softly breathed shakuhachi, occasional small wind bell with very long decay, meditative rests, quiet moonlit stone garden. No vocals, no ambient nature recordings or known tunes; calm rather than sad, very sparse with seamless low-level return at end."
+  },
+  {
+    "key": "expedition",
+    "title": "星辰遠征｜黃銅星儀",
+    "duration": 34.0,
+    "file": "expedition.mp3",
+    "bytes": 340681,
+    "sha256": "a6425e778bb5adaa0c3a750f89c9b331a35c93f07cd5896b900e3bb9c749b89f",
+    "source": "Original instrumental generated for Arcana with Sound; WAV and continuation retained privately",
+    "direction": "Original European Baroque-inspired chamber instrumental for a brass astronomical observatory and voyage of discovery. 80 BPM measured elegant arpeggiated harpsichord, restrained strings, cello and subtle timpani rolls only at very low dynamics. Rich chiaroscuro and curiosity, intricate but uncluttered counterpoint, no exact quotation, no vocals. Cadence into the opening harmony suitable for background loop."
+  },
+  {
+    "key": "celestial",
+    "title": "十二星宮｜天球與玻璃光",
+    "duration": 34.0,
+    "file": "celestial.mp3",
+    "bytes": 340681,
+    "sha256": "a7f7816d03f8342efad31d6b932f2a098590897ef0e09a70eb561b7eab2c168a",
+    "source": "Original instrumental generated for Arcana with Sound; WAV and continuation retained privately",
+    "direction": "Original Renaissance-to-Baroque astronomy-inspired chamber instrumental for a brass celestial vault. 58 BPM soft lute, bowed viola, glass-like bell tones and delicate celesta, slow rotating celestial harmony, ancient craft meets wonder, no synthesizer lead, no vocals, no recognizable melody. End on the opening suspended harmony for loop-friendly ambience."
+  }
+]

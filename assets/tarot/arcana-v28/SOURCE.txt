@@ -1,0 +1,21 @@
+Original tarot images: the Waite-Smith line art
+From the House of White Tarot Museum & Research Library
+https://waitesmith.org/original-tarot-images/
+
+78 black-and-white line drawings by Pamela Colman Smith for the 1909
+Rider-Waite-Smith tarot, scanned from The Pictorial Key to the Tarot
+by A. E. Waite (William Rider & Son, London, 1922).
+
+The scans were evened out only to remove the color of the old paper and
+ink (one overall levels adjustment). Nothing was redrawn, retouched,
+traced or sharpened, so every line, quirk and printing flaw is as printed.
+
+Files: 8-bit grayscale PNG, 300 dpi, about 2.8 x 4.7 inches each
+(the size of the printed cards). The files are losslessly compressed:
+the pixels are identical to the original scans. SHA256SUMS.txt lists
+a checksum for each file.
+
+These drawings are in the public domain. Print them, color them,
+study them, share them.
+
+Arcana: original files verified against distributed SHA256SUMS; resized and packed into six WebP atlases. See manifest.json for every source checksum and tile.

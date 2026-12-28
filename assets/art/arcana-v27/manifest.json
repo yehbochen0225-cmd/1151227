@@ -1,0 +1,115 @@
+{
+  "version": "2.7",
+  "assets": [
+    {
+      "path": "assets/art/arcana-v27/celestial.webp",
+      "title": "十二星宮穹頂",
+      "kind": "chapter",
+      "source": "Arcana 原創遊戲圖稿（已生成素材，無外部遊戲複製或私人照片）",
+      "width": 1500,
+      "height": 844,
+      "sha256": "37524ce7dc7a73734219e2f9c77e16cfc0fffe89421ecb2aa8a078ea24136f9e",
+      "bytes": 249432
+    },
+    {
+      "path": "assets/art/arcana-v27/expedition.webp",
+      "title": "巴洛克星儀書房",
+      "kind": "chapter",
+      "source": "Arcana 原創遊戲圖稿（已生成素材，無外部遊戲複製或私人照片）",
+      "width": 1500,
+      "height": 844,
+      "sha256": "d1b56658fee6b4d7fb15f3b4ef45981c1cdb4dc17296e86dd628d518745c0ec1",
+      "bytes": 160740
+    },
+    {
+      "path": "assets/art/arcana-v27/guardians.webp",
+      "title": "文明守護者圖集",
+      "kind": "guardian",
+      "source": "Arcana 原創遊戲圖稿（已生成素材，無外部遊戲複製或私人照片）",
+      "width": 1400,
+      "height": 700,
+      "sha256": "ffa04a7aa467e3684206b04cb2b519014de716fb89680d9ba7ea72d7f89a308e",
+      "bytes": 86620
+    },
+    {
+      "path": "assets/art/arcana-v27/ink.webp",
+      "title": "中國水墨渡口",
+      "kind": "chapter",
+      "source": "Arcana 原創遊戲圖稿（已生成素材，無外部遊戲複製或私人照片）",
+      "width": 1500,
+      "height": 844,
+      "sha256": "eaaa9a7da3659e33faaa78d8de18bda066e5eaa86033dd40819b38b04a5f0c8f",
+      "bytes": 229182
+    },
+    {
+      "path": "assets/art/arcana-v27/lantern.webp",
+      "title": "中國古典園林",
+      "kind": "chapter",
+      "source": "Arcana 原創遊戲圖稿（已生成素材，無外部遊戲複製或私人照片）",
+      "width": 1500,
+      "height": 844,
+      "sha256": "7db3eb470db50066db369b6744455c478ed5b13ee0e30783fe8be3375313db2a",
+      "bytes": 227620
+    },
+    {
+      "path": "assets/art/arcana-v27/moon.webp",
+      "title": "日本月夜枯山水",
+      "kind": "chapter",
+      "source": "Arcana 原創遊戲圖稿（已生成素材，無外部遊戲複製或私人照片）",
+      "width": 1500,
+      "height": 844,
+      "sha256": "02d3b9e8337d0872a8fe1495b02b1ff7555b99e67fdf26853f932dc985dcc35d",
+      "bytes": 212308
+    },
+    {
+      "path": "assets/art/arcana-v27/rose.webp",
+      "title": "洛可可玫瑰回廊",
+      "kind": "chapter",
+      "source": "Arcana 原創遊戲圖稿（已生成素材，無外部遊戲複製或私人照片）",
+      "width": 1500,
+      "height": 844,
+      "sha256": "98c2770700b97b0df3de78d5111b123a47748cf7706a603d4790f1f64d056a1d",
+      "bytes": 177530
+    },
+    {
+      "path": "assets/art/arcana-v27/stone-greek.webp",
+      "title": "古希臘柱廊",
+      "kind": "chapter",
+      "source": "Arcana 原創遊戲圖稿（已生成素材，無外部遊戲複製或私人照片）",
+      "width": 1500,
+      "height": 844,
+      "sha256": "ec1d304a509f526f219442ddafe7d85b589f0043ce0c78449d416626289aa3d5",
+      "bytes": 200240
+    },
+    {
+      "path": "assets/art/arcana-v27/stone-roman.webp",
+      "title": "羅馬石庭",
+      "kind": "chapter",
+      "source": "Arcana 原創遊戲圖稿（已生成素材，無外部遊戲複製或私人照片）",
+      "width": 1500,
+      "height": 844,
+      "sha256": "12c6fb7309762e9f31dac70c0967ec4ccea4af028cffea5ca07c222ef4cd348e",
+      "bytes": 232498
+    },
+    {
+      "path": "assets/art/arcana-v27/tea.webp",
+      "title": "日本江戶茶庭",
+      "kind": "chapter",
+      "source": "Arcana 原創遊戲圖稿（已生成素材，無外部遊戲複製或私人照片）",
+      "width": 1500,
+      "height": 844,
+      "sha256": "eaa45f93be63f5b12f5726f4d1e401989babe1d8832ae1eac3c41c2bc52a91ca",
+      "bytes": 228912
+    }
+  ],
+  "guardians": [
+    "青銅鷹",
+    "白鴿",
+    "錦鯉",
+    "赤狐",
+    "白鶴",
+    "月兔",
+    "夜梟"
+  ],
+  "note": "圖集第八格未使用；墨月保留既有 noctis.webp。缺少新版場景時採既有章節插畫。"
+}

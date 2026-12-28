@@ -7,3 +7,5 @@ assert.equal(pack.d.chapters.length,9);assert.equal(pack.d.deck.length,78);asser
 for(const m of html.matchAll(/<script(?:\s[^>]*)?>([\s\S]*?)<\/script>/g))if(m[1].trim())new vm.Script(m[1]);
 for(const name of ['keeper.webp','traveler.webp','noctis.webp'])assert.ok(fs.statSync(path.join(root,'assets/gothic',name)).size>0);
 console.log('PASS: asset references, bundle JSON, 9 chapters, 78 unique cards, 12 signs, inline JavaScript syntax');
+
+require('./arcana-ritual-runtime.cjs');

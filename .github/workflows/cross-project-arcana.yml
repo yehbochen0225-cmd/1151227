@@ -36,3 +36,5 @@ jobs:
           if-no-files-found: warn
       - name: Asset manifest structure regression
         run: node cross-project/asset-manifest.test.mjs
+      - name: Stable asset identity regression
+        run: node cross-project/asset-identity.test.mjs

@@ -1,0 +1,13 @@
+import {readFileSync,writeFileSync,existsSync} from 'node:fs';
+import {join,dirname} from 'node:path';
+import {fileURLToPath} from 'node:url';
+import {compareAssetVersions} from './asset-identity.mjs';
+const root=join(dirname(fileURLToPath(import.meta.url)),'..');
+const current=JSON.parse(readFileSync(join(root,'cross-project/asset-manifest.generated.json'),'utf8'));
+const baseline=join(root,'cross-project/asset-baseline.json');
+const prior=existsSync(baseline)?JSON.parse(readFileSync(baseline,'utf8')):null;
+const result=prior?compareAssetVersions(prior.assets,current.assets):{added:[],removed:[],modified:[]};
+const report={baselineAvailable:!!prior,baselineSource:prior?'cross-project/asset-baseline.json':null,currentCount:current.assets.length,added:result.added.map(x=>x.id),removed:result.removed.map(x=>x.id),modified:result.modified.map(x=>x.id)};
+writeFileSync(join(root,'cross-project/asset-diff.generated.json'),JSON.stringify(report,null,2)+'\n');
+console.log(JSON.stringify(report));
+if(!prior)console.log('No historical baseline yet; do not claim cross-version equivalence.');

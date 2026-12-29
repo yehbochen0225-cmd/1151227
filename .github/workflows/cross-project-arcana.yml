@@ -1,0 +1,23 @@
+name: Arcana Cross-Project Lab
+on:
+  push:
+    branches: [feature/cross-project-design-lab-20261230]
+  workflow_dispatch:
+jobs:
+  source-regression:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: UX state regression
+        run: node cross-project/arcana-ux-core.test.mjs
+      - name: Source contract
+        run: node cross-project/arcana-ux-contract.test.mjs
+      - name: Media render regression
+        run: node cross-project/media-render-regression.test.mjs
+      - name: Physical media audit
+        run: node cross-project/arcana-media-audit.mjs

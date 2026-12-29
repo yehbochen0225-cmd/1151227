@@ -1,0 +1,14 @@
+import assert from "node:assert/strict";
+import {createNavigation,createAsyncState,auditNavigation} from "./arcana-ux-core.js";
+const n=createNavigation();
+assert.equal(n.go("tarot").ok,true);
+assert.equal(n.go("not-a-page").ok,false);
+assert.equal(n.back(),"home");
+const a=createAsyncState();
+assert.equal(a.transition("success"),false);
+assert.equal(a.transition("loading"),true);
+assert.equal(a.transition("offline"),true);
+assert.equal(a.transition("loading"),true);
+assert.equal(a.transition("success"),true);
+assert.equal(auditNavigation().unique,true);
+console.log("Arcana UX isolated tests passed");

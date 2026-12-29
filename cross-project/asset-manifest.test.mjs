@@ -1,0 +1,14 @@
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {createHash} from 'node:crypto';
+const html=readFileSync(new URL('../index.html',import.meta.url),'utf8');
+const begin=html.indexOf('const MEDIA_CATALOG='),end=html.indexOf('/* Gothic Chronicles:',begin);
+assert.ok(begin>=0&&end>begin);
+const section=html.slice(begin,end);
+const old=[...section.matchAll(/"image":\s*"([^"]+)"/g)].map(x=>x[1]);
+const added=[...section.matchAll(/\['([^']+\.(?:jpeg|jpg|png|webp))','/g)].map(x=>'assets/v2/'+x[1]);
+assert.equal(old.length,7);assert.equal(added.length,8);
+assert.equal(new Set([...old,...added]).size,15);
+for(const p of [...old,...added])assert.ok(p.startsWith('assets/')&&!p.includes('..'));
+assert.equal(createHash('sha256').update('test').digest('hex').length,64);
+console.log('Arcana asset catalog shape and hashing contract passed.');

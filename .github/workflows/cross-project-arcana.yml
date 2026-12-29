@@ -27,6 +27,8 @@ jobs:
         run: node cross-project/asset-verify-report.mjs
       - name: Compare against approved historical baseline
         run: node cross-project/asset-baseline-diff.mjs
+      - name: Technical integrity and release-readiness gate
+        run: node cross-project/asset-release-gate.mjs
       - name: Upload asset manifest for review
         if: always()
         uses: actions/upload-artifact@v4

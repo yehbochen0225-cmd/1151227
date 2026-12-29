@@ -1,0 +1,3 @@
+# Arcana immutable asset governance
+The manifest generator reads the existing 15-item media catalog and hashes original bytes (SHA-256); it does not modify images. Run `node cross-project/asset-manifest.mjs` from the repository root. It writes `cross-project/asset-manifest.generated.json` for review, not automatic publication.
+Rules: preserve source file and hash; never overwrite or transform the author's face, skin or hair; never equate Instagram link with publication license. Verify rights separately. Deduplicate by SHA-256 but never delete files automatically. Back up originals to a separate access-controlled location before any move. An asset with unknown provenance remains pending, not approved. The generator is a manifest helper, not an archival backup.

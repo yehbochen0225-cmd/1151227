@@ -25,6 +25,8 @@ jobs:
         run: node cross-project/asset-manifest.mjs
       - name: Verify asset integrity and rights status
         run: node cross-project/asset-verify-report.mjs
+      - name: Compare against approved historical baseline
+        run: node cross-project/asset-baseline-diff.mjs
       - name: Upload asset manifest for review
         if: always()
         uses: actions/upload-artifact@v4
@@ -33,6 +35,7 @@ jobs:
           path: |
             cross-project/asset-manifest.generated.json
             cross-project/asset-verification.generated.json
+            cross-project/asset-diff.generated.json
           if-no-files-found: warn
       - name: Asset manifest structure regression
         run: node cross-project/asset-manifest.test.mjs

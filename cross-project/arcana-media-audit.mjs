@@ -1,0 +1,11 @@
+import {readFileSync,existsSync} from 'node:fs';
+import {join,dirname} from 'node:path';
+import {fileURLToPath} from 'node:url';
+const root=join(dirname(fileURLToPath(import.meta.url)),'..');
+const html=readFileSync(join(root,'index.html'),'utf8');
+const found=[...html.matchAll(/image:\s*['"]([^'"]+)['"]/g)].map(x=>x[1]);
+const v2=[...html.matchAll(/\['([^']+\.(?:jpeg|jpg|png|webp))','[^']+'/g)].map(x=>'assets/v2/'+x[1]);
+const paths=[...new Set([...found,...v2])];
+const result={checked:paths.length,missing:paths.filter(p=>!existsSync(join(root,p))),duplicatePaths:paths.length!==found.length+v2.length,paths};
+console.log(JSON.stringify(result,null,2));
+if(result.missing.length)process.exitCode=1;

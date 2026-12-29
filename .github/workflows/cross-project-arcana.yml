@@ -21,3 +21,12 @@ jobs:
         run: node cross-project/media-render-regression.test.mjs
       - name: Physical media audit
         run: node cross-project/arcana-media-audit.mjs
+      - name: Generate content-hash asset manifest
+        run: node cross-project/asset-manifest.mjs
+      - name: Upload asset manifest for review
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: arcana-asset-manifest
+          path: cross-project/asset-manifest.generated.json
+          if-no-files-found: warn

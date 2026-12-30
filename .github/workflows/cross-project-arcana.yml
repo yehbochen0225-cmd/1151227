@@ -29,6 +29,8 @@ jobs:
         run: node cross-project/asset-baseline-diff.mjs
       - name: Technical integrity and release-readiness gate
         run: node cross-project/asset-release-gate.mjs
+      - name: Generate unapproved baseline candidate
+        run: node cross-project/asset-baseline-candidate.mjs
       - name: Upload asset manifest for review
         if: always()
         uses: actions/upload-artifact@v4
@@ -38,6 +40,7 @@ jobs:
             cross-project/asset-manifest.generated.json
             cross-project/asset-verification.generated.json
             cross-project/asset-diff.generated.json
+            cross-project/asset-baseline-candidate.generated.json
           if-no-files-found: warn
       - name: Asset manifest structure regression
         run: node cross-project/asset-manifest.test.mjs

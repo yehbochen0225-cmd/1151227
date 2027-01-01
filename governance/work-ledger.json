@@ -48,7 +48,7 @@
       "key": "daily-tarot-event-spread-regression",
       "status": "published_simulation_verified",
       "evidence": "releases/V5-L57-candidate/validation.json (17 spreads; 119 additional L56 checks)",
-      "publication": "Sites V5-L58, version 52, commit 71ffff3c593ad4f157f665136252b8d962ee8c72; live homepage confirmed; full device workflow pending"
+      "publication": "Sites V5-L59, version 53, commit 9ca8e74782eaafadd07ad239db0333e4c74826cd; deployment succeeded; real-device workflow pending"
     },
     {
       "id": "ARC-GOV-005",
@@ -90,7 +90,7 @@
       "status": "published_simulation_verified",
       "evidence": "releases/V5-L55-candidate/validation.json",
       "baseline": "Sites V5-L54; 559 simulated checks; source synchronization failed; patch ready",
-      "publication": "Sites V5-L58, version 52, commit 71ffff3c593ad4f157f665136252b8d962ee8c72; live homepage confirmed; full device workflow pending"
+      "publication": "Sites V5-L59, version 53, commit 9ca8e74782eaafadd07ad239db0333e4c74826cd; deployment succeeded; real-device workflow pending"
     },
     {
       "id": "ARC-GOV-010",
@@ -98,7 +98,7 @@
       "status": "published_simulation_verified",
       "evidence": "releases/V5-L57-candidate/l57-counsel.patch; validation.json",
       "scope": "10 explicit situational rules; 21 additional checks; no new deck or third-party AI; no private input persisted",
-      "publication": "Sites V5-L58, version 52, commit 71ffff3c593ad4f157f665136252b8d962ee8c72; live homepage confirmed; full device workflow pending"
+      "publication": "Sites V5-L59, version 53, commit 9ca8e74782eaafadd07ad239db0333e4c74826cd; deployment succeeded; real-device workflow pending"
     },
     {
       "id": "ARC-GOV-011",
@@ -106,15 +106,16 @@
       "status": "published_simulation_verified",
       "evidence": "releases/V5-L58-candidate/validation.json",
       "scope": "10 situations with attempted/blocked/progress pathways, correction, no private text or state persisted; 25 additional checks",
-      "publication": "Sites V5-L58, version 52, commit 71ffff3c593ad4f157f665136252b8d962ee8c72; live homepage confirmed; full device workflow pending"
+      "publication": "Sites V5-L59, version 53, commit 9ca8e74782eaafadd07ad239db0333e4c74826cd; deployment succeeded; real-device workflow pending"
     },
     {
       "id": "ARC-GOV-012",
       "key": "multi-domain-question-understanding",
-      "status": "candidate_verified",
+      "status": "published_simulation_verified",
       "scope": "735 cumulative simulated checks, 11 new; 303 assets hash-identical; no new storage schema or assets",
       "baseline": "V5-L58 / 71ffff3c593ad4f157f665136252b8d962ee8c72",
-      "evidence": "Sites source public-review-l59-check.cjs; release-validation-l59.json (pending publication)"
+      "evidence": "Sites source public-review-l59-check.cjs; release-validation-l59.json",
+      "publication": "Sites V5-L59, version 53, commit 9ca8e74782eaafadd07ad239db0333e4c74826cd; deployment succeeded; real-device workflow pending"
     }
   ],
   "next": {
@@ -124,7 +125,7 @@
       "ARC-GOV-003",
       "real-device and old journal export validation"
     ],
-    "release_gate": "V5-L59 candidate passes simulated regression; deployment pending; no live data migration.",
+    "release_gate": "V5-L59 published; force full regression before further release; no live data migration.",
     "governance": "Maintain incrementally."
   }
 }

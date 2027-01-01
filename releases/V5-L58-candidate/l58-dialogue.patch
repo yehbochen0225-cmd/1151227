@@ -1,0 +1,78 @@
+diff --git a/dist/arcana-app.js b/dist/arcana-app.js
+index 213d995..b383bcf 100644
+--- a/dist/arcana-app.js
++++ b/dist/arcana-app.js
+@@ -690,7 +690,9 @@ const COUNSEL57=[
+ function questionQuality57(q){const t=String(q||'').trim();return /[\p{L}]/u.test(t)&&!/^([a-z])\1{3,}$/i.test(t)}
+ function practicalCounsel57(q,e){
+  const t=String(q||'').trim();if(!t||urgentWords(t)||/投資|股票|賭博|負債|貸款|診斷|症狀|吃藥|就醫|胸痛/.test(t))return null;
+- const matches=COUNSEL57.filter(x=>x.match.test(t));if(!matches.length)return null;
++ // Ignore clearly negated clauses rather than treating the mentioned problem as an established fact.
++ const positive=t.split(/[，。！？；,;!?]/).filter(c=>! /^(?:(?:我|他|她|對方|主管)\s*)?(?:其實)?(?:並沒有|從來沒有|沒有|並非|不是)/.test(c.trim())).join('，');
++ const matches=COUNSEL57.filter(x=>x.match.test(positive));if(!matches.length)return null;
+  const rule=matches.find(x=>x.id==='respect')||matches[0],cards=e?.cards||[],i=cards.length-1;
+  const anchor=i>=0&&oracleRevealed(e,i)?'把「'+positions(e)[i]+'」的'+cardTitle(cards[i])+'當作反思線索：'+richMeaning(cards[i]).suggestion:'';
+  return {id:rule.id,fact:rule.fact,challenge:rule.challenge,step:rule.step,anchor,secondary:matches.filter(x=>x!==rule).map(x=>x.id)};
+@@ -699,6 +701,31 @@ function counselMarkup57(e){
+  const x=practicalCounsel57(privateQuestion,e);if(!x)return '';
+  return '<div class="resonance-leaf counsel57"><p>'+esc(x.fact)+'</p><p><strong>'+esc(x.challenge)+'</strong></p><p>'+esc(x.step)+'</p>'+(x.anchor?'<details><summary>這和牌面有什麼關係？</summary><p>'+esc(x.anchor)+'</p></details>':'')+'</div>';
+ }
++// L58: bounded conversation continuity. The previous rule is a working hypothesis,
++// never a fact about the person. Dialogue state stays only in the existing ephemeral chat.
++const COUNSEL_NEXT58={
++ reciprocity:{done:'如果你已觀察過幾次，仍只有自己主動，先停止額外承諾；看看對方是否願意主動承擔一件具體的事。不要用更大的犧牲換答案。',blocked:'如果現在很難減少付出，不必一下子斷開。先收回一項非必要的責任，保留自己的時間。'},
++ respect:{done:'如果嘗試溝通後仍不受尊重，不必反覆證明自己。優先保護安全和界線，必要時找可信任的人或專業支援。',blocked:'如果直接談話不安全，不必當面對質。先尋找安全的去處與可信任的支援，眼前安全優先。'},
++ responsibility:{done:'如果已經區分自己的責任，下一步是修補一件確實做錯的事，而不是為所有結果負責。',blocked:'如果很難區分，先只寫一項能被觀察到的行為，不急著判斷誰是壞人。'},
++ workload:{done:'如果已經列出工作量但仍無法調整，保留書面紀錄，再提出一項明確的替代排程與延後項目。',blocked:'如果直接拒絕很困難，先詢問哪件要優先，並提供你目前可完成的時間。這不是推卸，是讓限制看得見。'},
++ exit:{done:'如果已經評估過保障與下一份工作的條件，訂一個檢視日期，比較留下與離開的實際代價；不要讓今天的牌替你辭職。',blocked:'如果現在不能離開，先把離開所需的條件列成準備事項，選一項可在這週辦到的事。'},
++ avoidance:{done:'如果第一個小步驟做過了卻卡住，檢查是缺工具、缺資訊，還是步驟太大。只改一個條件再試。',blocked:'把原本的十五分鐘再縮小：先開啟文件、列出第一項，或安排一個確定的開始時間。'},
++ rejection:{done:'如果你已經清楚表示限制，接下來看對方是否尊重它。不要因對方不高興，就自動把承諾收回。',blocked:'如果現在說不出口，可以先說需要一點時間確認，不要立刻答應。'},
++ decision:{done:'如果兩條路的代價已列出，找出仍會改變決定的那項資訊；只有取得它才值得再比較。',blocked:'如果資料不夠，不用強迫自己選。先找一個可撤回的試探，給自己一個評估期限。'},
++ waiting:{done:'如果已經等過約定時間仍沒有回音，先把對方的沉默視作目前缺少回應，而不是證明對方的心意。停止重複追問，安排自己的生活。',blocked:'如果很難停下查看，先將通知靜音一小段時間，再決定下一次查看的時間。'},
++ comparison:{done:'如果已經選出自己的基準，再比較前後兩次實際成果。若沒有進度，改一項方法，而不是再責備自己。',blocked:'先選一個你能自行控制的指標，例如完成一份草稿，不拿別人的結果當你今天的分數。'}
++};
++function counselFollowup58(message,prior,active){
++ if(!prior||!COUNSEL_NEXT58[prior]||(active&&active!==prior))return null;
++ const t=String(message||'');
++ const blocked=/還沒.{0,8}(試|做|開始)|沒辦法|做不到|不敢|不知道怎麼開始|不知從何開始|目前不能/.test(t);
++ const done=!blocked&&/已經.{0,16}(試過|做過|說過|確認過|列過|問過|談過|努力過)|試過了|做過了|說過了|還是一樣|沒有改善|仍然沒有/.test(t);
++ const progress=!blocked&&!done&&/有改善|有效果|有好轉|好多了|有進展/.test(t);
++ if(!blocked&&!done&&!progress)return null;
++ const stage=blocked?'blocked':done?'done':'progress';
++ const text=progress?'你說情況有所改善。先確認哪一個具體行為真的改變了，維持有效的做法，過一段時間再檢視；不需要靠反覆抽牌確認。':COUNSEL_NEXT58[prior][stage];
++ return {id:prior,stage,text}
++}
+ function companionReply(message,e,turns){
+  const prev=turns.at(-1), byKey=k=>CHAT_THEMES.find(x=>x[0]===k);
+  const detect=t=>CHAT_THEMES.find(x=>x[1].test(t));
+@@ -725,7 +752,9 @@ function companionReply(message,e,turns){
+  const wants=reopen43||/怎麼辦|如何|怎麼說|怎麼做|怎麼回|下一步|給我.{0,4}建議|能做什麼|幫我想|有什麼建議/.test(message);
+  const listening=quiet36||(!wants&&!reading&&(prev?.mode==='listen'||(prev?.quiet36&&!work)||(!prev&&listenOnly(privateQuestion))));
+  if(/你誤會|你搞錯|不是這個意思|不是這樣|不是在說|換個話題/.test(message)&&!reading){
+-  const revised=momentOf(message.split(/而是|其實是|我是說|我指的是|是在說|，是/).at(-1));
++  const revisionText=message.split(/而是|其實是|我是說|我指的是|是在說|，是/).at(-1);
++  const revised=momentOf(revisionText),freshCounsel=wants&&!quiet36&&!boundary?practicalCounsel57(revisionText,e):null;
++  if(freshCounsel)return {reset36:true,topic:revised?.[1]||detect(revisionText)?.[0]||'general',theme:revised?.[1]||detect(revisionText)?.[0]||'general',mode:'practical',counselId57:freshCounsel.id,counselStage58:'corrected',boundary:false,text:'我收回剛才的理解。'+freshCounsel.fact+' '+freshCounsel.challenge+' '+freshCounsel.step};
+   return {reset36:true,topic:revised?.[1]||'general',theme:revised?.[1]||'general',scene:revised?.[0],mode:'listen',boundary:!!boundary,text:revised?'謝謝你說清楚。我先收回剛才的猜測，從你這一句重新聽。'+revised[3]:'是我讀得太快了。剛才那個解釋先放下。你想怎麼說，就怎麼說。'}
+  }
+  if(!quiet36&&!reading&&/他.{0,8}(?:愛我嗎|還愛我|喜歡我嗎|在想什麼|會回來嗎|會回覆嗎)|她.{0,8}(?:愛我嗎|還愛我|喜歡我嗎|在想什麼|會回來嗎|會回覆嗎)|(?:何時|什麼時候).{0,8}(?:復合|回覆|回來|聯絡)|會不會.{0,5}(?:復合|錄取|升遷|結婚|出軌|背叛|聯絡|回來)|(?:他|她|對方).{0,6}(?:是不是有別人|是不是有其他人|有沒有想我|是不是討厭我|心裡有我嗎)/.test(message)){
+@@ -734,9 +763,17 @@ function companionReply(message,e,turns){
+  if(!quiet36&&!listening&&!boundary&&!reading&&!['money','health','crisis'].includes(topic)){
+   if(!questionQuality57(message))return {...result('這句我還讀不出你的意思。可以用自己的話說一件發生的事，或只說你最想釐清什麼。','clarify'),boundary};
+   const practical=practicalCounsel57(message,e);
++  const previous=prev?.mode==='practical'&&!prev.paused43?prev.counselId57:!prev?practicalCounsel57(privateQuestion,e)?.id:null;
++  // A follow-up can inherit a prior rule only with an explicit progress/blocker signal.
++  // A different situation, a topic change, listening, safety or a correction takes precedence.
++  const next=counselFollowup58(message,previous,practical?.id);
++  if(next&&(!explicit||!prev||explicit[0]===prev.topic||['emotion','choice'].includes(explicit[0])||practical?.id===previous)){
++   const repeated=prev?.counselStage58===next.stage&&prev?.counselId57===next.id;
++   return {...result(repeated?'這一步還沒有新的資訊。先保留原本的界線；等有具體變化，再決定是否調整。':next.text,'practical'),counselId57:next.id,counselStage58:next.stage,boundary};
++  }
+   if(practical&&(wants||/請直說|講實話|不要安慰|當頭棒喝/.test(message)||practical.id==='respect')){
+-   const used=turns.some(x=>x.counselId57===practical.id);
+-   return {...result(used?'先回到剛才那一步。你已經確認了哪些事？有新情況再調整，別讓反覆抽牌替代行動。':practical.fact+' '+practical.challenge+' '+practical.step+(practical.anchor?'\n'+practical.anchor:''),'practical'),counselId57:practical.id,boundary};
++   const used=prev?.counselId57===practical.id&&!prev?.paused43;
++   return {...result(used?'先回到剛才那一步。你已經確認了哪些事？有新情況再調整，別讓反覆抽牌替代行動。':practical.fact+' '+practical.challenge+' '+practical.step+(practical.anchor?'\n'+practical.anchor:''),'practical'),counselId57:practical.id,counselStage58:'initial',boundary};
+   }
+  }
+  if(listening||(!reading&&!wants&&!boundary&&!['money','health'].includes(topic))){

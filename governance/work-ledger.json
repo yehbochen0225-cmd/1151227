@@ -23,7 +23,7 @@
       "prohibited": "Unjustified replacement, blanket license approval, duplicate generation or deletion of source originals",
       "user_decision_date": "2027-01-02"
     },
-    "distinct_visual_identity": "Daily/event Tarot backs, independent civilization token backs, independent oracle identity, and book covers require visibly distinct appearance; reuse verified source artwork only when its actual rendering is different. Check unrevealed and reveal/reverse flows."
+    "distinct_visual_identity": "Every selectable Tarot mode/spread must have a distinct back design and artifact, while all face-down cards in the same mode remain identical; retain separate daily, civilization, independent oracle and book cover identities. Consistent dark premium antique gold, Rococo/Baroque/Gothic/Renaissance, jewelry-like inlay and patina. Check selection, reveal, pause/resume and legacy flows. Front variants separately planned; canonical card IDs, meanings and orientations never change."
   },
   "tasks": [
     {
@@ -195,6 +195,28 @@
         "frontend": "distinct card backs in every relevant route, reduced motion respects preference"
       },
       "publication": "Sites V5-L64 version 58, commit dba687a9f4a711c7f7deff8f1882d30bc138dbd1; deployment succeeded; real phone and actual file import/export still pending"
+    },
+    {
+      "id": "ARC-GOV-019",
+      "key": "all-mode-distinct-tarot-backs",
+      "status": "published_simulation_desktop_sample_verified",
+      "scope": "17 event spread designs plus daily, civilization and independent oracle = 20 unique historical art asset hashes. Shared dark antique gilt frame with individually inlaid artwork and patina. Every concealed back in a given mode identical; fresh flip and resume resolve actual spread key. 857 cumulative simulated checks (57 new); 15 SQL synthetic checks; 303 asset files unchanged; desktop visual sample one/three spread only.",
+      "baseline": "V5-L64 / dba687a9f4a711c7f7deff8f1882d30bc138dbd1",
+      "evidence": "Sites dist/card-back-profiles65.json, dist/arcana-app.js, dist/arcana.css, public-review-l65-check.cjs, release-validation-l65.json",
+      "spec_trace": {
+        "architecture": "fixed mode/spread registry and rendering adapter",
+        "ERD": "existing spread ID, no persistent schema change",
+        "API": "same draw/reveal semantics; visual-only resolver",
+        "frontend": "17 event profiles, 3 other families; same back across each unrevealed fan and flip"
+      },
+      "publication": "Sites V5-L65 v59, commit f71d311ad9f82b42e99f64988d4510856d5583a3; deployment succeeded; sample desktop visual, 20-family visual review and real phone pending"
+    },
+    {
+      "id": "ARC-GOV-020",
+      "key": "distinct-front-art-editions-per-mode",
+      "status": "deferred_user_requested",
+      "scope": "Future front differentiation by mode/spread. Map 78 canonical card IDs to separately licensed visual variants, preserving original upright/reversed meanings, archive art and historical records; use unified dark refined antique style, Rococo, Baroque, Gothic, Renaissance, jewelry inlays and patina. Evaluate a pilot per mode then expand without duplication or arbitrary renaming. Preserve daily/oracle/civilization identities. No implementation this release.",
+      "priority": "after back stability and existing core work; incremental"
     }
   ],
   "next": {
@@ -205,10 +227,11 @@
       "real-device and old journal export validation",
       "ARC-GOV-007 production backend only with privacy and migration verification"
     ],
-    "release_gate": "V5-L64 published, retain all previous gates including visually distinct civilization and Tarot backs, original 78 and 12 independent oracle IDs, local diary, deferred English ARC-GOV-016.",
+    "release_gate": "V5-L65 published; distinct back profiles for all 17 spread IDs plus daily/civilization/oracle; unchanged original 78 and stable journal. Verify visual regression and mobile. English and front differentiation deferred.",
     "governance": "Maintain incrementally.",
     "deferred": [
-      "ARC-GOV-016 full English localization switch, explicitly not now"
+      "ARC-GOV-016 full English localization switch, explicitly not now",
+      "ARC-GOV-020 distinct front editions, later"
     ]
   }
 }

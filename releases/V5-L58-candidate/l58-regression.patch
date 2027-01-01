@@ -1,0 +1,43 @@
+diff --git a/public-review-l57-check.cjs b/public-review-l57-check.cjs
+index 1cc26af..1cd95c5 100644
+--- a/public-review-l57-check.cjs
++++ b/public-review-l57-check.cjs
+@@ -749,5 +749,37 @@ check('existing formal backup compatibility and exact public asset manifest pres
+  check('L57 explicit listening request avoids unsolicited challenge',()=>reply57('我只是想說說，不要建議').mode==='listen');
+  check('L57 unrelated or malformed input not treated as a tarot fact',()=>reply57('???123').mode==='clarify');
+  check('L57 explicit pause respected',()=>reply57('先到這裡').paused43);
+- console.log(JSON.stringify({passed:rows.length,checks:rows,scope:'baseline '+base+' to V5-L57 candidate application; simulated DOM, Audio and localStorage; synthetic records only'},null,2));
++ // L58: use the actual completed spread and ephemeral multi-turn dialogue.
++ const ask58=(q,turns=[])=>counsel57.r('companionReply('+JSON.stringify(q)+',S.openEvent,'+JSON.stringify(turns)+')');
++ const begin58=ask58('只有我一直付出，怎麼辦');
++ const done58=ask58('我已經試過了，還是一樣',[begin58]);
++ check('L58 attempted action uses concrete same-context follow-up',()=>done58.counselId57==='reciprocity'&&done58.counselStage58==='done'&&done58.text.includes('額外承諾'));
++ const blocked58=ask58('我沒辦法做到',[begin58]);
++ check('L58 obstacle reduces burden without repeating initial answer',()=>blocked58.counselStage58==='blocked'&&blocked58.text.includes('非必要的責任')&&blocked58.text!==begin58.text);
++ const progress58=ask58('現在有改善了',[blocked58]);
++ check('L58 improvement asks for observable change',()=>progress58.counselStage58==='progress'&&progress58.text.includes('具體行為'));
++ const repeated58=ask58('我試過了，還是一樣',[done58]);
++ check('L58 duplicate progress signal avoids endless escalating advice',()=>repeated58.text.includes('沒有新的資訊'));
++ const corrected58=ask58('你誤會了，我是說工作做不完，怎麼辦',[done58]);
++ check('L58 explicit correction retires stale relationship context',()=>corrected58.reset36&&corrected58.counselId57==='workload'&&!corrected58.text.includes('額外承諾'));
++ const next58=ask58('我沒辦法',[corrected58]);
++ check('L58 follow-up uses corrected work context',()=>next58.counselId57==='workload'&&next58.text.includes('優先'));
++ const new58=ask58('想離職怎麼辦',[done58]);
++ check('L58 distinct explicit scenario replaces old rule',()=>new58.counselId57==='exit');
++ check('L58 negated harm not classified as established fact',()=>counsel57.r("practicalCounsel57('沒有被羞辱，我想離職怎麼辦',S.openEvent).id")==='exit');
++ check('L58 purely negated scenario does not activate direct counsel',()=>counsel57.r("practicalCounsel57('我沒有被羞辱',S.openEvent)===null"));
++ check('L58 safety overrides continuity',()=>ask58('我不想活了，已經試過了',[done58]).theme==='crisis');
++ check('L58 health override does not reuse relationship advice',()=>ask58('胸痛，已經試過了',[done58]).mode==='support');
++ check('L58 explicit listening does not carry advice stage',()=>ask58('我只是想說說，不要建議',[done58]).mode==='listen');
++ const pause58=ask58('先到這裡',[done58]);check('L58 paused conversation does not inherit active rule',()=>!ask58('我已經試過了',[pause58]).counselId57);
++ check('L58 third-party prediction remains uncertain',()=>ask58('他還愛我嗎',[done58]).mode==='grounded');
++ for(const [q,id] of samples57){
++  const r=ask58(q);const d=ask58('我已經試過了，沒有改善',[r]),b=ask58('我不知道怎麼開始',[r]);
++  check('L58 '+id+' two distinct next steps',()=>r.counselId57===id&&d.counselId57===id&&d.counselStage58==='done'&&b.counselId57===id&&b.counselStage58==='blocked'&&d.text!==b.text);
++ }
++ // Use the form handler, not only direct function calls, to confirm ephemeral storage.
++ counsel57.submit('oracle-chat-form',{'oracle-chat-input':'只有我一直付出，怎麼辦'});
++ counsel57.submit('oracle-chat-form',{'oracle-chat-input':'我沒辦法做到'});
++ check('L58 real form keeps rule state only in chat memory',()=>counsel57.r("chatMemory.get(S.openEvent.sessionId).at(-1).counselStage58==='blocked'")&&!store[key].includes('我沒辦法做到')&&!store[key].includes('counselStage58'));
++ console.log(JSON.stringify({passed:rows.length,checks:rows,scope:'baseline '+base+' to V5-L58 candidate application; simulated DOM, Audio and localStorage; synthetic records only'},null,2));
+ })().catch(e=>{console.error(e);process.exitCode=1});

@@ -164,17 +164,32 @@
       "baseline": "V5-L62 / 52e3661a5e6af2f7a1e0698708454df008d6bb8d",
       "evidence": "dist/index.html lang=zh-Hant; existing templateSettings and bilingual headings; no full locale switch in inspected code.",
       "priority": "later, after core quality and preservation work; no implementation this turn"
+    },
+    {
+      "id": "ARC-GOV-017",
+      "key": "oracle-four-civilization-expansion",
+      "status": "published_simulation_desktop_preview_verified",
+      "scope": "12 independent oracle cards, additive revision 2, original eight content records byte-equivalent in JSON, stable deck ID and local storage keys, revision 1 backup accepts only original eight IDs. Four historical Met artworks reused with verified local SHA-256 and previously documented public-domain evidence; no new licensing claim or files. 790 cumulative simulated checks (12 additional), 15 SQL synthetic checks, 303 asset files unchanged. Desktop preview showed 12 artworks with links and retained previous 1-card collection.",
+      "baseline": "V5-L62 / 52e3661a5e6af2f7a1e0698708454df008d6bb8d",
+      "evidence": "Sites dist/oracle61-catalog.json, dist/arcana-oracle61.js, dist/arcana-oracle62.js, oracle63-schema.sql, oracle63-twin-check.py, public-review-l63-check.cjs, release-validation-l63.json",
+      "spec_trace": {
+        "architecture": "append-only separate deck revision, no original tarot or journal changes",
+        "ERD": "oracle_deck allows revision 1 or 2; synthetic only",
+        "API": "legacy backup revision 1 restricted to original stable IDs; revision 2 export",
+        "frontend": "12-card gallery and draw, existing collection retained"
+      },
+      "publication": "Sites V5-L63 version 57, commit f7739dd7e6b58379ca331c5df4e10f7e139d1a34, deployment succeeded; real device and actual file import/export still pending"
     }
   ],
   "next": {
     "priority": [
-      "expand independent oracle with distinct verified artwork and contextual advice, keep traditional tarot 78",
+      "deepen context-driven independent oracle interpretation and assess expansion by unique theme",
       "ARC-GOV-006 historical art diversity",
       "ARC-GOV-003 remaining provenance",
       "real-device and old journal export validation",
       "ARC-GOV-007 production backend only with privacy and migration verification"
     ],
-    "release_gate": "V5-L62 published; full regression before next release, preserve tarot and local diary, isolate oracle opt-in collection and validate backups; no assumption of production API.",
+    "release_gate": "V5-L63 published, complete forward/reverse regression before next release; preserve original 78, old oracle IDs, revision 1 backups and local diary; deferred English ARC-GOV-016.",
     "governance": "Maintain incrementally.",
     "deferred": [
       "ARC-GOV-016 full English localization switch, explicitly not now"

@@ -1,0 +1,76 @@
+diff --git a/public-review-l55-check.cjs b/public-review-l55-check.cjs
+index 51b2867..1cc26af 100644
+--- a/public-review-l55-check.cjs
++++ b/public-review-l55-check.cjs
+@@ -684,5 +684,70 @@ check('existing formal backup compatibility and exact public asset manifest pres
+  tab55c.r("S.pet=51;save()");check('L55 subsequent normal save after import succeeds',()=>tab55c.r("storage&&!storageConflict55")&&JSON.parse(store[key]).pet===51);
+  const tab55d=boot(stage);const original55=store[key];tab55c.r("S.pet=52;save()");const newer55=store[key];tab55d.r("observeStorage55({key:KEY})");
+  check('L55 storage event warns before subsequent edit',()=>tab55d.r("storageConflict55&&!storage")&&store[key]===newer55&&newer55!==original55);
+- console.log(JSON.stringify({passed:rows.length,checks:rows,scope:'baseline '+base+' to V5-L55 candidate application; simulated DOM, Audio and localStorage; synthetic records only'},null,2));
++ // L56: all current + legacy spreads undergo actual application transitions.
++ const spreadKeys56=tab55c.r('Object.keys(SPREADS)');
++ check('L56 all 17 existing spread contracts retained',()=>spreadKeys56.length===17&&tab55c.r('Object.keys(LEGACY_SPREADS).length===7'));
++ for(const k56 of spreadKeys56){
++  store={};let t56=boot(stage);t56.at('2026-12-31T12:00:00Z');t56.click({go:'event'});
++  t56.r('selectedSpread='+JSON.stringify(k56)+';beginEvent("人生方向")');
++  const first=t56.r('JSON.stringify(S.openEvent)'),e56=JSON.parse(first),total56=t56.r('positions(S.openEvent).length');
++  check('L56 '+k56+' unique pool and exact positions',()=>e56.pool.length===total56+2&&new Set(e56.pool.map(x=>x.id)).size===total56+2&&e56.pool.every(x=>typeof x.rev==='boolean'));
++  if(total56>1){t56.click({act:'eventPick0'});const previous56=t56.r('JSON.stringify(S.openEvent)');t56.click({act:'eventPick0'});check('L56 '+k56+' repeated selection idempotent',()=>t56.r('JSON.stringify(S.openEvent)')===previous56);
++   t56.click({act:'eventPause56'});check('L56 '+k56+' explicit pause retains original pool',()=>t56.r("page==='home'&&JSON.stringify(S.openEvent)")===previous56);
++   t56=boot(stage);t56.at('2027-01-01T12:00:00Z');t56.click({go:'event'});check('L56 '+k56+' cross-year reopen preserves original session',()=>t56.r('JSON.stringify(S.openEvent)')===previous56);
++   for(let i=1;i<total56;i++)t56.click({act:'eventPick'+i});
++  }else{t56.click({act:'eventPause56'});t56=boot(stage);t56.at('2027-01-01T12:00:00Z');t56.click({go:'event'});t56.click({act:'eventPick0'})}
++  check('L56 '+k56+' exact record positions/card identities',()=>t56.r('S.openEvent.flipped&&sessionFolioRows(S.openEvent.sessionId).length===positions(S.openEvent).length&&sessionFolioRows(S.openEvent.sessionId).every((r,i)=>r.index===i&&r.position===positions(S.openEvent)[i]&&r.cardId===S.openEvent.cards[i].id&&r.rev===S.openEvent.cards[i].rev)'));
++  t56.r("var event56=S.openEvent.sessionId;var originalWriter56=localStorage.setItem;var terminalWrites56=[];localStorage.setItem=(k,v)=>{const x=JSON.parse(v);terminalWrites56.push({terminal:x.ledger.sessions[event56]?.status==='closed',active:x.openEvent?.sessionId===event56});originalWriter56(k,v)}");
++  t56.click({act:'eventSave'});
++  check('L56 '+k56+' closure never persists stale active pointer',()=>t56.r('!S.openEvent&&ledger().sessions[event56].status==="closed"&&terminalWrites56.length>0&&terminalWrites56.every(x=>!x.terminal||!x.active)')&&JSON.parse(store[key]).openEvent===null);
++  t56.click({act:'eventSave'});check('L56 '+k56+' save cannot duplicate history',()=>t56.r('S.history.filter(x=>x.sessionId===event56).length===1'));
++ }
++ // Restore a real L54/L55 crash-shaped terminal pointer and preserve every ledger entry.
++ store={};let stale56=boot(stage);stale56.click({go:'event'});stale56.r('selectedSpread="three";beginEvent("人生方向")');stale56.click({act:'eventPick0'});
++ const retained56=stale56.r('JSON.stringify(ledger().entries)'),id56=stale56.r('S.openEvent.sessionId');
++ stale56.r("J.session(ledger(),{...ledger().sessions[S.openEvent.sessionId],status:'interrupted',ended:nowStamp()});save()");
++ let restored56=boot(stage);check('L56 previously interrupted terminal pointer recovered without ledger change',()=>restored56.r('S.openEvent===null&&JSON.stringify(ledger().entries)')===retained56&&restored56.r('ledger().sessions['+JSON.stringify(id56)+'].status')==='interrupted');
++ // An inconsistent terminal pointer is blocked, not silently erased.
++ store={};let bad56=boot(stage);bad56.click({go:'event'});bad56.r('selectedSpread="three";beginEvent("人生方向")');bad56.click({act:'eventPick0'});
++ bad56.r("J.session(ledger(),{...ledger().sessions[S.openEvent.sessionId],status:'interrupted',ended:nowStamp()});delete ledger().entries[S.openEvent.sessionId+':0'];save()");
++ bad56=boot(stage);bad56.click({go:'event'});const badState56=bad56.r('JSON.stringify(S.openEvent)');bad56.click({act:'eventPick1'});check('L56 inconsistent terminal pointer preserved and blocked',()=>bad56.r('JSON.stringify(S.openEvent)')===badState56&&bad56.screen().includes('暫停重複揭牌'));
++ // Actual early termination records only exposed cards and never briefly writes a closed/open contradiction.
++ store={};let stop56=boot(stage);stop56.click({go:'event'});stop56.r('selectedSpread="legacySeven";beginEvent("人生方向")');stop56.click({act:'eventPick0'});
++ stop56.r("var stopId56=S.openEvent.sessionId;var write56=localStorage.setItem;var copies56=[];localStorage.setItem=(k,v)=>{const x=JSON.parse(v);copies56.push({status:x.ledger.sessions[stopId56]?.status,active:x.openEvent?.sessionId===stopId56});write56(k,v)}");
++ stop56.click({act:'eventClose'});
++ check('L56 interruption retains only revealed card and no stale active write',()=>stop56.r("!S.openEvent&&ledger().sessions[stopId56].status==='interrupted'&&sessionFolioRows(stopId56).length===1&&copies56.every(x=>x.status!=='interrupted'||!x.active)"));
++ // Fault injection: quota failures during closing must leave durable pending session recoverable.
++ store={};let fail56=boot(stage);fail56.click({go:'event'});fail56.r('selectedSpread="one";beginEvent("人生方向")');fail56.click({act:'eventPick0'});
++ const beforeClose56=store[key];
++ fail56.r("var failId56=S.openEvent.sessionId;var writerFail56=localStorage.setItem;localStorage.setItem=()=>{throw Error('synthetic quota')}");
++ fail56.click({act:'eventSave'});
++ check('L56 failed closure retains prior durable active snapshot',()=>store[key]===beforeClose56&&fail56.r("!storage&&!S.openEvent&&ledger().sessions[failId56].status==='closed'"));
++ fail56.r("localStorage.setItem=writerFail56");fail56.click({act:'retrySave33'});
++ check('L56 retry commits closed session and exact history once',()=>fail56.r("storage&&!S.openEvent&&S.history.filter(x=>x.sessionId===failId56).length===1")&&JSON.parse(store[key]).openEvent===null);
++ // L57: direct yet conditional and practical counsel; no new deck or private question storage.
++ store={};let counsel57=boot(stage);counsel57.click({go:'event'});
++ counsel57.submit('oracle-question',{question:'？？？123'});
++ check('L57 meaningless input does not create an event',()=>counsel57.r("!S.openEvent&&$('care-now').textContent.includes('讀不出意思')"));
++ counsel57.r('selectedSpread="one"');counsel57.submit('oracle-question',{question:'這段感情只有我一直付出，請直說'});
++ counsel57.click({act:'eventPick0'});
++ check('L57 initial result is constructive and evidence-bound',()=>counsel57.screen().includes('長期只有你在承擔')&&counsel57.screen().includes('最近三次互動')&&counsel57.screen().includes('這和牌面有什麼關係？'));
++ check('L57 original question remains ephemeral',()=>!store[key].includes('這段感情只有我一直付出'));
++ check('L57 classical 78 cards remain unchanged',()=>counsel57.r('D.deck.length===78&&new Set(D.deck.map(x=>x.id)).size===78'));
++ const samples57=[
++ ['只有我一直付出，怎麼辦','reciprocity'],['被羞辱怎麼辦','respect'],['都是我的錯，怎麼辦','responsibility'],['工作做不完怎麼辦','workload'],['想離職怎麼辦','exit'],['一直拖延怎麼辦','avoidance'],['不敢拒絕怎麼辦','rejection'],['兩個選擇不知道怎麼辦','decision'],['已讀不回怎麼辦','waiting'],['一直比較怎麼辦','comparison']
++ ];
++ for(const [q,id] of samples57){
++  const v=counsel57.r('practicalCounsel57('+JSON.stringify(q)+',S.openEvent)');
++  check('L57 '+id+' distinct fact, challenge, action, actual card anchor',()=>v.id===id&&v.fact&&v.challenge&&v.step&&v.anchor.includes(counsel57.r('cardTitle(S.openEvent.cards[0])')));
++ }
++ const reply57=q=>counsel57.r('companionReply('+JSON.stringify(q)+',S.openEvent,[])');
++ check('L57 direct request produces practical answer',()=>reply57('只有我一直付出，怎麼辦').mode==='practical');
++ check('L57 uncertainty on another person not treated as fact',()=>reply57('他還愛我嗎').mode==='grounded');
++ check('L57 urgent safety overrides direct interpretation',()=>reply57('我不想活了，也想離職怎麼辦').theme==='crisis');
++ check('L57 medical question routes to support',()=>reply57('胸痛，想離職怎麼辦').mode==='support');
++ check('L57 explicit listening request avoids unsolicited challenge',()=>reply57('我只是想說說，不要建議').mode==='listen');
++ check('L57 unrelated or malformed input not treated as a tarot fact',()=>reply57('???123').mode==='clarify');
++ check('L57 explicit pause respected',()=>reply57('先到這裡').paused43);
++ console.log(JSON.stringify({passed:rows.length,checks:rows,scope:'baseline '+base+' to V5-L57 candidate application; simulated DOM, Audio and localStorage; synthetic records only'},null,2));
+ })().catch(e=>{console.error(e);process.exitCode=1});

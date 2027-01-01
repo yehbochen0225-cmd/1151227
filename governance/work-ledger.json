@@ -71,6 +71,13 @@
         "reused_suites": 3,
         "scope": "single same-input local execution; elapsed time, not AI compute"
       }
+    },
+    {
+      "id": "ARC-GOV-009",
+      "key": "cross-tab-local-journal-preservation",
+      "status": "candidate_verified_not_deployed",
+      "evidence": "releases/V5-L55-candidate/validation.json",
+      "baseline": "Sites V5-L54; 559 simulated checks; source synchronization failed; patch ready"
     }
   ]
 }

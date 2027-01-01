@@ -24,3 +24,6 @@ Asset（SHA-256）— 0..N SourceClaim（來源 UID、權利聲明、清冊）�
 Asset — 0..1 ParentAsset（衍生版本）；WorkItem（唯一 key）— 證據與狀態。
 正向：需求 → 舊資產 → 外部候選 → 權利與重複檢查 → 變更 → 驗收。
 逆向：頁面異常 → 檔案與 SHA → 原始來源／父版本 → 回歸 → 回復。
+
+## 既有本機手札的關聯式 API 孿生（候選，非正式服務）
+`python twin/test_twin.py /path/to/site/dist`：透過既有前端 JS 的 ledger + merge API 產出合成備份，送入 SQLite 投影。五個 in-process API：PUT snapshot、GET state、record、session、timeline；實作 revision 衝突、重送冪等、原子寫入、正逆向日期/牌陣/記錄 key 追溯。僅供合成資料測試；無 HTTP listener、無雲端、無登入或實際私人手札匯入。舊版孤兒資料等嚴格檢核失敗須保留原件及人工處理，不可套用至既有網站。UI 契約以現有 L54 歸檔/返程/匯入預覽為基準，尚未接入生產前端。

@@ -35,8 +35,8 @@
     {
       "id": "ARC-GOV-004",
       "key": "daily-tarot-event-spread-regression",
-      "status": "pending",
-      "evidence": "existing L54 release baseline; verify next release"
+      "status": "candidate_verified_not_deployed",
+      "evidence": "releases/V5-L57-candidate/validation.json (17 spreads; 119 additional L56 checks)"
     },
     {
       "id": "ARC-GOV-005",
@@ -78,17 +78,24 @@
       "status": "candidate_verified_not_deployed",
       "evidence": "releases/V5-L55-candidate/validation.json",
       "baseline": "Sites V5-L54; 559 simulated checks; source synchronization failed; patch ready"
+    },
+    {
+      "id": "ARC-GOV-010",
+      "key": "constructive-contextual-counsel",
+      "status": "candidate_verified_not_deployed",
+      "evidence": "releases/V5-L57-candidate/l57-counsel.patch; validation.json",
+      "scope": "10 explicit situational rules; 21 additional checks; no new deck or third-party AI; no private input persisted"
     }
   ],
   "next": {
     "priority": [
-      "ARC-GOV-009",
-      "ARC-GOV-004",
+      "recover verified Sites checkout and deploy tested L55–L57",
+      "expand situational response coverage and traceability",
+      "assess independent oracle deck without modifying 78 cards",
       "ARC-GOV-006",
       "ARC-GOV-003"
     ],
-    "release_gate": "Resume L55 source sync only with verified access; publish after full forced regression and browser QA when available; no new data migration.",
-    "safe_parallel": "If release blocked, extend synthetic seven-spread and interrupted/retry/restore contracts; use existing media; no production data.",
-    "governance": "Core governance usable; maintain incrementally, not a standalone endless workstream."
+    "release_gate": "Full regression, independent media checks, real browser QA when available; no private data migration.",
+    "governance": "Maintain incrementally."
   }
 }

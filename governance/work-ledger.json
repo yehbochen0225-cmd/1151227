@@ -1,12 +1,61 @@
 {
   "schema": 1,
-  "rules": {"unique_task_key": true, "reuse_first": true, "no_automatic_asset_deletion": true, "no_automatic_license_approval": true, "no_unnecessary_ai_generation": true, "release_gate": ["asset_check", "rights_review_for_new_assets", "regression", "rollback_snapshot"]},
+  "rules": {
+    "unique_task_key": true,
+    "reuse_first": true,
+    "no_automatic_asset_deletion": true,
+    "no_automatic_license_approval": true,
+    "no_unnecessary_ai_generation": true,
+    "release_gate": [
+      "asset_check",
+      "rights_review_for_new_assets",
+      "regression",
+      "rollback_snapshot"
+    ]
+  },
   "tasks": [
-    {"id":"ARC-GOV-001","key":"asset-registry","status":"implemented","evidence":"asset_registry.py; baseline-summary.json; test_registry.py"},
-    {"id":"ARC-GOV-002","key":"external-tarot-module-study","status":"research_only","evidence":"module-candidates.json"},
-    {"id":"ARC-GOV-003","key":"legacy-provenance-review","status":"pending","evidence":"baseline-summary.json"},
-    {"id":"ARC-GOV-004","key":"daily-tarot-event-spread-regression","status":"pending","evidence":"existing L54 release baseline; verify next release"},
-    {"id":"ARC-GOV-005","key":"private-journal-migration","status":"blocked_on_real_migration_verification","evidence":"legacy site retained for export"},
-    {"id":"ARC-GOV-006","key":"historical-art-diversity","status":"pending","evidence":"query existing inventory before sourcing missing themes"}
+    {
+      "id": "ARC-GOV-001",
+      "key": "asset-registry",
+      "status": "implemented",
+      "evidence": "asset_registry.py; baseline-summary.json; test_registry.py"
+    },
+    {
+      "id": "ARC-GOV-002",
+      "key": "external-tarot-module-study",
+      "status": "research_only",
+      "evidence": "module-candidates.json"
+    },
+    {
+      "id": "ARC-GOV-003",
+      "key": "legacy-provenance-review",
+      "status": "pending",
+      "evidence": "baseline-summary.json"
+    },
+    {
+      "id": "ARC-GOV-004",
+      "key": "daily-tarot-event-spread-regression",
+      "status": "pending",
+      "evidence": "existing L54 release baseline; verify next release"
+    },
+    {
+      "id": "ARC-GOV-005",
+      "key": "private-journal-migration",
+      "status": "blocked_on_real_migration_verification",
+      "evidence": "legacy site retained for export"
+    },
+    {
+      "id": "ARC-GOV-006",
+      "key": "historical-art-diversity",
+      "status": "pending",
+      "evidence": "query existing inventory before sourcing missing themes"
+    },
+    {
+      "id": "ARC-GOV-007",
+      "key": "relational-api-twin",
+      "status": "candidate_verified",
+      "evidence": "twin/schema.sql; twin/twin.py; twin/export-fixture.cjs; twin/test_twin.py",
+      "baseline": "V5-L54; eight test cases passed; no production backend"
+    }
   ]
 }

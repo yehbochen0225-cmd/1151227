@@ -1,0 +1,19 @@
+{
+  "base": "da6295f77431bc9f57c95fd8c55d29ca3f79b5ee",
+  "status": "candidate_not_deployed",
+  "passed": 559,
+  "new_checks": [
+    "L55 stale tab cannot overwrite durable journal",
+    "L55 stale tab retains its own unsaved diary",
+    "L55 conflict message and recovery export shown",
+    "L55 retry cannot silently overwrite changed tab",
+    "L55 stale tab cannot plan import against newer disk",
+    "L55 fresh tab reads durable original",
+    "L55 fresh tab previews recovery without overwrite",
+    "L55 recovery retains canonical diary and unsaved conflict variant",
+    "L55 subsequent normal save after import succeeds",
+    "L55 storage event warns before subsequent edit"
+  ],
+  "scope": "simulated DOM, localStorage and Audio; synthetic records; independent baseline dist copy for candidate media comparison; no real browser QA",
+  "asset_files_unchanged": 303
+}

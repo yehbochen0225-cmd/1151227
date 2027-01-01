@@ -140,17 +140,32 @@
         "frontend": "home library, optional completed spread extension, selection, result, return/reset, artwork provenance"
       },
       "publication": "Sites V5-L61, version 55, commit f9906e6f53851ecb1d5ac41e8c248d9f442ba0a1; deployment succeeded; mobile real-device pending"
+    },
+    {
+      "id": "ARC-GOV-015",
+      "key": "independent-oracle-collection",
+      "status": "published_simulation_desktop_preview_verified",
+      "scope": "Opt-in local per-card collection, strict separate backup with preview and explicit union merge; no question, dialogue, timestamp, or original diary mutation. Eight evidence-oriented questions; 778 cumulative simulated checks (13 new), 15 synthetic SQL twin checks, 303 assets unchanged; desktop preview reveal, save, backup controls confirmed.",
+      "baseline": "V5-L61 / f9906e6f53851ecb1d5ac41e8c248d9f442ba0a1",
+      "evidence": "Sites source dist/arcana-oracle62.js; oracle62-collection-schema.sql; oracle62-twin-check.py; public-review-l62-check.cjs; release-validation-l62.json",
+      "spec_trace": {
+        "architecture": "separate optional local collection, per-card keys",
+        "ERD": "oracle_collection(card_id,saved) synthetic only",
+        "API": "read/save/remove/exportData/parse/merge local API, no HTTP",
+        "frontend": "manual save/remove, backup preview, explicit confirmation, feedback and reverse navigation"
+      },
+      "publication": "Sites V5-L62, version 56, commit 52e3661a5e6af2f7a1e0698708454df008d6bb8d; deployment succeeded; real phone, actual file import/export, legacy export pending"
     }
   ],
   "next": {
     "priority": [
-      "expand independent deck and contextual advice; evaluate separate opt-in oracle journal with safe export/migration",
+      "expand independent oracle with distinct verified artwork and contextual advice, keep traditional tarot 78",
       "ARC-GOV-006 historical art diversity",
       "ARC-GOV-003 remaining provenance",
       "real-device and old journal export validation",
       "ARC-GOV-007 production backend only with privacy and migration verification"
     ],
-    "release_gate": "V5-L61 published; full regression before subsequent release; preserve old tarot and local diary; oracle volatile only.",
+    "release_gate": "V5-L62 published; full regression before next release, preserve tarot and local diary, isolate oracle opt-in collection and validate backups; no assumption of production API.",
     "governance": "Maintain incrementally."
   }
 }

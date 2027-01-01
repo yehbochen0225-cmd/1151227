@@ -129,7 +129,7 @@
     {
       "id": "ARC-GOV-014",
       "key": "independent-reflection-oracle",
-      "status": "candidate_verified",
+      "status": "published_simulation_desktop_preview_verified",
       "scope": "8 original reflection cards, 3 unique concealed choices and 1 immutable reveal; separate string IDs and volatile session; optional event extension; 765 cumulative simulated checks, 22 new; 9 synthetic SQL twin checks; 303 original assets unchanged; desktop preview verified",
       "baseline": "V5-L60 / a75b423777066b684886321ade32e8ce62e47191",
       "evidence": "Sites source dist/oracle61-catalog.json, dist/arcana-oracle61.js, oracle61-schema.sql, oracle61-twin-check.py, public-review-l61-check.cjs, release-validation-l61.json",
@@ -138,7 +138,8 @@
         "ERD": "oracle_deck, oracle_card, oracle_offer, oracle_option; test only",
         "API": "createOffer / valid / reveal / byId; local module API, no production HTTP",
         "frontend": "home library, optional completed spread extension, selection, result, return/reset, artwork provenance"
-      }
+      },
+      "publication": "Sites V5-L61, version 55, commit f9906e6f53851ecb1d5ac41e8c248d9f442ba0a1; deployment succeeded; mobile real-device pending"
     }
   ],
   "next": {
@@ -149,7 +150,7 @@
       "real-device and old journal export validation",
       "ARC-GOV-007 production backend only with privacy and migration verification"
     ],
-    "release_gate": "V5-L61 candidate verified; publication pending; old tarot journal and deck unchanged.",
+    "release_gate": "V5-L61 published; full regression before subsequent release; preserve old tarot and local diary; oracle volatile only.",
     "governance": "Maintain incrementally."
   }
 }

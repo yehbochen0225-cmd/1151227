@@ -56,6 +56,21 @@
       "status": "candidate_verified",
       "evidence": "twin/schema.sql; twin/twin.py; twin/export-fixture.cjs; twin/test_twin.py",
       "baseline": "V5-L54; eight test cases passed; no production backend"
+    },
+    {
+      "id": "ARC-GOV-008",
+      "key": "incremental-acceptance-gate",
+      "status": "implemented",
+      "evidence": "release_gate.py; test_release_gate.py",
+      "scope": "content-addressed local gate; private registry always verified; no production deployment",
+      "benchmark": {
+        "cold_seconds": 6.104,
+        "warm_seconds": 0.492,
+        "ui_checks": 549,
+        "asset_files": 316,
+        "reused_suites": 3,
+        "scope": "single same-input local execution; elapsed time, not AI compute"
+      }
     }
   ]
 }

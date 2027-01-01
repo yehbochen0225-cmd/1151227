@@ -79,5 +79,16 @@
       "evidence": "releases/V5-L55-candidate/validation.json",
       "baseline": "Sites V5-L54; 559 simulated checks; source synchronization failed; patch ready"
     }
-  ]
+  ],
+  "next": {
+    "priority": [
+      "ARC-GOV-009",
+      "ARC-GOV-004",
+      "ARC-GOV-006",
+      "ARC-GOV-003"
+    ],
+    "release_gate": "Resume L55 source sync only with verified access; publish after full forced regression and browser QA when available; no new data migration.",
+    "safe_parallel": "If release blocked, extend synthetic seven-spread and interrupted/retry/restore contracts; use existing media; no production data.",
+    "governance": "Core governance usable; maintain incrementally, not a standalone endless workstream."
+  }
 }

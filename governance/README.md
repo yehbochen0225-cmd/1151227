@@ -27,3 +27,7 @@ Asset — 0..1 ParentAsset（衍生版本）；WorkItem（唯一 key）— 證�
 
 ## 既有本機手札的關聯式 API 孿生（候選，非正式服務）
 `python twin/test_twin.py /path/to/site/dist`：透過既有前端 JS 的 ledger + merge API 產出合成備份，送入 SQLite 投影。五個 in-process API：PUT snapshot、GET state、record、session、timeline；實作 revision 衝突、重送冪等、原子寫入、正逆向日期/牌陣/記錄 key 追溯。僅供合成資料測試；無 HTTP listener、無雲端、無登入或實際私人手札匯入。舊版孤兒資料等嚴格檢核失敗須保留原件及人工處理，不可套用至既有網站。UI 契約以現有 L54 歸檔/返程/匯入預覽為基準，尚未接入生產前端。
+
+## 增量驗收（不重跑未變更的測試）
+`python release_gate.py --site ROOT --baseline BASE_DIST --registry PRIVATE/registry.json --cache PRIVATE/gate.json`
+每次都重新計算真實素材 SHA-256，治理/孿生/UI 回歸各自以輸入內容、執行環境及日期識別；只重執行變更或失效的測試。正式發布前加 `--force` 強制全部重跑。快取僅限可信本機目錄，不提交公開 GitHub、不含私人手札；基準及檔案異動必須人工審核。基準若共用素材路徑，UI 測試不可宣稱獨立驗證歷史素材，改由私人 SHA 清冊獨立確認。仍須實機驗收、授權與回復檢查；通過不是部署核准。

@@ -1,0 +1,11 @@
+{
+  "version": "V5-L58 明心續語",
+  "site_version": 52,
+  "source_commit": "71ffff3c593ad4f157f665136252b8d962ee8c72",
+  "deployment_status": "succeeded",
+  "live_url": "https://arcana-public-review-v41.workspace-882941.chatgpt.site/",
+  "live_homepage_verified": true,
+  "simulated_checks": 724,
+  "assets_unchanged": 303,
+  "limits": "No full real-browser flow or private migration tested."
+}

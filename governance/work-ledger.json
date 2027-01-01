@@ -22,7 +22,8 @@
       ],
       "prohibited": "Unjustified replacement, blanket license approval, duplicate generation or deletion of source originals",
       "user_decision_date": "2027-01-02"
-    }
+    },
+    "distinct_visual_identity": "Daily/event Tarot backs, independent civilization token backs, independent oracle identity, and book covers require visibly distinct appearance; reuse verified source artwork only when its actual rendering is different. Check unrevealed and reveal/reverse flows."
   },
   "tasks": [
     {
@@ -179,6 +180,21 @@
         "frontend": "12-card gallery and draw, existing collection retained"
       },
       "publication": "Sites V5-L63 version 57, commit f7739dd7e6b58379ca331c5df4e10f7e139d1a34, deployment succeeded; real device and actual file import/export still pending"
+    },
+    {
+      "id": "ARC-GOV-018",
+      "key": "civilization-token-distinct-card-back",
+      "status": "published_simulation_desktop_preview_verified",
+      "scope": "Separate civilization back for embedded daily optional fan, standalone route, and fresh turn animation. Original Tarot red woven design unchanged. New visible antique gilt geometric composition uses existing Met object 448906 image, no asset file modification. Accessible family labels, no concealed identity cues. 800 simulated checks (10 new), 15 SQL synthetic checks unchanged; desktop browser inspected both backs and selected civilization without consuming daily tarot.",
+      "baseline": "V5-L63 / f7739dd7e6b58379ca331c5df4e10f7e139d1a34",
+      "evidence": "Sites dist/arcana-app.js, dist/arcana.css, dist/release.json civilization64, assets/research/binding-v38/sources.json, public-review-l64-check.cjs, release-validation-l64.json",
+      "spec_trace": {
+        "architecture": "visual-only family renderer",
+        "ERD": "unchanged",
+        "API": "turningArt(front,animate,kind), drawFan selects family; draw and persistence unchanged",
+        "frontend": "distinct card backs in every relevant route, reduced motion respects preference"
+      },
+      "publication": "Sites V5-L64 version 58, commit dba687a9f4a711c7f7deff8f1882d30bc138dbd1; deployment succeeded; real phone and actual file import/export still pending"
     }
   ],
   "next": {
@@ -189,7 +205,7 @@
       "real-device and old journal export validation",
       "ARC-GOV-007 production backend only with privacy and migration verification"
     ],
-    "release_gate": "V5-L63 published, complete forward/reverse regression before next release; preserve original 78, old oracle IDs, revision 1 backups and local diary; deferred English ARC-GOV-016.",
+    "release_gate": "V5-L64 published, retain all previous gates including visually distinct civilization and Tarot backs, original 78 and 12 independent oracle IDs, local diary, deferred English ARC-GOV-016.",
     "governance": "Maintain incrementally.",
     "deferred": [
       "ARC-GOV-016 full English localization switch, explicitly not now"

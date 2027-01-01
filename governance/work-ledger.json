@@ -215,19 +215,34 @@
       "id": "ARC-GOV-020",
       "key": "distinct-front-art-editions-per-mode",
       "status": "deferred_user_requested",
-      "scope": "Future front differentiation by mode/spread. Map 78 canonical card IDs to separately licensed visual variants, preserving original upright/reversed meanings, archive art and historical records; use unified dark refined antique style, Rococo, Baroque, Gothic, Renaissance, jewelry inlays and patina. Evaluate a pilot per mode then expand without duplication or arbitrary renaming. Preserve daily/oracle/civilization identities. No implementation this release.",
+      "scope": "Future front differentiation by mode/spread. Map 78 canonical card IDs to separately licensed visual variants, preserving original upright/reversed meanings, archive art and historical records; use unified dark refined antique style, Rococo, Baroque, Gothic, Renaissance, jewelry inlays and patina. Evaluate a pilot per mode then expand without duplication or arbitrary renaming. Preserve daily/oracle/civilization identities. No implementation this release. L66 discovered historical overlap: oracle 織律 front and daily Tarot back share historical artwork 450716.webp; retain archival evidence and resolve during front differentiation, not arbitrary replacement.",
       "priority": "after back stability and existing core work; incremental"
+    },
+    {
+      "id": "ARC-GOV-021",
+      "key": "oracle-context-evidence-expansion",
+      "status": "published_simulation_desktop_preview_verified",
+      "scope": "Independent oracle revision 3: 16 cards, add loss/adjustment (Japan Edo), mistakes/repair (Italian Renaissance), responsibility/fairness (17th-century Netherlands), cooperation/help (19th-century France). All 16 have individual observable progress criteria; 10 contextual topics, urgent safety precedence, explicit fact/action lenses. Fresh reveal only animation, reduced motion, touch sizing, collection independent from original journal. Original 78 Tarot, 20 distinct back profiles, all 303 existing media files unchanged. 872 cumulative simulated checks, 15 synthetic SQL/twin checks. Existing Met public-domain records reused; four new front artworks unique against prior oracle fronts and all backs. No new license verification asserted.",
+      "baseline": "V5-L65 / f71d311ad9f82b42e99f64988d4510856d5583a3",
+      "evidence": "Sites dist/oracle61-catalog.json, dist/arcana-oracle66.js, oracle66-schema.sql, oracle66-twin-check.py, public-review-l66-check.cjs, release-validation-l66.json",
+      "spec_trace": {
+        "architecture": "independent 16-card oracle catalog and contextual resolver; journal isolated",
+        "ERD": "oracle catalog r3; strict old8/old12/current16 backup compatibility; synthetic twin schema",
+        "API": "local oracle draws, contextual evidence and explicit collection, no question persistence or production API claim",
+        "frontend": "fresh-only flip, keyboard focus, 44px targets, reduced motion, contextual actions and attribution"
+      },
+      "publication": "Sites V5-L66 v60 commit 27b9ad6fa941b305ebd48144e40d524ee1fd47ca; deployment appgdep_6b3833cf77a88191a96b56f2c40457d9 succeeded; desktop preview verified; real phone and actual backup file import/export pending."
     }
   ],
   "next": {
     "priority": [
-      "deepen context-driven independent oracle interpretation and assess expansion by unique theme",
+      "continue oracle context quality and expansion by distinct theme; validate real backup files",
       "ARC-GOV-006 historical art diversity",
       "ARC-GOV-003 remaining provenance",
       "real-device and old journal export validation",
       "ARC-GOV-007 production backend only with privacy and migration verification"
     ],
-    "release_gate": "V5-L65 published; distinct back profiles for all 17 spread IDs plus daily/civilization/oracle; unchanged original 78 and stable journal. Verify visual regression and mobile. English and front differentiation deferred.",
+    "release_gate": "V5-L66 published; independent 16-card oracle and 16 evidence criteria. 78 original Tarot and 20 distinct backs preserved, 303 assets unchanged. Verify real mobile, backup file exchange and historical provenance. English and front differentiation deferred.",
     "governance": "Maintain incrementally.",
     "deferred": [
       "ARC-GOV-016 full English localization switch, explicitly not now",

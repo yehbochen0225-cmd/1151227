@@ -1,0 +1,12 @@
+{
+  "policy":"Reference behavior and architecture only. Do not copy UI, proprietary assets, copyrighted card text or music. Verify actual license and version before importing any code.",
+  "sources":[
+    {"name":"Openverse","url":"https://openverse.org/","purpose":"cross-collection discovery; verify original provider record and license before admission","status":"search-first"},
+    {"name":"Met Open Access","url":"https://www.metmuseum.org/about-the-met/policies-and-documents/open-access","purpose":"catalog ID, open-access status and historical art diversity","status":"preferred"},
+    {"name":"Wikimedia Commons","url":"https://commons.wikimedia.org/","purpose":"file-level creator/rights and rendition source","status":"preferred"},
+    {"name":"ascii-tarot","url":"https://github.com/lawreka/ascii-tarot","license_claim":"MIT","purpose":"single, three-card, Celtic cross; upright/reversed independent model","status":"reference-only"},
+    {"name":"tarot-api","url":"https://github.com/tarot-book/tarot-api","license_claim":"MIT","purpose":"deck, spread and interpretation resource boundaries; filterable API contract","status":"reference-only"},
+    {"name":"arcana-cli","url":"https://github.com/chloe-pomegranate/arcana-cli","license_claim":"not verified","purpose":"deck permutation, orientation, multiple spread flow","status":"reference-only"}
+  ],
+  "next_contract_tests":["78 unique card IDs","no repeated cards within spread","orientation stored separately from card ID","spread positions stable across restore","same reading id remains stable through retry","local journal survives offline export/import","error or interruption preserves prior committed state"]
+}

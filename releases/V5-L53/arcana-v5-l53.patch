@@ -1,0 +1,189 @@
+diff --git a/dist/arcana-app.js b/dist/arcana-app.js
+index b84e7b9..e49a864 100644
+--- a/dist/arcana-app.js
++++ b/dist/arcana-app.js
+@@ -938,7 +938,7 @@ document.addEventListener('submit',async e=>{
+   clearTimeout(timer);feedbackInFlight=false;feedbackState32()
+  }
+ });
+-function templateReview(){return '<div class="panel review">'+heading('A Letter to the Keeper · V5-L52','匿名回饋','讓秘典成為更值得珍藏的一部書。')+publicReviewRubric()+'<p class="quiet-note">日記、問事無帳號 API 或網路同步；匿名回饋另行收件。</p>'+gbtn('返回聖堂','home','textbtn')+'</div>'}
++function templateReview(){return '<div class="panel review">'+heading('A Letter to the Keeper · V5-L53','匿名回饋','讓秘典成為更值得珍藏的一部書。')+publicReviewRubric()+'<p class="quiet-note">日記、問事無帳號 API 或網路同步；匿名回饋另行收件。</p>'+gbtn('返回聖堂','home','textbtn')+'</div>'}
+ // Autobiographical card diary — local-first, never invent earlier timestamps, never store unrevealed cards.
+ let journalDate=null,journalMode='diary',journalFolio=0,journalTurn=null;const JOURNAL_PAGE_SIZE=4;
+ const J=window.ARCANA_LEDGER,M=window.ARCANA_MEMORY;
+@@ -1019,7 +1019,7 @@ function leafUpdate(r,text){
+  if(!notes.length&&!S.pressings[id].pin)delete S.pressings[id];
+  save();return true
+ }
+-function leafNotes(r){return leafData(r).notes.map(n=>'<blockquote data-reply25="'+n.time+'"><time>'+esc(new Date(n.time).toLocaleDateString('zh-TW',{timeZone:'Asia/Taipei'}))+' · '+journalTime({timestamp:n.time})+'</time><p>'+esc(n.text)+'</p></blockquote>').join('')}
++function leafNotes(r){return leafData(r).notes.map((n,i)=>'<blockquote data-reply25="'+n.time+'" data-reply-index53="'+i+'"><time>'+esc(new Date(n.time).toLocaleDateString('zh-TW',{timeZone:'Asia/Taipei'}))+' · '+journalTime({timestamp:n.time})+'</time><p>'+esc(n.text)+'</p></blockquote>').join('')}
+ function leafTools(r){
+  const info=leafData(r),key=esc(r.key);
+  return '<div class="pressing"><div class="leaf-notes">'+leafNotes(r)+'</div><details class="tools47"><summary>書籤與回信'+(info.pin?' · 已夾書籤':'')+'</summary><div class="leaf-tools"><button type="button" data-pin-leaf="'+key+'" aria-pressed="'+info.pin+'">'+(info.pin?'已夾書籤':'夾入書籤')+'</button>'+(r.kind==='blessing'?'':'<button type="button" data-study-card="'+r.cardId+':'+Number(!!r.rev)+'" aria-haspopup="dialog">細看牌面</button>')+'</div><details><summary>回信給那時的自己</summary><form data-reply-leaf="'+key+'"><textarea aria-label="回信給那時的自己" rows="3" maxlength="600" required placeholder="今天再讀這一頁，我想告訴你……"></textarea><small>僅存於此瀏覽器。</small><button type="submit">收進這一頁</button></form></details></details></div>'
+@@ -1162,9 +1162,9 @@ function yearRows25(all,start,end,state=S){
+   if(row){row.cards.push(r);if(data?.pin)row.pins++;
+    if(r.kind==='daily'&&Number.isInteger(state.dailyMood?.[r.date]))row.mood=DAILY_MOODS[state.dailyMood[r.date]]||''
+   }
+-  for(const n of data?.notes||[]){
++  for(const [index,n] of (data?.notes||[]).entries()){
+    const d=dateRow(taipei25.format(new Date(n.time)));
+-   if(d)d.replies.push({card:r,time:n.time})
++   if(d)d.replies.push({card:r,time:n.time,index})
+   }
+  }
+  for(const [d,l] of Object.entries(state.letters||{}))if(l?.text?.trim()){const item=dateRow(d);if(item)item.letter=true}
+@@ -1251,9 +1251,9 @@ function keeper26(rows,state=S){
+  }
+  let link='';
+  if(answer&&(!note||answer.date>=note.date)){
+-  const a=answer.replies.reduce((x,y)=>x.time>y.time?x:y),r=a.card;const reply=state.pressings?.[leafID(r)]?.notes?.find(n=>n.time===a.time);
++  const a=answer.replies.reduce((x,y)=>x.time>y.time?x:y),r=a.card;const reply=state.pressings?.[leafID(r)]?.notes?.[a.index]||state.pressings?.[leafID(r)]?.notes?.find(n=>n.time===a.time);
+   lines.push(date(answer.date)+'，你寫了一封回信，留在'+(r.date===answer.date?'當天':r.date.replaceAll('-','／'))+'的「'+r.title+'」旁。'+(reply?nuance26(reply.text):'隔著這一頁，你也曾做過自己的守書人。'));
+-  link='<button class="ink26" data-leaf25="'+esc(r.key)+'" data-time25="'+a.time+'">翻到那封回信　↗</button>'
++  link='<button class="ink26" data-leaf25="'+esc(r.key)+'" data-time25="'+a.time+'" data-reply-index53="'+(a.index??0)+'">翻到那封回信　↗</button>'
+  }else if(note){
+   lines.push(date(note.date)+' 的短箋，我替你收在原處。'+nuance26(state.letters?.[note.date]?.text));
+   link='<button class="ink26" data-letter25="'+note.date+'">翻到那封短箋　↗</button>'
+@@ -1274,10 +1274,10 @@ function chapter25(rows,side51=''){
+  const intro='<header class="letter25"><div><small>BO-CHEN　／　歲月手記</small><h2>'+title+'</h2>'+(summary?'<small>'+summary+'</small>':'')+'</div></header>';
+  const monthsList=[...months].map(([m,days],i)=>'<details class="month25" '+(i===0?'open':'')+'><summary>'+m.slice(0,4)+' 年 '+Number(m.slice(5))+' 月　·　'+leafSeason24(m+'-01')[1]+'<small>'+days.length+' 日</small></summary><div class="scroll25">'+days.map(d=>{
+   const marks=[d.mood,d.pins?'書籤 '+d.pins:'',d.letter?'短箋':'',d.replies.length?'回信 '+d.replies.length:''].filter(Boolean);
+-  const cards=d.cards.slice().reverse().map(r=>'<button class="encounter25" data-leaf25="'+esc(r.key)+'">'+journalCardImage(r)+'<span><small>'+(leafData(r).pin?'◆ 書籤　':'')+esc(journalTime(r))+'</small>'+esc(r.title)+'<small>'+esc(r.kind==='event'?[r.topic,r.position].filter(Boolean).join(' · '):r.kind==='daily'?'今日塔羅':'文明信物')+'</small></span></button>').join('');
+-  const letter=d.letter?'<button class="reread25" data-letter25="'+d.date+'">翻閱這天的短箋</button>':'';
+-  const replies=d.replies.sort((a,b)=>b.time-a.time).map(x=>'<button class="reread25" data-leaf25="'+esc(x.card.key)+'" data-time25="'+x.time+'">回信　'+esc(journalTime({timestamp:x.time}))+'　↗ '+esc(x.card.date)+' · '+esc(x.card.title)+'</button>').join('');
+-  return '<article class="day25"><time datetime="'+d.date+'">'+d.date.slice(-2)+'</time><div>'+(marks.length?'<p>'+esc(marks.join('　·　'))+'</p>':'')+replies+letter+(cards?'<div class="cards25">'+cards+'</div>':'')+'</div></article>'
++  const cards=d.cards.slice().reverse().map(r=>'<button class="encounter25" data-leaf25="'+esc(r.key)+'" data-source53="index-card:'+d.date+':'+esc(r.key)+'">'+journalCardImage(r)+'<span><small>'+(leafData(r).pin?'◆ 書籤　':'')+esc(journalTime(r))+'</small>'+esc(r.title)+'<small>'+esc(r.kind==='event'?[r.topic,r.position].filter(Boolean).join(' · '):r.kind==='daily'?'今日塔羅':'文明信物')+'</small></span></button>').join('');
++  const letter=d.letter?'<button class="reread25" data-letter25="'+d.date+'" data-source53="index-letter:'+d.date+'">翻閱這天的短箋</button>':'';
++  const replies=d.replies.sort((a,b)=>b.time-a.time).map(x=>'<button class="reread25" data-leaf25="'+esc(x.card.key)+'" data-time25="'+x.time+'" data-reply-index53="'+(x.index??0)+'" data-source53="index-reply:'+d.date+':'+esc(x.card.key)+':'+x.time+':'+(x.index??0)+'">回信　'+esc(journalTime({timestamp:x.time}))+'　↗ '+esc(x.card.date)+' · '+esc(x.card.title)+'</button>').join('');
++  return '<article class="day25" data-atlas-date53="'+d.date+'"><time datetime="'+d.date+'">'+d.date.slice(-2)+'</time><div>'+(marks.length?'<p>'+esc(marks.join('　·　'))+'</p>':'')+replies+letter+(cards?'<div class="cards25">'+cards+'</div>':'')+'</div></article>'
+  }).join('')+'</div></details>').join('');
+  return '<section class="annual25'+(side51?' atlas51':'')+'" aria-label="我的時光年鑑">'+intro+(side51?'<div class="atlas51-spread">'+keeper26(rows)+side51+'</div>':keeper26(rows))+(monthsList?'<section class="atlas51-index" aria-label="原頁索引">'+monthsList+'</section>':'')+'</section>'
+ }
+@@ -1293,13 +1293,13 @@ document.addEventListener('click',e=>{
+  if(page==='journal'&&b.dataset.back25!==undefined&&return25){
+   const ctx=return25;return25=null;memoryAnchor=ctx.anchor;memoryKind=ctx.kind;
+   if(stack.at(-1)?.page==='reflection')back();else go('reflection');
+-  const targets35=Array.from(screen.querySelectorAll?.('.annual25 button')||[]);const el=targets35.find(t=>t.dataset.leaf25===ctx.k&&t.dataset.letter25===ctx.d&&t.dataset.time25===ctx.time&&t.dataset.source35===ctx.source)||targets35.find(t=>ctx.k&&t.dataset.leaf25===ctx.k);
++  const targets35=Array.from(screen.querySelectorAll?.('.annual25 button')||[]);const el=(ctx.source53&&targets35.find(t=>t.dataset.source53===ctx.source53))||targets35.find(t=>t.dataset.leaf25===ctx.k&&t.dataset.letter25===ctx.d&&t.dataset.time25===ctx.time&&t.dataset.source35===ctx.source)||targets35.find(t=>ctx.k&&t.dataset.leaf25===ctx.k);
+   if(el)focus25(el);return
+  }
+  if(page!=='reflection'||(!k&&!d))return;
+  if(k&&!folioLocation(k)||d&&(!J.validDate(d)||!S.letters?.[d]||d>day()))return;
+- return25={anchor:memoryAnchor,kind:memoryKind,k,d,time:b.dataset.time25,source:b.dataset.source35};
+- if(k){openFolio(k);if(b.dataset.time25&&/^\d+$/.test(b.dataset.time25))focus25($(folioLocation(k).id)?.querySelector?.('[data-reply25="'+b.dataset.time25+'"]'))}
++ return25={anchor:memoryAnchor,kind:memoryKind,k,d,time:b.dataset.time25,source:b.dataset.source35,source53:b.dataset.source53};
++ if(k){openFolio(k);if(b.dataset.time25&&/^\d+$/.test(b.dataset.time25))focus25($(folioLocation(k).id)?.querySelector?.('[data-reply25="'+b.dataset.time25+'"]'+(/^\d+$/.test(b.dataset.replyIndex53||'')?'[data-reply-index53="'+b.dataset.replyIndex53+'"]':'')))}
+  else{go('journal');journalDate=d;journalFolio=Infinity;render();focus25(screen.querySelector?.('.diary-letter'))}
+ });
+ 
+@@ -1320,10 +1320,40 @@ function atlasCalendar51(x,index,kind){
+   if(month)act='data-memory-month="'+p.date+'"';
+   else if(cards&&match?.cards.length){const rec=match.cards.slice().sort((a,b)=>albumCompare41(b,a))[0];act='data-leaf25="'+esc(rec.key)+'" data-source35="calendar"'}
+   else if(p.note)act='data-letter25="'+p.date+'" data-source35="calendar"';
+-  else {const last=match.replies.slice().sort((a,b)=>b.time-a.time)[0];act='data-leaf25="'+esc(last.card.key)+'" data-time25="'+last.time+'" data-source35="calendar"'}
++  else {const last=match.replies.slice().sort((a,b)=>b.time-a.time)[0];act='data-leaf25="'+esc(last.card.key)+'" data-time25="'+last.time+'" data-reply-index53="'+(last.index??0)+'" data-source35="calendar"'}
+   return '<button '+act+' class="memory-cell '+cls+'" aria-label="'+esc(label)+'">'+body+'</button>'
+  }).join('')+'</div>'
+ }
++// L53: browse only actual record dates, including reply-only days, across calendar years.
++function atlasDates53(all,state=S,today=day()){
++ return yearRows25(all,'0001-01-01',today,state)
++}
++function atlasYears53(rows,today=day()){
++ return [...new Set([today.slice(0,4),...rows.map(r=>r.date.slice(0,4))])].sort().reverse()
++}
++function atlasJump53(all,anchor=memoryAnchor,state=S,today=day()){
++ const rows=atlasDates53(all,state,today),selected=anchor.slice(0,4),years=atlasYears53(rows,today);
++ // Also allow the current viewed empty year, if reached through normal paging.
++ if(!years.includes(selected))years.push(selected);
++ years.sort().reverse();
++ const byYear=rows.filter(r=>r.date.startsWith(selected+'-'));
++ const yearOptions=years.map(y=>'<option value="'+y+'" '+(y===selected?'selected':'')+'>'+y+' 年</option>').join('');
++ const dateOptions=byYear.map(r=>'<option value="'+r.date+'">'+esc(r.date)+' · '+[r.cards.length?r.cards.length+' 張牌':'',r.letter?'短箋':'',r.replies.length?r.replies.length+' 封回信':''].filter(Boolean).join('、')+'</option>').join('');
++ return '<section class="atlas-jump53" aria-label="跨年度紀錄定位"><label for="atlas-year53">年份</label><select id="atlas-year53">'+yearOptions+'</select><label for="atlas-date53">有紀錄日期</label><select id="atlas-date53" '+(!byYear.length?'disabled':'')+'><option value="">'+(byYear.length?'選擇日期':'本年尚無紀錄')+'</option>'+dateOptions+'</select></section>'
++}
++function atlasNavigate53(id,value){
++ if(page!=='reflection')return false;
++ const rows=atlasDates53(journalEntries()),today=day();
++ if(id==='atlas-year53'&&atlasYears53(rows,today).includes(value)){
++  memoryKind='year';memoryAnchor=value===today.slice(0,4)?today:rows.find(r=>r.date.startsWith(value+'-')).date;render();return true
++ }
++ if(id==='atlas-date53'&&rows.some(r=>r.date===value)){
++  memoryKind='month';memoryAnchor=value;render();
++  focus25(screen.querySelector?.('[data-atlas-date53="'+value+'"]'));return true
++ }
++ return false
++}
++document.addEventListener('change',e=>{if(['atlas-year53','atlas-date53'].includes(e.target.id))atlasNavigate53(e.target.id,e.target.value)});
+ function memoryFolio(all){
+  const today=day();memoryAnchor=memoryAnchor&&memoryAnchor<=today?memoryAnchor:today;
+  const x=M.summarize(all,ledger().sessions,S.letters,memoryKind,memoryAnchor,today),dates=J.listDays(ledger(),S.letters,today),earliest=dates.at(-1),prior=M.adjacent(memoryKind,memoryAnchor,-1),next=M.adjacent(memoryKind,memoryAnchor,1);
+@@ -1336,11 +1366,12 @@ function memoryFolio(all){
+  const philosophy=memoryKind==='week'?['蘇格拉底 · 檢視生活','有時，重要的不是找到正確答案，而是辨認自己尚未看清的假設。回顧一次真實經驗，就足以讓下一步更清楚。']:memoryKind==='month'?['亞里斯多德 · 實踐與習慣','人的生活由一次次小選擇組成。與其要求自己立即改變，不妨留意這段日子哪一件微小的行動值得延續。']:['柏拉圖 · 觀看與理解','記憶只保留生活的一部分。讓曾經的理解與今天的理解並列，允許自己看見新的可能，而不必否定過去的自己。'];
+  const counts='<dl class="memory-ledger-stats"><div><dt>揭牌日</dt><dd>'+x.drawDays+'</dd></div><div><dt>塔羅牌</dt><dd>'+x.tarot+'</dd></div><div><dt>文明卡</dt><dd>'+x.blessings+'</dd></div><div><dt>問事</dt><dd>'+x.events+'</dd></div></dl>';
+  const top=x.topics.length?'<section class="memory-topics"><h3>曾放在心上的議題</h3><ul>'+x.topics.map(t=>'<li><span>'+esc(t.topic)+'</span><span>'+t.count+' 次</span></li>').join('')+'</ul><p class="memory-caption">按實際有揭牌的不同事件計數'+(x.interrupted?'；其中 '+x.interrupted+' 次中途收卷':'')+(x.open?'；'+x.open+' 次尚未完成':'')+'。不是情緒或心理評分。</p></section>':'';
+- const repeated=repeats.length?'<div class="memory-repeats">'+repeats.map(a=>'<article>'+journalCardImage(a.last)+'<div><h3>'+esc(D.deck[a.cardId].name)+'</h3><p>'+a.days.length+' 個日期 · '+a.count+' 次<br>正位 '+a.upright+'／逆位 '+a.reversed+'</p><button class="memory-link" data-memory-day="'+a.days[0]+'">本期初見 '+a.days[0]+'</button><button class="memory-link" data-memory-day="'+a.days.at(-1)+'">本期重逢 '+a.days.at(-1)+'</button></div></article>').join('')+'</div>':'<p class="memory-caption">本期尚無跨日重逢。</p>';
++ const repeatKey53=(a,d)=>x.rows.filter(r=>r.cardId===a.cardId&&r.date===d&&r.kind!=='blessing').sort(albumCompare41).at(-1)?.key;
++ const repeated=repeats.length?'<div class="memory-repeats">'+repeats.map(a=>'<article>'+journalCardImage(a.last)+'<div><h3>'+esc(D.deck[a.cardId].name)+'</h3><p>'+a.days.length+' 個日期 · '+a.count+' 次<br>正位 '+a.upright+'／逆位 '+a.reversed+'</p><button class="memory-link" data-leaf25="'+esc(repeatKey53(a,a.days[0]))+'" data-source53="repeat-first:'+a.cardId+'">本期初見 '+a.days[0]+'</button><button class="memory-link" data-leaf25="'+esc(repeatKey53(a,a.days.at(-1)))+'" data-source53="repeat-last:'+a.cardId+'">本期重逢 '+a.days.at(-1)+'</button></div></article>').join('')+'</div>':'<p class="memory-caption">本期尚無跨日重逢。</p>';
+  if(page==='reflection'){
+   const index=yearRows25(all,x.start,x.end<today?x.end:today),cal=atlasCalendar51(x,index,memoryKind);
+   const side='<section class="atlas51-calendar"><h3>'+esc(title)+'</h3><p class="atlas51-caption">'+index.length+' 個有紀錄的日期 · '+rows+' 張牌</p>'+cal+'<p class="memory-caption">箋：短箋　信：回信</p><details class="atlas51-details"><summary>本期珍藏與回顧</summary>'+counts+'<p class="memory-caption">不同塔羅 '+x.unique+' 種 · '+x.noteDates.length+' 日有短箋</p>'+top+(repeats.length?'<h3>再次相遇的牌</h3>'+repeated+'<p class="memory-caption">依不同日期的實際牌面記錄。</p>':'')+'<section class="memory-philosophy"><h3>'+philosophy[0]+'</h3><p>'+philosophy[1]+'</p><small>哲學思想的原創轉述，非古人原句</small></section></details></section>';
+-  return controls+chapter25(index,side)+'<p class="memory-footnote">依此裝置的實際紀錄整理，不推測未記錄的日子。</p>';
++  return controls+atlasJump53(all)+chapter25(index,side)+'<p class="memory-footnote">依此裝置的實際紀錄整理，不推測未記錄的日子。</p>';
+  }
+  const weekdayHead=memoryKind==='month'?['一','二','三','四','五','六','日'].map(w=>'<span class="memory-weekday">'+w+'</span>').join('')+'<span class="memory-blank" aria-hidden="true"></span>'.repeat((new Date(x.start+'T00:00:00Z').getUTCDay()+6)%7):'';
+  const calendar='<div class="memory-calendar '+memoryKind+'" aria-label="有紀錄的日期或月份">'+weekdayHead+x.periods.map(p=>{
+diff --git a/dist/arcana.css b/dist/arcana.css
+index ee7245d..ca792ce 100644
+--- a/dist/arcana.css
++++ b/dist/arcana.css
+@@ -1854,3 +1854,11 @@ button.quiet-cat:focus-visible{outline:1px solid #dfc28c;outline-offset:2px}
+ .backup-result52{color:#eacfa0;margin:.8rem 0;line-height:1.7;overflow-wrap:anywhere}
+ .variant-replies52{margin-top:.8rem;border-top:1px solid #a88a5966;padding-top:.6rem}
+ @media(max-width:480px){.backup-plan52{padding:.8rem}.backup-plan52 th,.backup-plan52 td{padding:.5rem .2rem}.backup-actions52{justify-content:stretch}.backup-actions52 button{flex:1}}
++
++/* L53 — compact historical page locator; all dates derived from the local ledger. */
++.atlas-jump53{display:grid;grid-template-columns:auto minmax(85px,0.6fr) auto minmax(160px,1.4fr);align-items:center;gap:8px 12px;padding:12px 14px;margin:8px 0 14px;border:1px solid #a88a5966;background:#211b16b8;color:#e9d9bb}
++.atlas-jump53 label{font-size:.83rem;color:#d5bd8b}
++.atlas-jump53 select{min-width:0;width:100%;min-height:44px;color:#f1dfb9;background:#2c241b;border:1px solid #9d8055;border-radius:3px;padding:7px;font:inherit;font-size:.86rem}
++.atlas-jump53 select:focus-visible,.day25:focus-visible{outline:2px solid #dbb57c;outline-offset:3px}
++.atlas-jump53 select:disabled{opacity:.7}
++@media(max-width:600px){.atlas-jump53{grid-template-columns:minmax(75px,auto) minmax(0,1fr);gap:8px;padding:10px}}
+diff --git a/dist/index.html b/dist/index.html
+index 8faaf8b..04d9f09 100644
+--- a/dist/index.html
++++ b/dist/index.html
+@@ -1,5 +1,5 @@
+ <!DOCTYPE html>
+-<html lang="zh-Hant"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="color-scheme" content="dark"><meta name="robots" content="noindex,nofollow"><title>The Book of Arcana · V5-L52 守卷之印</title>
+-<link rel="preload" as="image" href="./assets/research/binding-v38/met-1975-28.jpg"><link rel="stylesheet" href="./arcana.css?v=5L52"><link rel="stylesheet" href="./assets/fonts/wenkai/400.css"><script defer src="./boot.js"></script><script defer src="./arcana-pack.js"></script><script defer src="./arcana-sky.js?v=5L52"></script><script defer src="./arcana-audio.js?v=5L52"></script><script defer src="./arcana-meanings.js?v=5L52"></script><script defer src="./arcana-resonance.js?v=5L52"></script><script defer src="./arcana-journal.js?v=5L52"></script><script defer src="./arcana-memory.js?v=5L52"></script><script defer src="./arcana-local-merge.js?v=5L52"></script><script defer src="./arcana-literary.js?v=5L52"></script><script defer src="./arcana-app.js?v=5L52"></script><link rel="preload" as="image" href="./assets/tarot/inlay/450716.webp"><script defer src="./inlay.js?v=5L52"></script></head><body data-arcana-role="guest" data-arcana-scope="guest"><div id="app" class="app" data-view="home"><div id="backdrop" class="backdrop" aria-hidden="true"><div id="backdrop-next" class="backdrop-next"></div></div><header class="top"><div class="brand"><span class="crest">✥</span><div>THE BOOK OF ARCANA<br><small>哥德秘典</small></div></div><nav class="nav" aria-label="主導覽"><button data-boot-control disabled data-go="home">聖堂</button><button data-boot-control disabled data-go="journal">手札</button><span class="sound-console"><button data-boot-control disabled id="music-control" class="music-control" data-act="sound" title="開啟音樂" aria-label="開啟音樂" aria-pressed="false">♫ 開啟音樂</button><span id="music-status" class="music-status" role="status">配樂尚未開始</span></span></nav></header><p id="ritual-clock-status" class="ritual-clock-status" role="status" hidden></p><main class="content" id="screen" aria-live="polite"><section class="boot-screen"><p class="eye">Sanctuary · 中央聖堂</p><h1 class="headline">The Book<br>of Arcana.</h1><h2 class="cn-title">哥德秘典</h2><p class="lede">每日抽卡、塔羅與事件占卜，等待您的探索。</p><p id="boot-state" class="boot-status" role="status">正在開啟秘典，請稍候。</p><noscript>此預覽未啟用 JavaScript；請以 Chrome 或 Edge 開啟公開網站，即可進入完整互動。</noscript><a class="boot-reload" href="./">重新載入</a></section></main><button data-boot-control disabled id="pet" class="cat" aria-label="與守護者互動"><span class="catmark"><img id="guardian-image" src="./assets/gothic/noctis.webp" alt=""></span><span id="guardian-mark" class="guardian-companion" hidden></span><span><span id="pet-name">墨月</span><small id="pet-caption">輕觸陪伴</small></span></button><div id="toast" class="toast hidden" role="status"></div><div id="storage-status" class="storage-alert" hidden><span role="alert" id="save-note33"></span> <button type="button" id="retry-save33" data-act="retrySave33" hidden>重新儲存</button></div><footer class="foot"><span class="build">V5-L52 守卷之印 · 公開互動體驗　</span><button data-boot-control disabled data-go="settings">體驗設定</button><button data-boot-control disabled data-go="review">匿名回饋</button></footer></div>
++<html lang="zh-Hant"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="color-scheme" content="dark"><meta name="robots" content="noindex,nofollow"><title>The Book of Arcana · V5-L53 尋頁之徑</title>
++<link rel="preload" as="image" href="./assets/research/binding-v38/met-1975-28.jpg"><link rel="stylesheet" href="./arcana.css?v=5L53"><link rel="stylesheet" href="./assets/fonts/wenkai/400.css"><script defer src="./boot.js"></script><script defer src="./arcana-pack.js"></script><script defer src="./arcana-sky.js?v=5L53"></script><script defer src="./arcana-audio.js?v=5L53"></script><script defer src="./arcana-meanings.js?v=5L53"></script><script defer src="./arcana-resonance.js?v=5L53"></script><script defer src="./arcana-journal.js?v=5L53"></script><script defer src="./arcana-memory.js?v=5L53"></script><script defer src="./arcana-local-merge.js?v=5L53"></script><script defer src="./arcana-literary.js?v=5L53"></script><script defer src="./arcana-app.js?v=5L53"></script><link rel="preload" as="image" href="./assets/tarot/inlay/450716.webp"><script defer src="./inlay.js?v=5L53"></script></head><body data-arcana-role="guest" data-arcana-scope="guest"><div id="app" class="app" data-view="home"><div id="backdrop" class="backdrop" aria-hidden="true"><div id="backdrop-next" class="backdrop-next"></div></div><header class="top"><div class="brand"><span class="crest">✥</span><div>THE BOOK OF ARCANA<br><small>哥德秘典</small></div></div><nav class="nav" aria-label="主導覽"><button data-boot-control disabled data-go="home">聖堂</button><button data-boot-control disabled data-go="journal">手札</button><span class="sound-console"><button data-boot-control disabled id="music-control" class="music-control" data-act="sound" title="開啟音樂" aria-label="開啟音樂" aria-pressed="false">♫ 開啟音樂</button><span id="music-status" class="music-status" role="status">配樂尚未開始</span></span></nav></header><p id="ritual-clock-status" class="ritual-clock-status" role="status" hidden></p><main class="content" id="screen" aria-live="polite"><section class="boot-screen"><p class="eye">Sanctuary · 中央聖堂</p><h1 class="headline">The Book<br>of Arcana.</h1><h2 class="cn-title">哥德秘典</h2><p class="lede">每日抽卡、塔羅與事件占卜，等待您的探索。</p><p id="boot-state" class="boot-status" role="status">正在開啟秘典，請稍候。</p><noscript>此預覽未啟用 JavaScript；請以 Chrome 或 Edge 開啟公開網站，即可進入完整互動。</noscript><a class="boot-reload" href="./">重新載入</a></section></main><button data-boot-control disabled id="pet" class="cat" aria-label="與守護者互動"><span class="catmark"><img id="guardian-image" src="./assets/gothic/noctis.webp" alt=""></span><span id="guardian-mark" class="guardian-companion" hidden></span><span><span id="pet-name">墨月</span><small id="pet-caption">輕觸陪伴</small></span></button><div id="toast" class="toast hidden" role="status"></div><div id="storage-status" class="storage-alert" hidden><span role="alert" id="save-note33"></span> <button type="button" id="retry-save33" data-act="retrySave33" hidden>重新儲存</button></div><footer class="foot"><span class="build">V5-L53 尋頁之徑 · 公開互動體驗　</span><button data-boot-control disabled data-go="settings">體驗設定</button><button data-boot-control disabled data-go="review">匿名回饋</button></footer></div>
+ <dialog id="card-study-dialog" class="card-study-dialog" aria-labelledby="card-study-title"><div class="study-shell"><button type="button" id="card-study-close" class="study-close" data-study-close="yes" aria-label="返回原書頁" autofocus>×</button><div id="card-study-content" class="study-content"></div></div></dialog>
+ </body></html>
+\ No newline at end of file
+diff --git a/dist/release.json b/dist/release.json
+index 014dcd6..e35a4d0 100644
+--- a/dist/release.json
++++ b/dist/release.json
+@@ -1,9 +1,9 @@
+ {
+-  "version": "V5-L52",
+-  "name": "守卷之印",
++  "version": "V5-L53",
++  "name": "尋頁之徑",
+   "release": "public-review",
+   "date": "2027-01-01",
+-  "previousPublishedSiteVersion": 48,
++  "previousPublishedSiteVersion": 49,
+   "mediaCount": 281,
+   "previousPublishedMediaCount": 281,
+   "localDiaryStorage": "same public origin and storage key",
+@@ -58,5 +58,6 @@
+   "interface49": "One fresh card only: paper-thickness edge, shallow physical lift and turn, directional lamplight and ground shadow, delayed ink; static face on revisit or reduced motion. All original art, records and existing delayed crossfade unchanged.",
+   "interface50": "Single local journal, no official site link; legacy URL returns to same origin; original storage preserved. Formal public art comparison 184 identical files, one public display and one new user-supplied portrait added; old account site retained for export.",
+   "interface51": "Reflection: one integrated archival spread: personal period letter beside calendar; metrics, recurring cards and philosophy optional. Calendar includes reply-only periods and exact original card/reply/note links. No user record changes, storage migration or media changes. New portrait retained; old site remains for backup export.",
+-  "interface52": "Local backup validation preview, explicit confirm, single durable write before in-memory replacement; conflicting card-page replies retained and readable; no asset changes or cloud sync. Old account site kept for export."
++  "interface52": "Local backup validation preview, explicit confirm, single durable write before in-memory replacement; conflicting card-page replies retained and readable; no asset changes or cloud sync. Old account site kept for export.",
++  "interface53": "Cross-year navigation from real local record dates, including note-only and reply-only dates. Exact index-origin link on reverse navigation; repeated-card links target an actual saved card. No new persistent state or media."
+ }

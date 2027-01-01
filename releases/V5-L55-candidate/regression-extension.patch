@@ -1,0 +1,30 @@
+--- a/public-review-l54-check.cjs
++++ b/public-review-l54-check.cjs
+@@ -663,5 +663,26 @@
+  check('L54 read-only album traversal leaves ledger, daily draws and journal unchanged',()=>r("JSON.stringify(ledger())===ledger54&&JSON.stringify(S.daily)===daily54&&JSON.stringify(S.letters)===notes54"));
+  const research54=JSON.parse(fs.readFileSync(path.join(stage,'album-l54-research.json')));
+  check('L54 research references official institutions without claiming downloaded material',()=>research54.sources.length===3&&research54.purpose.includes('no new image downloaded')&&research54.sources.every(x=>x.url.startsWith('https://')));
+- console.log(JSON.stringify({passed:rows.length,checks:rows,scope:'baseline '+base+' to V5-L54 application; simulated DOM, Audio and localStorage; synthetic records only'},null,2));
++ // L55: independently booted tabs share the same simulated durable store.
++ store={};const tab55a=boot(stage);tab55a.click({go:'journal'});
++ const tab55b=boot(stage);tab55b.click({go:'journal'});
++ tab55a.submit('journal-letter-form',{'journal-letter-text':'TAB_A_DURABLE'});
++ const disk55=store[key];
++ tab55b.submit('journal-letter-form',{'journal-letter-text':'TAB_B_UNSAVED'});
++ check('L55 stale tab cannot overwrite durable journal',()=>store[key]===disk55&&tab55b.r('storageConflict55&&!storage'));
++ check('L55 stale tab retains its own unsaved diary',()=>tab55b.r("S.letters[day()].text==='TAB_B_UNSAVED'")&&JSON.parse(store[key]).letters[tab55a.r('day()')].text==='TAB_A_DURABLE');
++ check('L55 conflict message and recovery export shown',()=>tab55b.r("!$('conflict-export55').hidden&&$('retry-save33').hidden&&$('save-note33').textContent.includes('另一分頁')"));
++ tab55b.click({act:'retrySave33'});check('L55 retry cannot silently overwrite changed tab',()=>store[key]===disk55);
++ await tab55b.r("importJournal({size:1000,text:async()=>JSON.stringify(V.snapshot(S))})");
++ check('L55 stale tab cannot plan import against newer disk',()=>tab55b.r("backupPreview52===null&&backupMessage52.includes('另一分頁')"));
++ const tab55c=boot(stage);tab55c.click({go:'journal'});check('L55 fresh tab reads durable original',()=>tab55c.r("S.letters[day()].text==='TAB_A_DURABLE'"));
++ const exported55=tab55b.r('JSON.stringify(V.snapshot(S))');
++ await tab55c.r('importJournal({size:1000,text:async()=>'+JSON.stringify(exported55)+'})');
++ check('L55 fresh tab previews recovery without overwrite',()=>tab55c.r("!!backupPreview52&&S.letters[day()].text==='TAB_A_DURABLE'"));
++ tab55c.click({act:'journalImportCommit'});
++ check('L55 recovery retains canonical diary and unsaved conflict variant',()=>tab55c.r("S.letters[day()].text==='TAB_A_DURABLE'&&S.vaultVariants.some(x=>x.kind==='letter'&&x.value.text==='TAB_B_UNSAVED')"));
++ tab55c.r("S.pet=51;save()");check('L55 subsequent normal save after import succeeds',()=>tab55c.r("storage&&!storageConflict55")&&JSON.parse(store[key]).pet===51);
++ const tab55d=boot(stage);const original55=store[key];tab55c.r("S.pet=52;save()");const newer55=store[key];tab55d.r("observeStorage55({key:KEY})");
++ check('L55 storage event warns before subsequent edit',()=>tab55d.r("storageConflict55&&!storage")&&store[key]===newer55&&newer55!==original55);
++ console.log(JSON.stringify({passed:rows.length,checks:rows,scope:'baseline '+base+' to V5-L55 candidate application; simulated DOM, Audio and localStorage; synthetic records only'},null,2));
+ })().catch(e=>{console.error(e);process.exitCode=1});

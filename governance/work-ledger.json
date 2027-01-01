@@ -85,11 +85,18 @@
       "status": "candidate_verified_not_deployed",
       "evidence": "releases/V5-L57-candidate/l57-counsel.patch; validation.json",
       "scope": "10 explicit situational rules; 21 additional checks; no new deck or third-party AI; no private input persisted"
+    },
+    {
+      "id": "ARC-GOV-011",
+      "key": "dialogue-continuity-and-correction",
+      "status": "candidate_verified_not_deployed",
+      "evidence": "releases/V5-L58-candidate/validation.json",
+      "scope": "10 situations with attempted/blocked/progress pathways, correction, no private text or state persisted; 25 additional checks"
     }
   ],
   "next": {
     "priority": [
-      "recover verified Sites checkout and deploy tested L55–L57",
+      "recover verified Sites checkout and deploy tested L55–L58",
       "expand situational response coverage and traceability",
       "assess independent oracle deck without modifying 78 cards",
       "ARC-GOV-006",

@@ -116,6 +116,14 @@
       "baseline": "V5-L58 / 71ffff3c593ad4f157f665136252b8d962ee8c72",
       "evidence": "Sites source public-review-l59-check.cjs; release-validation-l59.json",
       "publication": "Sites V5-L59, version 53, commit 9ca8e74782eaafadd07ad239db0333e4c74826cd; deployment succeeded; real-device workflow pending"
+    },
+    {
+      "id": "ARC-GOV-013",
+      "key": "coherent-action-system-and-navigation",
+      "status": "candidate_verified",
+      "scope": "743 cumulative simulated checks (8 new); 303 asset files unchanged; desktop preview homepage/daily, 44px navigation, heading focus, no horizontal overflow in checked daily view; mobile device performance pending",
+      "evidence": "Sites source public-review-l60-check.cjs; release-validation-l60.json",
+      "baseline": "V5-L59 / 9ca8e74782eaafadd07ad239db0333e4c74826cd"
     }
   ],
   "next": {
@@ -123,9 +131,10 @@
       "assess independent oracle deck without modifying 78 cards",
       "ARC-GOV-006",
       "ARC-GOV-003",
-      "real-device and old journal export validation"
+      "real-device and old journal export validation",
+      "ARC-GOV-007 production backend only with privacy and migration verification"
     ],
-    "release_gate": "V5-L59 published; force full regression before further release; no live data migration.",
+    "release_gate": "V5-L60 candidate passes simulated and desktop preview; deployment pending. Preserve all backlog and rollbacks.",
     "governance": "Maintain incrementally."
   }
 }

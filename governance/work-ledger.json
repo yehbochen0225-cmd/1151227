@@ -155,6 +155,15 @@
         "frontend": "manual save/remove, backup preview, explicit confirmation, feedback and reverse navigation"
       },
       "publication": "Sites V5-L62, version 56, commit 52e3661a5e6af2f7a1e0698708454df008d6bb8d; deployment succeeded; real phone, actual file import/export, legacy export pending"
+    },
+    {
+      "id": "ARC-GOV-016",
+      "key": "english-localization-switch",
+      "status": "deferred_user_requested",
+      "scope": "User explicitly requests later, not now. Full zh-Hant / English switch; not only bilingual headings. Interface, all card and oracle interpretations, spreads, zodiac, keeper/cat dialogue, system/error text, labels, accessibility, formatting, local preference, no diary/card ID changes. Preserve raw user-written notes untranslated. Acceptance: switch both directions without losing session or journal, all reachable routes and fallback checks, translation quality review; separate from current oracle development.",
+      "baseline": "V5-L62 / 52e3661a5e6af2f7a1e0698708454df008d6bb8d",
+      "evidence": "dist/index.html lang=zh-Hant; existing templateSettings and bilingual headings; no full locale switch in inspected code.",
+      "priority": "later, after core quality and preservation work; no implementation this turn"
     }
   ],
   "next": {
@@ -166,6 +175,9 @@
       "ARC-GOV-007 production backend only with privacy and migration verification"
     ],
     "release_gate": "V5-L62 published; full regression before next release, preserve tarot and local diary, isolate oracle opt-in collection and validate backups; no assumption of production API.",
-    "governance": "Maintain incrementally."
+    "governance": "Maintain incrementally.",
+    "deferred": [
+      "ARC-GOV-016 full English localization switch, explicitly not now"
+    ]
   }
 }

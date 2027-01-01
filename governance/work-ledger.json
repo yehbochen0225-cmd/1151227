@@ -40,8 +40,8 @@
     {
       "id": "ARC-GOV-003",
       "key": "legacy-provenance-review",
-      "status": "pending",
-      "evidence": "baseline-summary.json"
+      "status": "in_progress",
+      "evidence": "L61 oracle61-catalog.json: eight verified Met object records, source manifest, ID, URL, hash and rights; full historical asset review still pending"
     },
     {
       "id": "ARC-GOV-004",
@@ -59,8 +59,8 @@
     {
       "id": "ARC-GOV-006",
       "key": "historical-art-diversity",
-      "status": "pending",
-      "evidence": "query existing inventory before sourcing missing themes"
+      "status": "in_progress",
+      "evidence": "L61: 8 existing assets across historic France, Rome, Edo Japan, Safavid Iran and Anatolia; individual museum object Public Domain labels and stored SHA-256 verified; broader palette expansion pending"
     },
     {
       "id": "ARC-GOV-007",
@@ -125,17 +125,31 @@
       "evidence": "Sites source public-review-l60-check.cjs; release-validation-l60.json",
       "baseline": "V5-L59 / 9ca8e74782eaafadd07ad239db0333e4c74826cd",
       "publication": "Sites V5-L60, version 54, commit a75b423777066b684886321ade32e8ce62e47191; deployment succeeded; mobile real-device workflow pending"
+    },
+    {
+      "id": "ARC-GOV-014",
+      "key": "independent-reflection-oracle",
+      "status": "candidate_verified",
+      "scope": "8 original reflection cards, 3 unique concealed choices and 1 immutable reveal; separate string IDs and volatile session; optional event extension; 765 cumulative simulated checks, 22 new; 9 synthetic SQL twin checks; 303 original assets unchanged; desktop preview verified",
+      "baseline": "V5-L60 / a75b423777066b684886321ade32e8ce62e47191",
+      "evidence": "Sites source dist/oracle61-catalog.json, dist/arcana-oracle61.js, oracle61-schema.sql, oracle61-twin-check.py, public-review-l61-check.cjs, release-validation-l61.json",
+      "spec_trace": {
+        "architecture": "Separate module; session-only; no original ledger mutation",
+        "ERD": "oracle_deck, oracle_card, oracle_offer, oracle_option; test only",
+        "API": "createOffer / valid / reveal / byId; local module API, no production HTTP",
+        "frontend": "home library, optional completed spread extension, selection, result, return/reset, artwork provenance"
+      }
     }
   ],
   "next": {
     "priority": [
-      "assess independent oracle deck without modifying 78 cards",
-      "ARC-GOV-006",
-      "ARC-GOV-003",
+      "expand independent deck and contextual advice; evaluate separate opt-in oracle journal with safe export/migration",
+      "ARC-GOV-006 historical art diversity",
+      "ARC-GOV-003 remaining provenance",
       "real-device and old journal export validation",
       "ARC-GOV-007 production backend only with privacy and migration verification"
     ],
-    "release_gate": "V5-L60 published; force full regression before further release; no live data migration.",
+    "release_gate": "V5-L61 candidate verified; publication pending; old tarot journal and deck unchanged.",
     "governance": "Maintain incrementally."
   }
 }

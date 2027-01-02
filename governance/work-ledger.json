@@ -354,10 +354,10 @@
     {
       "id": "ARC-GOV-028",
       "key": "contextual-evidence-consent-repair-and-question-logic",
-      "status": "source_pushed_preview_verified_publication_pending",
+      "status": "published_simulation_desktop_preview_verified",
       "baseline": "Sites v65 V5-L71 c983517acac6beb5697c1ed3d80637e1de140cee",
       "scope": "V5-L72 practical rules 10→14: conflicting evidence, broken promises, apology/repair, pressured consent; each fact/challenge/action/observable criteria/done/blocked path. Initial question NFKC validation, explicit topic priority and negation handling, prediction guard for unverified hidden motivations and employment outcome, uncertain progression separate from improvement. Same 78 Tarot and 20 oracle, no added controls or stored raw input.",
-      "evidence": "Sites commit 6aed344e2f4e32fa7049b6d8b660c26b665ca4cb; dist/arcana-app.js; public-review-l72-check.cjs; release-validation-l72.json. 1000 cumulative simulated checks, 15 SQL synthetic checks, 12 art intake checks, 304 old asset files byte-identical. Desktop preview synthetic two-turn evidence/uncertainty conversation verified.",
+      "evidence": "Sites commit 6aed344e2f4e32fa7049b6d8b660c26b665ca4cb; dist/arcana-app.js; public-review-l72-check.cjs; release-validation-l72.json. 1000 cumulative simulated checks, 15 SQL synthetic checks, 12 art intake checks, 304 old asset files byte-identical. Desktop preview synthetic two-turn evidence/uncertainty conversation verified. Public homepage title/footer confirmed.",
       "spec_trace": {
         "architecture": "additive local deterministic counsel; conditional evidence not prediction",
         "ERD": "unchanged; no persisted question or dialogue rules",
@@ -365,7 +365,7 @@
         "frontend": "same question/input and reply surface; preserves listening and safety precedence",
         "twin": "1000 simulation, 15 SQL, 12 intake"
       },
-      "publication": "Candidate source pushed, Sites save/deploy in progress. Last verified production v65.",
+      "publication": "Sites v66 V5-L72 commit 6aed344e2f4e32fa7049b6d8b660c26b665ca4cb; deployment appgdep_6b387b1e9f248191bf80e386f806c193 succeeded; live title/footer verified https://arcana-public-review-v41.workspace-882941.chatgpt.site",
       "remaining": "Rule-based not comprehensive natural-language understanding; real-device QA, independent actual art, expansion of oracle and B05/06 untouched. B13 deferred."
     }
   ],
@@ -381,14 +381,14 @@
       "B13 English explicitly deferred",
       "B14 living ledger governance"
     ],
-    "release_gate": "V5-L72 source 6aed344e2f4e32fa7049b6d8b660c26b665ca4cb pushed; 1000 simulation and 15 SQL and 12 intake passed; publication pending. V5-L71 Sites v65 published; source c983517acac6beb5697c1ed3d80637e1de140cee; 975 simulation, 15 SQL and 12 intake checks; 304 assets byte-identical; desktop comparison preview and public homepage verified. V5-L70 Sites v64 published; 20 independent oracle (78 canonical Tarot unchanged), 974 cumulative simulation, 15 SQL, 304 exact media assets; desktop gallery verified. V5-L69 v63 published; 959 cumulative simulation, 15 synthetic SQL, 304 assets exact, desktop oracle motion verified. V5-L68 Sites v62 published; 912 simulation checks and 15 synthetic SQL checks; all 303 legacy assets unchanged; exact user-provided portrait added; desktop portrait/daily/oracle sample verified; V5-L67 published; 18 oracle, 78 original Tarot, 20 backs and 17 distinct event face compositions. Full separately licensed primary art per mode pending; actual mobile and old diary migration pending. Desktop oracle backup export/import and duplicate-safe merge independently verified.",
+    "release_gate": "V5-L72 Sites v66 published; 1000 simulation, 15 SQL, 12 intake, 304 assets unchanged; actual desktop two-turn preview and public homepage checked. V5-L71 Sites v65 published; source c983517acac6beb5697c1ed3d80637e1de140cee; 975 simulation, 15 SQL and 12 intake checks; 304 assets byte-identical; desktop comparison preview and public homepage verified. V5-L70 Sites v64 published; 20 independent oracle (78 canonical Tarot unchanged), 974 cumulative simulation, 15 SQL, 304 exact media assets; desktop gallery verified. V5-L69 v63 published; 959 cumulative simulation, 15 synthetic SQL, 304 assets exact, desktop oracle motion verified. V5-L68 Sites v62 published; 912 simulation checks and 15 synthetic SQL checks; all 303 legacy assets unchanged; exact user-provided portrait added; desktop portrait/daily/oracle sample verified; V5-L67 published; 18 oracle, 78 original Tarot, 20 backs and 17 distinct event face compositions. Full separately licensed primary art per mode pending; actual mobile and old diary migration pending. Desktop oracle backup export/import and duplicate-safe merge independently verified.",
     "governance": "Maintain incrementally.",
     "deferred": [
       "ARC-GOV-016 full English localization switch, explicitly not now"
     ],
     "consolidated": {
       "date": "2027-01-02",
-      "basis": "current conversation + previous Arcana conversation retrieved summary + fresh living ledger + Sites v64 verified publication; V5-L71 Sites v65 publication and desktop comparison verified.",
+      "basis": "current conversation + previous Arcana conversation retrieved summary + fresh living ledger + Sites v64 verified publication; V5-L71 Sites v65 publication and desktop comparison verified.; v66 publication and two-turn preview verified.",
       "workstreams": [
         {
           "id": "B01",

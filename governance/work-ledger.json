@@ -702,6 +702,23 @@
         "twin": "Five added cases; exact durable duplicate, equal count conflict, stale cross-tab and zero writes."
       },
       "remaining": "Actual device mobile, optional local at-rest encryption and real legacy migration remain pending; preserve old export-only site. No real private data tested."
+    },
+    {
+      "id": "ARC-GOV-043",
+      "key": "three-additional-practical-counsel-contexts",
+      "status": "published_desktop_sample_verified",
+      "baseline": "Sites v78 V5-L84 e73b5b800298dda3f553ae9fcfe5499c118a09b9",
+      "scope": "21 distinct context rules: sunk cost, perfection pressure, trust repair. Actual desktop sample one-card perfectionism initial and blocked continuation. Named topic selection recognizes a matching context label; safety/listening and existing privacy retained.",
+      "evidence": "Sites source 076dac1e128d89652aacbc11c90f88f7862f20df; public-review-l85-check.cjs; release-validation-l85.json. 1235 cumulative simulated, 15 SQL, 12 intake, 316 asset hashes unchanged. 16 added cases including exact named topic, denial, safety and no persistence. Actual preview revealed one card and returned small-draft action to blocked follow-up.",
+      "publication": "Sites v79 V5-L85 deployment appgdep_6b390608ca9c8191bc2168209a2e1eaa succeeded; same original URL.",
+      "spec_trace": {
+        "architecture": "Same local rule engine, 21 contexts and bounded follow-ups.",
+        "ERD": "No schema change.",
+        "API": "No new network endpoint.",
+        "frontend": "No additional controls; context-specific reflection and action criteria.",
+        "twin": "16 new cases plus actual desktop sample."
+      },
+      "remaining": "Rule-based not factual prediction. Wider language samples, true mobile, full bilingual and independently illustrated deck remain pending."
     }
   ],
   "next": {
@@ -769,9 +786,10 @@
             "ARC-GOV-026",
             "ARC-GOV-028",
             "ARC-GOV-034",
-            "ARC-GOV-038"
+            "ARC-GOV-038",
+            "ARC-GOV-043"
           ],
-          "next": "L80 named pending topics and continuation, mixed/positive/negative/uncertain progress deployed; 11 new simulated cases and desktop three-turn test. Broaden language samples and mobile."
+          "next": "L80 named pending topics and continuation, mixed/positive/negative/uncertain progress deployed; 11 new simulated cases and desktop three-turn test. Broaden language samples and mobile. L85 21 practical context rules; 16 new simulated cases and desktop one-card perfection pressure and blocked follow-up verified. Broader language/phone pending."
         },
         {
           "id": "B04",
@@ -887,9 +905,10 @@
             "ARC-GOV-039",
             "ARC-GOV-040",
             "ARC-GOV-041",
-            "ARC-GOV-042"
+            "ARC-GOV-042",
+            "ARC-GOV-043"
           ],
-          "next": "Source UID, original/derivative SHA-256, rights record, rollback, historical requirements; no deletion or duplicate regeneration. Real-device test and full historical feature audit. L75 exact early scan/rights/hash retained; reuse verified assets, no re-download; 68 intentionally blocked missing. L81 native nonmodal navigation handoff consolidated, original cat preserved; desktop keyboard verified, no new data/API/assets; actual mobile pending. L82 daily local aggregation and same-source civilization derivative reuse published; full 30-item trace in existing next.final_user_checklist_20270102. L83 archive all 78 color+lineart; 10 Dodal optional third. New Etteilla/Noblet source candidates not ingested, rights and semantic mapping pending. L84 actual desktop synthetic encrypted download/import and wrong-passphrase rejection verified; exact duplicate after normalization has no-write confirmation. Mobile, at-rest encryption and real legacy migration remain open."
+          "next": "Source UID, original/derivative SHA-256, rights record, rollback, historical requirements; no deletion or duplicate regeneration. Real-device test and full historical feature audit. L75 exact early scan/rights/hash retained; reuse verified assets, no re-download; 68 intentionally blocked missing. L81 native nonmodal navigation handoff consolidated, original cat preserved; desktop keyboard verified, no new data/API/assets; actual mobile pending. L82 daily local aggregation and same-source civilization derivative reuse published; full 30-item trace in existing next.final_user_checklist_20270102. L83 archive all 78 color+lineart; 10 Dodal optional third. New Etteilla/Noblet source candidates not ingested, rights and semantic mapping pending. L84 actual desktop synthetic encrypted download/import and wrong-passphrase rejection verified; exact duplicate after normalization has no-write confirmation. Mobile, at-rest encryption and real legacy migration remain open. L85 21 practical context rules; 16 new simulated cases and desktop one-card perfection pressure and blocked follow-up verified. Broader language/phone pending."
         },
         {
           "id": "B12",
@@ -914,9 +933,10 @@
             "ARC-GOV-039",
             "ARC-GOV-040",
             "ARC-GOV-041",
-            "ARC-GOV-042"
+            "ARC-GOV-042",
+            "ARC-GOV-043"
           ],
-          "next": "L74 shared exact rejection sampling now published and tested; relational backend remains synthetic only; journal encryption and rollback pending. No migration of private data. L81 native nonmodal navigation handoff consolidated, original cat preserved; desktop keyboard verified, no new data/API/assets; actual mobile pending. L82 daily local aggregation and same-source civilization derivative reuse published; full 30-item trace in existing next.final_user_checklist_20270102. L83 archive all 78 color+lineart; 10 Dodal optional third. New Etteilla/Noblet source candidates not ingested, rights and semantic mapping pending. L84 actual desktop synthetic encrypted download/import and wrong-passphrase rejection verified; exact duplicate after normalization has no-write confirmation. Mobile, at-rest encryption and real legacy migration remain open."
+          "next": "L74 shared exact rejection sampling now published and tested; relational backend remains synthetic only; journal encryption and rollback pending. No migration of private data. L81 native nonmodal navigation handoff consolidated, original cat preserved; desktop keyboard verified, no new data/API/assets; actual mobile pending. L82 daily local aggregation and same-source civilization derivative reuse published; full 30-item trace in existing next.final_user_checklist_20270102. L83 archive all 78 color+lineart; 10 Dodal optional third. New Etteilla/Noblet source candidates not ingested, rights and semantic mapping pending. L84 actual desktop synthetic encrypted download/import and wrong-passphrase rejection verified; exact duplicate after normalization has no-write confirmation. Mobile, at-rest encryption and real legacy migration remain open. L85 21 practical context rules; 16 new simulated cases and desktop one-card perfection pressure and blocked follow-up verified. Broader language/phone pending."
         },
         {
           "id": "B13",
@@ -1029,7 +1049,7 @@
           "topic": "事件細膩追問回應",
           "status": "partial",
           "workstream": "B03",
-          "evidence": "L80 多重主題與結果辨識；語句樣本持續擴充。"
+          "evidence": "L80 多重主題與結果辨識；語句樣本持續擴充。 L85 added three contexts with distinct action criteria and followups; actual desktop sample."
         },
         {
           "number": 11,
@@ -1169,7 +1189,7 @@
           "topic": "完整回歸、正式站整合發布驗收",
           "status": "partial",
           "workstream": "B11/B12/B14",
-          "evidence": "L82 1129 app simulated、15 SQL、12 intake、桌面摘要；外部 E2E/手機/備份移轉仍未通過，不能宣布最終驗收。 L83 78 exact line art archive comparisons, 10 Dodal only; 1214 simulated/15 SQL/12 intake, 316 retained; desktop one three-image sample. L84 1219 simulated/15 SQL/12 intake; desktop actual encrypted file roundtrip synthetic, 316 assets unchanged; external E2E and real legacy migration remain open."
+          "evidence": "L82 1129 app simulated、15 SQL、12 intake、桌面摘要；外部 E2E/手機/備份移轉仍未通過，不能宣布最終驗收。 L83 78 exact line art archive comparisons, 10 Dodal only; 1214 simulated/15 SQL/12 intake, 316 retained; desktop one three-image sample. L84 1219 simulated/15 SQL/12 intake; desktop actual encrypted file roundtrip synthetic, 316 assets unchanged; external E2E and real legacy migration remain open. L85 1235 simulated/15 SQL/12 intake, 316 preserved, desktop sample."
         }
       ],
       "acceptance": "No invented completion percentage. Only close a requirement after source evidence, applicable live and abnormal-flow tests, original asset and rollback preservation. No new project or duplicate specifications."

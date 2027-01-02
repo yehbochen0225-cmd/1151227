@@ -367,6 +367,36 @@
       },
       "publication": "Sites v66 V5-L72 commit 6aed344e2f4e32fa7049b6d8b660c26b665ca4cb; deployment appgdep_6b387b1e9f248191bf80e386f806c193 succeeded; live title/footer verified https://arcana-public-review-v41.workspace-882941.chatgpt.site",
       "remaining": "Rule-based not comprehensive natural-language understanding; real-device QA, independent actual art, expansion of oracle and B05/06 untouched. B13 deferred."
+    },
+    {
+      "id": "ARC-GOV-029",
+      "key": "master-handoff-v4-historical-hermetic-intake",
+      "status": "requirements_mapped_source_verification_pending",
+      "source": "User-supplied arcana-master-handoff-spec-v4.pdf, 2 pages, 2027-01-02",
+      "scope": "Additive research/intake for Visconti-Sforza and Sola Busca historical editions; 24 custom 15-degree zodiac sectors with only six sample mappings in source; Dante Inferno/Purgatorio/Paradiso narrative; inspect CSPRNG and independent orientation bit; assess AES-GCM local journal migration and pre-rendered video/CSS screen blending. Preserve canonical 78 Tarot IDs, 20 oracle records, existing diary, original assets and release.",
+      "source_caveats": [
+        "24 x 15 degrees = 360 degrees is project-specific; do not claim traditional 36 decans",
+        "Six mappings are illustrative and must not be silently extended as historical correspondences",
+        "Museum provenance, dating, iconography and rights claims require object-level verification",
+        "CSS screen blending is not zero-GPU; 60 FPS is an unmeasured target",
+        "AES-GCM requires key management, authenticated metadata, backup/recovery and compatibility tests"
+      ],
+      "acceptance": [
+        "Read actual current Sites source and release manifest; no GitHub main-to-Sites equivalence assumption",
+        "Create stable 78-card and 24-sector crosswalk with explicit verified/inferred/original labels",
+        "Verify each museum object, source image rights, UID/hash and dedup before art activation",
+        "Test unbiased CSPRNG draws and orientation, failures and replay",
+        "Synthetic encrypted-journal export/import/rollback without touching user data",
+        "Real phone frame timing, reduced-motion and visual checks before publish"
+      ],
+      "spec_trace": {
+        "architecture": "Separate historical art editions, 24-sector interpretation and narrative adapters from canonical Tarot state",
+        "ERD": "Additive source-claim and card-edition candidate mapping; no production migration",
+        "API": "No production API change approved; crypto and draw contracts require source inspection",
+        "frontend": "Reuse current Tarot and celestial entry points, no extra mandatory inputs",
+        "twin": "Synthetic fixture and rollback tests required"
+      },
+      "next": "Inspect authoritative Sites V5-L72 source and compare existing tarot/orientation/journal contracts; only then implement candidate; no deployment in this update."
     }
   ],
   "next": {

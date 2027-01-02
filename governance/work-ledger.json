@@ -719,6 +719,36 @@
         "twin": "16 new cases plus actual desktop sample."
       },
       "remaining": "Rule-based not factual prediction. Wider language samples, true mobile, full bilingual and independently illustrated deck remain pending."
+    },
+    {
+      "id": "ARC-GOV-044",
+      "key": "new-sumerian-oracle-art-and-revision-seven",
+      "status": "published_desktop_gallery_verified",
+      "baseline": "Sites v79 V5-L85 076dac1e128d89652aacbc11c90f88f7862f20df",
+      "scope": "23 independent oracle cards, one distinct new actual Met Sumerian administrative tablet photograph; contemporary reflection on shared commitments, not a translation or claim of ancient divination. Existing 22 cards same, original 78 Tarot and civilization unchanged.",
+      "evidence": "Sites source 44fa297290f3c8e4e238993f9bc08e02def60cb7; public-review-l86-check.cjs; release-validation-l86.json; existing oracle-l73-sources.json extended. 1243 simulated, 15 SQLite, 12 intake; 316 asset hashes unchanged; one new exact 900x1200 JPEG, SHA256 9478a66ee72d0c010b1f7b39128f1c6fe7c4dcb1a74c69ab1e1e3ec867cd3cdf. Actual desktop gallery image loaded at intrinsic 900x1200, source link and culture shown; synthetic exact offer reveal and collection verified.",
+      "publication": "Sites v80 V5-L86 deployment appgdep_6b3907ef47148191bee34a6f78b471b0 succeeded; same original URL.",
+      "spec_trace": {
+        "architecture": "Independent Oracle 23, rev7, existing source catalog and storage keys.",
+        "ERD": "Synthetic oracle_deck revision constraint extended to 7; no live migration.",
+        "API": "No new network endpoint.",
+        "frontend": "New '泥版之約' unique art and practical criterion; 23-card gallery.",
+        "twin": "Revision6 explicit historical set; revision7 accepts new ID, previous 22 exact; no duplicate artwork bytes."
+      },
+      "research": {
+        "accepted": "Met 327385 Public Domain, 900x1200 displayed rendition exact, object 1988.433.3; https://www.metmuseum.org/art/collection/search/327385",
+        "rejected": [
+          {
+            "object": 325514,
+            "reason": "1200x563 secondary was transcription diagram, not actual object image; actual photo 800x636 not adopted"
+          },
+          {
+            "object": 556985,
+            "reason": "727x555 display below quality target, not downloaded"
+          }
+        ]
+      },
+      "remaining": "Museum display rendition only (not full resolution); real random draw of new card not verified in browser, full independent Tarot editions, mobile and bilingual pending."
     }
   ],
   "next": {
@@ -770,9 +800,10 @@
             "ARC-GOV-026",
             "ARC-GOV-030",
             "ARC-GOV-034",
-            "ARC-GOV-040"
+            "ARC-GOV-040",
+            "ARC-GOV-044"
           ],
-          "next": "22 independent oracle cards published L73; expand only distinct themes. Two genuinely new museum renditions exact rights/hash/visual verified; next object intake pending. New 35-deck historical catalogue index useful only for source discovery; actual independent oracle visual/theme/rights verification still pending. L82 daily local aggregation and same-source civilization derivative reuse published; full 30-item trace in existing next.final_user_checklist_20270102."
+          "next": "22 independent oracle cards published L73; expand only distinct themes. Two genuinely new museum renditions exact rights/hash/visual verified; next object intake pending. New 35-deck historical catalogue index useful only for source discovery; actual independent oracle visual/theme/rights verification still pending. L82 daily local aggregation and same-source civilization derivative reuse published; full 30-item trace in existing next.final_user_checklist_20270102. L86 23 oracle cards, exact 1 new Met Sumerian photograph, rev7 and explicit historical rev6 set, 316 existing assets unchanged; desktop gallery and synthetic reveal verified."
         },
         {
           "id": "B03",
@@ -906,9 +937,10 @@
             "ARC-GOV-040",
             "ARC-GOV-041",
             "ARC-GOV-042",
-            "ARC-GOV-043"
+            "ARC-GOV-043",
+            "ARC-GOV-044"
           ],
-          "next": "Source UID, original/derivative SHA-256, rights record, rollback, historical requirements; no deletion or duplicate regeneration. Real-device test and full historical feature audit. L75 exact early scan/rights/hash retained; reuse verified assets, no re-download; 68 intentionally blocked missing. L81 native nonmodal navigation handoff consolidated, original cat preserved; desktop keyboard verified, no new data/API/assets; actual mobile pending. L82 daily local aggregation and same-source civilization derivative reuse published; full 30-item trace in existing next.final_user_checklist_20270102. L83 archive all 78 color+lineart; 10 Dodal optional third. New Etteilla/Noblet source candidates not ingested, rights and semantic mapping pending. L84 actual desktop synthetic encrypted download/import and wrong-passphrase rejection verified; exact duplicate after normalization has no-write confirmation. Mobile, at-rest encryption and real legacy migration remain open. L85 21 practical context rules; 16 new simulated cases and desktop one-card perfection pressure and blocked follow-up verified. Broader language/phone pending."
+          "next": "Source UID, original/derivative SHA-256, rights record, rollback, historical requirements; no deletion or duplicate regeneration. Real-device test and full historical feature audit. L75 exact early scan/rights/hash retained; reuse verified assets, no re-download; 68 intentionally blocked missing. L81 native nonmodal navigation handoff consolidated, original cat preserved; desktop keyboard verified, no new data/API/assets; actual mobile pending. L82 daily local aggregation and same-source civilization derivative reuse published; full 30-item trace in existing next.final_user_checklist_20270102. L83 archive all 78 color+lineart; 10 Dodal optional third. New Etteilla/Noblet source candidates not ingested, rights and semantic mapping pending. L84 actual desktop synthetic encrypted download/import and wrong-passphrase rejection verified; exact duplicate after normalization has no-write confirmation. Mobile, at-rest encryption and real legacy migration remain open. L85 21 practical context rules; 16 new simulated cases and desktop one-card perfection pressure and blocked follow-up verified. Broader language/phone pending. L86 23 oracle cards, exact 1 new Met Sumerian photograph, rev7 and explicit historical rev6 set, 316 existing assets unchanged; desktop gallery and synthetic reveal verified."
         },
         {
           "id": "B12",
@@ -934,9 +966,10 @@
             "ARC-GOV-040",
             "ARC-GOV-041",
             "ARC-GOV-042",
-            "ARC-GOV-043"
+            "ARC-GOV-043",
+            "ARC-GOV-044"
           ],
-          "next": "L74 shared exact rejection sampling now published and tested; relational backend remains synthetic only; journal encryption and rollback pending. No migration of private data. L81 native nonmodal navigation handoff consolidated, original cat preserved; desktop keyboard verified, no new data/API/assets; actual mobile pending. L82 daily local aggregation and same-source civilization derivative reuse published; full 30-item trace in existing next.final_user_checklist_20270102. L83 archive all 78 color+lineart; 10 Dodal optional third. New Etteilla/Noblet source candidates not ingested, rights and semantic mapping pending. L84 actual desktop synthetic encrypted download/import and wrong-passphrase rejection verified; exact duplicate after normalization has no-write confirmation. Mobile, at-rest encryption and real legacy migration remain open. L85 21 practical context rules; 16 new simulated cases and desktop one-card perfection pressure and blocked follow-up verified. Broader language/phone pending."
+          "next": "L74 shared exact rejection sampling now published and tested; relational backend remains synthetic only; journal encryption and rollback pending. No migration of private data. L81 native nonmodal navigation handoff consolidated, original cat preserved; desktop keyboard verified, no new data/API/assets; actual mobile pending. L82 daily local aggregation and same-source civilization derivative reuse published; full 30-item trace in existing next.final_user_checklist_20270102. L83 archive all 78 color+lineart; 10 Dodal optional third. New Etteilla/Noblet source candidates not ingested, rights and semantic mapping pending. L84 actual desktop synthetic encrypted download/import and wrong-passphrase rejection verified; exact duplicate after normalization has no-write confirmation. Mobile, at-rest encryption and real legacy migration remain open. L85 21 practical context rules; 16 new simulated cases and desktop one-card perfection pressure and blocked follow-up verified. Broader language/phone pending. L86 23 oracle cards, exact 1 new Met Sumerian photograph, rev7 and explicit historical rev6 set, 316 existing assets unchanged; desktop gallery and synthetic reveal verified."
         },
         {
           "id": "B13",
@@ -1112,14 +1145,14 @@
           "topic": "文明信物收藏與獨立神諭",
           "status": "partial",
           "workstream": "B02",
-          "evidence": "22 神諭與文明信物獨立，擴充來源與主題持續。"
+          "evidence": "22 神諭與文明信物獨立，擴充來源與主題持續。 L86 23 independent oracle cards, 1 new exact 900×1200 museum display photograph, 316 unchanged; 1243 simulated/15 SQLite/12 intake, actual gallery verified."
         },
         {
           "number": 20,
           "topic": "三體系不得混淆",
           "status": "published_component",
           "workstream": "B02/B12",
-          "evidence": "78 Tarot 與文明和神諭 ID/抽牌分離、孿生測試。"
+          "evidence": "78 Tarot 與文明和神諭 ID/抽牌分離、孿生測試。 L86 23 independent oracle cards, 1 new exact 900×1200 museum display photograph, 316 unchanged; 1243 simulated/15 SQLite/12 intake, actual gallery verified."
         },
         {
           "number": 21,
@@ -1182,14 +1215,14 @@
           "topic": "授權 UID SHA-256 備份去重",
           "status": "ongoing",
           "workstream": "B11/B14",
-          "evidence": "316 檔案指紋全一致；逐件實際權利與替換還在進行，不刪原件。 L83 78 exact line art archive comparisons, 10 Dodal only; 1214 simulated/15 SQL/12 intake, 316 retained; desktop one three-image sample."
+          "evidence": "316 檔案指紋全一致；逐件實際權利與替換還在進行，不刪原件。 L83 78 exact line art archive comparisons, 10 Dodal only; 1214 simulated/15 SQL/12 intake, 316 retained; desktop one three-image sample. L86 23 independent oracle cards, 1 new exact 900×1200 museum display photograph, 316 unchanged; 1243 simulated/15 SQLite/12 intake, actual gallery verified."
         },
         {
           "number": 30,
           "topic": "完整回歸、正式站整合發布驗收",
           "status": "partial",
           "workstream": "B11/B12/B14",
-          "evidence": "L82 1129 app simulated、15 SQL、12 intake、桌面摘要；外部 E2E/手機/備份移轉仍未通過，不能宣布最終驗收。 L83 78 exact line art archive comparisons, 10 Dodal only; 1214 simulated/15 SQL/12 intake, 316 retained; desktop one three-image sample. L84 1219 simulated/15 SQL/12 intake; desktop actual encrypted file roundtrip synthetic, 316 assets unchanged; external E2E and real legacy migration remain open. L85 1235 simulated/15 SQL/12 intake, 316 preserved, desktop sample."
+          "evidence": "L82 1129 app simulated、15 SQL、12 intake、桌面摘要；外部 E2E/手機/備份移轉仍未通過，不能宣布最終驗收。 L83 78 exact line art archive comparisons, 10 Dodal only; 1214 simulated/15 SQL/12 intake, 316 retained; desktop one three-image sample. L84 1219 simulated/15 SQL/12 intake; desktop actual encrypted file roundtrip synthetic, 316 assets unchanged; external E2E and real legacy migration remain open. L85 1235 simulated/15 SQL/12 intake, 316 preserved, desktop sample. L86 23 independent oracle cards, 1 new exact 900×1200 museum display photograph, 316 unchanged; 1243 simulated/15 SQLite/12 intake, actual gallery verified."
         }
       ],
       "acceptance": "No invented completion percentage. Only close a requirement after source evidence, applicable live and abnormal-flow tests, original asset and rollback preservation. No new project or duplicate specifications."

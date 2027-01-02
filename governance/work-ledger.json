@@ -466,6 +466,23 @@
       },
       "tool_policy": "Use existing local deterministic tooling and Sites/GitHub; no duplicate production app. Replit sandbox only for actual independent capability gap; optional motion-editing/media processing and external collection monitor assessed, not installed; no private data or paid external service without verified scope.",
       "remaining": "Actual device QA, distinct mode-specific historical front assets, complete mobile performance and remaining historical feature gates. Cryptographic sampling is not a prediction accuracy claim. Journal encryption remains pending."
+    },
+    {
+      "id": "ARC-GOV-032",
+      "key": "dodal-early-upload-intake-readonly",
+      "status": "published_partial_research_desktop_preview_verified",
+      "baseline": "Sites v68 V5-L74 4dc188579e06ee5aef3fa882912c7b7178d5c47c",
+      "scope": "V5-L75 Jean Dodal Tarot de Marseille 1701–1715: Commons category API metadata for all 78 exact semantic slots, per-file PD, original revision URL, SHA-1, dimensions. All 78 current metadata associated with later yellow-color removal; use earlier archived original upload versions with patina, uploader cites Gallica (not direct BnF acquisition). Ten files B01–B09 and B11 obtained, byte SHA1 and SHA256 and visual rank verified, source URL; 68 pending due to HTTP 429. Research-only archive comparison on eligible card IDs; no incomplete deck active for draws.",
+      "evidence": "Sites commit e6fbf0f2318d4e765f4864bfc47a8695f2f596ae; dist/card-edition-intake75.json; dist/assets/tarot/dodal-l75; public-review-l75-check.cjs; release-validation-l75.json; corrected intake gate excludes candidate directory from external duplicate baseline, still detects within-edition duplicate. 1025 simulated,15 SQL,12 intake checks; 306 prior asset files byte-identical; 10 new. Real desktop original and historic artwork ID22 both loaded; 68 missing explicitly blocks deck activation.",
+      "publication": "Sites v69 V5-L75 deployment appgdep_6b38ba41cb688191855db4d32740014c succeeded https://arcana-public-review-v41.workspace-882941.chatgpt.site",
+      "spec_trace": {
+        "architecture": "append-only historical edition source and read-only view; 78 canonical IDs unchanged",
+        "ERD": "no schema or stored-record change",
+        "API": "no new network or user data",
+        "frontend": "existing archive study, two versions and reverse orientation",
+        "twin": "1025 sim, 15 SQL, 12 intake; incomplete art blocked"
+      },
+      "remaining": "68 exact archived originals not acquired. Resume only missing manifest slots at responsible rate after limit; verify court identities/Strength vs Justice by meaning; genuine entire-mode independent art not yet achieved; mobile QA pending."
     }
   ],
   "next": {
@@ -497,9 +514,10 @@
           "refs": [
             "ARC-GOV-020",
             "ARC-GOV-023",
-            "ARC-GOV-027"
+            "ARC-GOV-027",
+            "ARC-GOV-032"
           ],
-          "next": "17 event mount styles are differentiated; full independent main illustrations not achieved. Candidate Jean Dodal historical scans: https://commons.wikimedia.org/wiki/Category:Tarot_de_Marseille_-_Jean_Dodal ; per-file license, exact edition, 78 completeness, hash/visual checks, semantic mapping (Strength/Justice by name not number), pilot one mode. British Museum Conver reproduction CC BY-NC-SA 4.0 not preferred for unrestricted use. M01 high-resolution record explicitly notes 2026 color correction; inspect uncorrected original scan and each exact file before selecting. https://commons.wikimedia.org/wiki/File:Jean_Dodal_M01.jpg L71 78-slot semantic map + technical preflight committed; Wikimedia HTTP 429; no actual new scan. Event-card comparison verified in desktop preview."
+          "next": "L75 78 exact metadata and archived-original source URLs, 10 verified historical images (B01–B09/B11) now read-only in archive; remaining 68 blocked by HTTP 429. Resume missing entries using dist/card-edition-intake75.json and corrected technical gate; validate all visual mappings including Strength/Justice and court ranks, then pilot one full independent mode. Other 17 mounts not full separate illustrations."
         },
         {
           "id": "B02",
@@ -624,9 +642,10 @@
             "ARC-GOV-027",
             "ARC-GOV-028",
             "ARC-GOV-030",
-            "ARC-GOV-031"
+            "ARC-GOV-031",
+            "ARC-GOV-032"
           ],
-          "next": "Source UID, original/derivative SHA-256, rights record, rollback, historical requirements; no deletion or duplicate regeneration. Real-device test and full historical feature audit."
+          "next": "Source UID, original/derivative SHA-256, rights record, rollback, historical requirements; no deletion or duplicate regeneration. Real-device test and full historical feature audit. L75 exact early scan/rights/hash retained; reuse verified assets, no re-download; 68 intentionally blocked missing."
         },
         {
           "id": "B12",
@@ -640,7 +659,8 @@
             "ARC-GOV-027",
             "ARC-GOV-028",
             "ARC-GOV-030",
-            "ARC-GOV-031"
+            "ARC-GOV-031",
+            "ARC-GOV-032"
           ],
           "next": "L74 shared exact rejection sampling now published and tested; relational backend remains synthetic only; journal encryption and rollback pending. No migration of private data."
         },
@@ -667,7 +687,8 @@
             "ARC-GOV-027",
             "ARC-GOV-028",
             "ARC-GOV-030",
-            "ARC-GOV-031"
+            "ARC-GOV-031",
+            "ARC-GOV-032"
           ],
           "next": "Existing GitHub ledger/Sites/source and deterministic tests first; use Replit for independently justified sandbox, Page/Template only for existing or requested reusable reference; external motion/editing and museum-monitor tools assessed, no automatic new subscriptions or media generation."
         }

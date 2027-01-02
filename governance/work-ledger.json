@@ -627,6 +627,23 @@
         "twin": "Seven added simulated checks, desktop keyboard acceptance, SHA-256 historical preservation."
       },
       "remaining": "Mobile actual touch, screen reader and real-device FPS; Replit private E2E runtime still pending. Other window reported 10 HTTP 502 E2E results, synthetic preview only, not independently verified here. Feedback schedule enabled, 21:13 no_update; no new send evidence, two pairs remain unresolved."
+    },
+    {
+      "id": "ARC-GOV-040",
+      "key": "final-30-scope-daily-ledger-and-civilization-art-resolution",
+      "status": "published_desktop_daily_verified",
+      "baseline": "Sites v75 V5-L81 6bcef366c8c36f71765a193de5e9856aab30ae8c",
+      "scope": "User's final 30-item consolidation supersedes older English deferral; preserve all original project decisions. L82 introduces read-only seven Taiwan civil dates with daily Tarot, civilization and distinct revealed event sessions, direct Atlas route; five eligible civilization museum scenes resolve to existing 1080 variants on both reveal UI paths. Prior diary high-res CSS was already implemented and remains unchanged.",
+      "evidence": "Sites source d9016225e3eb2a80f260101f738dffc84a6e00dc; public-review-l82-check.cjs; release-validation-l82.json. 1129 simulated cumulative, 15 SQL, 12 intake, 316 assets unchanged; 222 raster images dimensional triage (55 <=625 long edge, 102 626–1199, 65 >=1200), not visual quality certification. Preview daily expanded showed seven dates across 2026/27, actual existing fixture history totals 3/1/3, Atlas route focus and existing 435909-2400 CSS verified. Eligible civilization resolver paths verified by exact source hashes in simulation, not actual browser. Replit public folder still only favicon.svg/robots.txt; candidate-previews.tsx is synthetic, no img tags. No duplicate Replit agent task.",
+      "publication": "Sites v76 V5-L82 deployment appgdep_6b3901ba76d08191835784f84a96e7de succeeded; display title corrected to stable The Book of Arcana｜哥德秘典, URL unchanged.",
+      "spec_trace": {
+        "architecture": "Read-only local canonical ledger projection; source asset resolver reused.",
+        "ERD": "No schema or new persistence; date grouping and distinct sessionId.",
+        "API": "No new API.",
+        "frontend": "Optional collapsed seven-day count and date table; direct existing Atlas route; no luck score or streak.",
+        "twin": "12 added simulated checks including date boundary, event distinct count, no state writes, existing exact source hashes."
+      },
+      "remaining": "Full 30 scope still open as per per-item trace; real phone/desktop eligible art verification, Replit E2E, full at-rest/legacy migration, complete art rights and bilingual coverage not accepted."
     }
   ],
   "next": {
@@ -638,17 +655,15 @@
       "B05 production anonymous feedback receipt",
       "B06 real encrypted legacy export/import, retain old site",
       "B07–B12 parallel priorities per consolidated backlog",
-      "B13 English explicitly deferred",
+      "B13 complete zh-Hant/en switch newly requested in final 30 scope; staged after core safety but no longer deferred",
       "B14 living ledger governance"
     ],
-    "release_gate": "V5-L81 Sites v75 published; source 6bcef366c8c36f71765a193de5e9856aab30ae8c, 1117 simulated, 15 SQL, 12 intake, 316 asset files hash-identical, actual desktop keyboard verified; real mobile/screen reader pending. V5-L80 v74 published, source dd7687e75f196a0561c7f26ba373d8c0fc523e94, 1110 simulated, 15 SQL, 12 intake, 316 preserved. V5-L79 v73 remains published; B05 production browser-to-relay D1 and first Gmail inbox verified; new QA sent to both existing recipients, 11/13 eligible historical+new pairs have sent evidence. Existing schedule resumed, first scheduled run pending; Replit runtime timeout. V5-L79 Sites v73 published; source ab2316c049e23ece4bfe502da14ced7fbb18c106; 1099 simulation, 15 SQL, 12 intake, 316 assets hash-identical. New restore selection/cancellation checks use actual Node WebCrypto; isolated browser connection refused, browser file-picker roundtrip pending. V5-L78 Sites v72 published; source bbff47f22569339fb5588bd65a3d745047dbb148; 1091 app simulation, 15 SQL, 12 intake, 316 prior assets hash-identical. Desktop oracle keyboard reveal/reset and rotor 1.76s verified in candidate; real phone and full live mode matrix pending. V5-L77 Sites v71 published; 1062 simulation, 15 synthetic SQL, 12 intake, 316 exact prior assets; browser two-turn synthetic dialogue observed. V5-L76 Sites v70 deployed successfully; source 87a45023444760bff82c5cfc14fafbb770dbc1b6; 1039 simulated checks incl actual Node WebCrypto, 15 synthetic SQL, 12 intake, 316 existing media identical. Desktop controls/invalid password guard observed; actual browser encrypted file and real phone QA pending. V5-L72 Sites v66 published; 1000 simulation, 15 SQL, 12 intake, 304 assets unchanged; actual desktop two-turn preview and public homepage checked. V5-L71 Sites v65 published; source c983517acac6beb5697c1ed3d80637e1de140cee; 975 simulation, 15 SQL and 12 intake checks; 304 assets byte-identical; desktop comparison preview and public homepage verified. V5-L70 Sites v64 published; 20 independent oracle (78 canonical Tarot unchanged), 974 cumulative simulation, 15 SQL, 304 exact media assets; desktop gallery verified. V5-L69 v63 published; 959 cumulative simulation, 15 synthetic SQL, 304 assets exact, desktop oracle motion verified. V5-L68 Sites v62 published; 912 simulation checks and 15 synthetic SQL checks; all 303 legacy assets unchanged; exact user-provided portrait added; desktop portrait/daily/oracle sample verified; V5-L67 published; 18 oracle, 78 original Tarot, 20 backs and 17 distinct event face compositions. Full separately licensed primary art per mode pending; actual mobile and old diary migration pending. Desktop oracle backup export/import and duplicate-safe merge independently verified.",
+    "release_gate": "V5-L82 Sites v76 published, source d9016225e3eb2a80f260101f738dffc84a6e00dc, 1129 cumulative simulated, 15 SQL, 12 intake, 316 unchanged assets. Daily panel desktop verified; same-origin user storage untouched. V5-L81 Sites v75 published; source 6bcef366c8c36f71765a193de5e9856aab30ae8c, 1117 simulated, 15 SQL, 12 intake, 316 asset files hash-identical, actual desktop keyboard verified; real mobile/screen reader pending. V5-L80 v74 published, source dd7687e75f196a0561c7f26ba373d8c0fc523e94, 1110 simulated, 15 SQL, 12 intake, 316 preserved. V5-L79 v73 remains published; B05 production browser-to-relay D1 and first Gmail inbox verified; new QA sent to both existing recipients, 11/13 eligible historical+new pairs have sent evidence. Existing schedule resumed, first scheduled run pending; Replit runtime timeout. V5-L79 Sites v73 published; source ab2316c049e23ece4bfe502da14ced7fbb18c106; 1099 simulation, 15 SQL, 12 intake, 316 assets hash-identical. New restore selection/cancellation checks use actual Node WebCrypto; isolated browser connection refused, browser file-picker roundtrip pending. V5-L78 Sites v72 published; source bbff47f22569339fb5588bd65a3d745047dbb148; 1091 app simulation, 15 SQL, 12 intake, 316 prior assets hash-identical. Desktop oracle keyboard reveal/reset and rotor 1.76s verified in candidate; real phone and full live mode matrix pending. V5-L77 Sites v71 published; 1062 simulation, 15 synthetic SQL, 12 intake, 316 exact prior assets; browser two-turn synthetic dialogue observed. V5-L76 Sites v70 deployed successfully; source 87a45023444760bff82c5cfc14fafbb770dbc1b6; 1039 simulated checks incl actual Node WebCrypto, 15 synthetic SQL, 12 intake, 316 existing media identical. Desktop controls/invalid password guard observed; actual browser encrypted file and real phone QA pending. V5-L72 Sites v66 published; 1000 simulation, 15 SQL, 12 intake, 304 assets unchanged; actual desktop two-turn preview and public homepage checked. V5-L71 Sites v65 published; source c983517acac6beb5697c1ed3d80637e1de140cee; 975 simulation, 15 SQL and 12 intake checks; 304 assets byte-identical; desktop comparison preview and public homepage verified. V5-L70 Sites v64 published; 20 independent oracle (78 canonical Tarot unchanged), 974 cumulative simulation, 15 SQL, 304 exact media assets; desktop gallery verified. V5-L69 v63 published; 959 cumulative simulation, 15 synthetic SQL, 304 assets exact, desktop oracle motion verified. V5-L68 Sites v62 published; 912 simulation checks and 15 synthetic SQL checks; all 303 legacy assets unchanged; exact user-provided portrait added; desktop portrait/daily/oracle sample verified; V5-L67 published; 18 oracle, 78 original Tarot, 20 backs and 17 distinct event face compositions. Full separately licensed primary art per mode pending; actual mobile and old diary migration pending. Desktop oracle backup export/import and duplicate-safe merge independently verified.",
     "governance": "Maintain incrementally.",
-    "deferred": [
-      "ARC-GOV-016 full English localization switch, explicitly not now"
-    ],
+    "deferred": [],
     "consolidated": {
       "date": "2027-01-02",
-      "basis": "current conversation + previous Arcana conversation retrieved summary + fresh living ledger + Sites v64 verified publication; V5-L71 Sites v65 publication and desktop comparison verified.; v66 publication and two-turn preview verified.; user-directed other development-window handoff, V4 PDF rechecked, Replit code inspected, exact GitHub candidate checks and Replit crypto demonstration tests independently executed locally, V5-L76 v70 published; L77 V71 published, four additional contextual rules and alternative historical source discovery.; V5-L78 v72 published, density-aware ceremony and desktop oracle interaction tested.; L79 v73 published, safe restore selection and cancellation.; production feedback real receipt and connected inbox verified; original hourly schedule reactivated after explicit approval. V5-L81 published v75 after adapting latest Moonyue navigation handoff and correcting manifest; both earlier ZIPs inspected.",
+      "basis": "current conversation + previous Arcana conversation retrieved summary + fresh living ledger + Sites v64 verified publication; V5-L71 Sites v65 publication and desktop comparison verified.; v66 publication and two-turn preview verified.; user-directed other development-window handoff, V4 PDF rechecked, Replit code inspected, exact GitHub candidate checks and Replit crypto demonstration tests independently executed locally, V5-L76 v70 published; L77 V71 published, four additional contextual rules and alternative historical source discovery.; V5-L78 v72 published, density-aware ceremony and desktop oracle interaction tested.; L79 v73 published, safe restore selection and cancellation.; production feedback real receipt and connected inbox verified; original hourly schedule reactivated after explicit approval. V5-L81 published v75 after adapting latest Moonyue navigation handoff and correcting manifest; both earlier ZIPs inspected. Latest user final 30-item consolidation, L82 deployment and desktop preview verified; Replit direct file checks as above.",
       "workstreams": [
         {
           "id": "B01",
@@ -678,9 +693,10 @@
             "ARC-GOV-023",
             "ARC-GOV-026",
             "ARC-GOV-030",
-            "ARC-GOV-034"
+            "ARC-GOV-034",
+            "ARC-GOV-040"
           ],
-          "next": "22 independent oracle cards published L73; expand only distinct themes. Two genuinely new museum renditions exact rights/hash/visual verified; next object intake pending. New 35-deck historical catalogue index useful only for source discovery; actual independent oracle visual/theme/rights verification still pending."
+          "next": "22 independent oracle cards published L73; expand only distinct themes. Two genuinely new museum renditions exact rights/hash/visual verified; next object intake pending. New 35-deck historical catalogue index useful only for source discovery; actual independent oracle visual/theme/rights verification still pending. L82 daily local aggregation and same-source civilization derivative reuse published; full 30-item trace in existing next.final_user_checklist_20270102."
         },
         {
           "id": "B03",
@@ -710,9 +726,10 @@
             "ARC-GOV-025",
             "ARC-GOV-031",
             "ARC-GOV-035",
-            "ARC-GOV-039"
+            "ARC-GOV-039",
+            "ARC-GOV-040"
           ],
-          "next": "L78 duration profiles and reduced motion/rest optimization deployed; desktop oracle keyboard reveal/reset focus and rotor 1.76s verified. 17 spread simulated profile checks. Continue true phone touch/FPS, live keyboard matrix of daily/civilization/event, scene transition and card finishes. No portrait upload, reuse original art. L81 native nonmodal navigation handoff consolidated, original cat preserved; desktop keyboard verified, no new data/API/assets; actual mobile pending."
+          "next": "L78 duration profiles and reduced motion/rest optimization deployed; desktop oracle keyboard reveal/reset focus and rotor 1.76s verified. 17 spread simulated profile checks. Continue true phone touch/FPS, live keyboard matrix of daily/civilization/event, scene transition and card finishes. No portrait upload, reuse original art. L81 native nonmodal navigation handoff consolidated, original cat preserved; desktop keyboard verified, no new data/API/assets; actual mobile pending. L82 daily local aggregation and same-source civilization derivative reuse published; full 30-item trace in existing next.final_user_checklist_20270102."
         },
         {
           "id": "B05",
@@ -746,9 +763,10 @@
           "refs": [
             "ARC-GOV-024",
             "ARC-GOV-005",
-            "ARC-GOV-039"
+            "ARC-GOV-039",
+            "ARC-GOV-040"
           ],
-          "next": "L68 user portrait exact and subject-focused; preserve other originals and cat; refine paper, pen feel, book-cover/card-back distinct, date history, card collection and personal letters. Further visual checks. L81 native nonmodal navigation handoff consolidated, original cat preserved; desktop keyboard verified, no new data/API/assets; actual mobile pending."
+          "next": "L68 user portrait exact and subject-focused; preserve other originals and cat; refine paper, pen feel, book-cover/card-back distinct, date history, card collection and personal letters. Further visual checks. L81 native nonmodal navigation handoff consolidated, original cat preserved; desktop keyboard verified, no new data/API/assets; actual mobile pending. L82 daily local aggregation and same-source civilization derivative reuse published; full 30-item trace in existing next.final_user_checklist_20270102."
         },
         {
           "id": "B08",
@@ -806,9 +824,10 @@
             "ARC-GOV-036",
             "ARC-GOV-037",
             "ARC-GOV-038",
-            "ARC-GOV-039"
+            "ARC-GOV-039",
+            "ARC-GOV-040"
           ],
-          "next": "Source UID, original/derivative SHA-256, rights record, rollback, historical requirements; no deletion or duplicate regeneration. Real-device test and full historical feature audit. L75 exact early scan/rights/hash retained; reuse verified assets, no re-download; 68 intentionally blocked missing. L81 native nonmodal navigation handoff consolidated, original cat preserved; desktop keyboard verified, no new data/API/assets; actual mobile pending."
+          "next": "Source UID, original/derivative SHA-256, rights record, rollback, historical requirements; no deletion or duplicate regeneration. Real-device test and full historical feature audit. L75 exact early scan/rights/hash retained; reuse verified assets, no re-download; 68 intentionally blocked missing. L81 native nonmodal navigation handoff consolidated, original cat preserved; desktop keyboard verified, no new data/API/assets; actual mobile pending. L82 daily local aggregation and same-source civilization derivative reuse published; full 30-item trace in existing next.final_user_checklist_20270102."
         },
         {
           "id": "B12",
@@ -830,19 +849,21 @@
             "ARC-GOV-036",
             "ARC-GOV-037",
             "ARC-GOV-038",
-            "ARC-GOV-039"
+            "ARC-GOV-039",
+            "ARC-GOV-040"
           ],
-          "next": "L74 shared exact rejection sampling now published and tested; relational backend remains synthetic only; journal encryption and rollback pending. No migration of private data. L81 native nonmodal navigation handoff consolidated, original cat preserved; desktop keyboard verified, no new data/API/assets; actual mobile pending."
+          "next": "L74 shared exact rejection sampling now published and tested; relational backend remains synthetic only; journal encryption and rollback pending. No migration of private data. L81 native nonmodal navigation handoff consolidated, original cat preserved; desktop keyboard verified, no new data/API/assets; actual mobile pending. L82 daily local aggregation and same-source civilization derivative reuse published; full 30-item trace in existing next.final_user_checklist_20270102."
         },
         {
           "id": "B13",
-          "priority": "P2",
+          "priority": "P1",
           "topic": "英文模式",
-          "status": "deferred_user_requested",
+          "status": "pending_user_reactivated",
           "refs": [
-            "ARC-GOV-016"
+            "ARC-GOV-016",
+            "ARC-GOV-040"
           ],
-          "next": "Not now; later complete zh-Hant/en switch, all reachable UI/messages, no diary translation or ID changes."
+          "next": "Latest final 30-point instruction explicitly requests complete zh-Hant/en; prior defer superseded. Build catalog and reachable UI/card/reading translation with stable IDs, no private journal translation; do not claim partial switches complete."
         },
         {
           "id": "B14",
@@ -865,11 +886,228 @@
             "ARC-GOV-036",
             "ARC-GOV-037",
             "ARC-GOV-038",
-            "ARC-GOV-039"
+            "ARC-GOV-039",
+            "ARC-GOV-040"
           ],
-          "next": "Existing GitHub ledger/Sites/source and deterministic tests first; use Replit for independently justified sandbox, Page/Template only for existing or requested reusable reference; external motion/editing and museum-monitor tools assessed, no automatic new subscriptions or media generation. Existing Replit external QA inspected and consolidated; resume actual private runtime acceptance when reachable, compare exact SHA, HTTP response and cache/full bypass/temp cleanup. Local 3 exact candidate checks and 4 copied demo tests passed independently. L79 Replit source available, no public publish status, Agent actual runtime acceptance timed out; continue private runtime only. Existing feedback relay reused, user-authorized original schedule resumed. L81 native nonmodal navigation handoff consolidated, original cat preserved; desktop keyboard verified, no new data/API/assets; actual mobile pending."
+          "next": "Existing GitHub ledger/Sites/source and deterministic tests first; use Replit for independently justified sandbox, Page/Template only for existing or requested reusable reference; external motion/editing and museum-monitor tools assessed, no automatic new subscriptions or media generation. Existing Replit external QA inspected and consolidated; resume actual private runtime acceptance when reachable, compare exact SHA, HTTP response and cache/full bypass/temp cleanup. Local 3 exact candidate checks and 4 copied demo tests passed independently. L79 Replit source available, no public publish status, Agent actual runtime acceptance timed out; continue private runtime only. Existing feedback relay reused, user-authorized original schedule resumed. L81 native nonmodal navigation handoff consolidated, original cat preserved; desktop keyboard verified, no new data/API/assets; actual mobile pending. L82 daily local aggregation and same-source civilization derivative reuse published; full 30-item trace in existing next.final_user_checklist_20270102."
         }
       ]
+    },
+    "final_user_checklist_20270102": {
+      "source": "Latest user final consolidation instruction; exact numbering and existing workstream links; published_component denotes verified existing component, not final acceptance.",
+      "items": [
+        {
+          "number": 1,
+          "topic": "全站 UI/UX、配置與共用元件",
+          "status": "partial",
+          "workstream": "B04",
+          "evidence": "既有暗金共用樣式與墨月導航；仍需全路由檢查、共用元件一致性及真機。"
+        },
+        {
+          "number": 2,
+          "topic": "按鈕、字體、邊框、花邊、光影、動畫與操作",
+          "status": "partial",
+          "workstream": "B04",
+          "evidence": "已具共用樣式、44px 操作、密度感知揭牌；細節及手機驗收待完成。"
+        },
+        {
+          "number": 3,
+          "topic": "低畫質盤點及高解析替換",
+          "status": "partial",
+          "workstream": "B01/B02/B11",
+          "evidence": "222 raster decoded; 55 long edge <=625, 102 626–1199, 65 >=1200；非畫質認證。L82 五件同源高解析文明信物解析；其他實際大幅顯示與授權仍待查。"
+        },
+        {
+          "number": 4,
+          "topic": "首頁、封面、封底、書脊",
+          "status": "partial",
+          "workstream": "B04/B07",
+          "evidence": "既有五面古書及館藏裝幀；完整審美驗收待做。"
+        },
+        {
+          "number": 5,
+          "topic": "書封與塔羅牌背獨立",
+          "status": "published_component",
+          "workstream": "B01/B04",
+          "evidence": "既有書封、每日、事件、文明、神諭獨立設計；全模式正面另有未完成工作。"
+        },
+        {
+          "number": 6,
+          "topic": "78 張牌與收藏冊",
+          "status": "published_component",
+          "workstream": "B01/B07",
+          "evidence": "78 正典已在站、可讀原始色牌；獨立全套新卡面仍待完成。"
+        },
+        {
+          "number": 7,
+          "topic": "七種牌陣、動畫與歷史",
+          "status": "partial",
+          "workstream": "B04/B11",
+          "evidence": "已有含歷史在內 17 事件牌陣設定，抽牌保留；真機完整模式待測。"
+        },
+        {
+          "number": 8,
+          "topic": "每日塔羅與占卜整合",
+          "status": "published_component",
+          "workstream": "B04",
+          "evidence": "合併頁保留文明信物獨立收藏。"
+        },
+        {
+          "number": 9,
+          "topic": "每日占卜量化面板",
+          "status": "published_component",
+          "workstream": "B04/B12",
+          "evidence": "L82 七日實際紀錄；不計運勢或簽到。"
+        },
+        {
+          "number": 10,
+          "topic": "事件細膩追問回應",
+          "status": "partial",
+          "workstream": "B03",
+          "evidence": "L80 多重主題與結果辨識；語句樣本持續擴充。"
+        },
+        {
+          "number": 11,
+          "topic": "心箋古典裝幀、翻頁收藏",
+          "status": "partial",
+          "workstream": "B07",
+          "evidence": "既有手札、原頁、翻閱；審美及真機驗收待完成。"
+        },
+        {
+          "number": 12,
+          "topic": "本機手札持久化、離線、備份",
+          "status": "partial",
+          "workstream": "B06",
+          "evidence": "既有持久化及可選加密匯出；實際舊手札遷移與瀏覽器完整檔案復原待驗。"
+        },
+        {
+          "number": 13,
+          "topic": "跨年度年曆歷史",
+          "status": "published_component",
+          "workstream": "B07",
+          "evidence": "跨年選擇及日期索引；L82 七日期跨年測試。"
+        },
+        {
+          "number": 14,
+          "topic": "十二星座歷史圖騰",
+          "status": "partial",
+          "workstream": "B09",
+          "evidence": "現有歷史星圖 Bevis atlas；逐圖復核與圖騰歷史比對。"
+        },
+        {
+          "number": 15,
+          "topic": "十二星宮、星盤與古典藝術",
+          "status": "partial",
+          "workstream": "B09",
+          "evidence": "原入口、互動、圖源保留；逐項驗收。"
+        },
+        {
+          "number": 16,
+          "topic": "歲月航圖本人照片",
+          "status": "published_component",
+          "workstream": "B07",
+          "evidence": "L68 原始人像檔與 CSS 人物主體裁切，L82 未動；真機再驗。"
+        },
+        {
+          "number": 17,
+          "topic": "守書人角色精緻化",
+          "status": "partial",
+          "workstream": "B07/B10",
+          "evidence": "現有已核准肖像、旁白；角色情境融合持續。"
+        },
+        {
+          "number": 18,
+          "topic": "墨月陪伴互動",
+          "status": "published_component",
+          "workstream": "B04/B10",
+          "evidence": "L81 七路非模態導覽與原有互動保全，桌面鍵盤已驗。"
+        },
+        {
+          "number": 19,
+          "topic": "文明信物收藏與獨立神諭",
+          "status": "partial",
+          "workstream": "B02",
+          "evidence": "22 神諭與文明信物獨立，擴充來源與主題持續。"
+        },
+        {
+          "number": 20,
+          "topic": "三體系不得混淆",
+          "status": "published_component",
+          "workstream": "B02/B12",
+          "evidence": "78 Tarot 與文明和神諭 ID/抽牌分離、孿生測試。"
+        },
+        {
+          "number": 21,
+          "topic": "但丁神曲、九章",
+          "status": "partial",
+          "workstream": "B10",
+          "evidence": "九章歷史玩法保留、文學短箋；整體世界觀融合仍待驗。"
+        },
+        {
+          "number": 22,
+          "topic": "西方三聖及中世紀哲學",
+          "status": "partial",
+          "workstream": "B10",
+          "evidence": "既有文學哲思點綴，完整史料及語境復核。"
+        },
+        {
+          "number": 23,
+          "topic": "音樂、女聲聖歌、各場域",
+          "status": "partial",
+          "workstream": "B08",
+          "evidence": "既有合法錄音來源與各場域，逐曲權利/播放驗收；不生成新音樂。"
+        },
+        {
+          "number": 24,
+          "topic": "揭牌音效光影情緒轉場",
+          "status": "partial",
+          "workstream": "B04/B08",
+          "evidence": "L68/L78 儀式共用、動畫及音量轉場；真機 FPS /實際聲音測試。"
+        },
+        {
+          "number": 25,
+          "topic": "匿名回饋與 Gmail",
+          "status": "partial",
+          "workstream": "B05",
+          "evidence": "已確認正式收件及首個 Gmail；排程啟用，兩筆送達證據待確認。"
+        },
+        {
+          "number": 26,
+          "topic": "全站繁中英文雙語",
+          "status": "pending_user_reactivated",
+          "workstream": "B13",
+          "evidence": "最新最終指令納入英文；取消原先延後，需字串目錄、兩語覆蓋及不翻譯私人手札。"
+        },
+        {
+          "number": 27,
+          "topic": "精簡控制和文字",
+          "status": "partial",
+          "workstream": "B03/B04",
+          "evidence": "既有折疊、非模態導航、近七日紀錄預設收起；全站 UX 測試。"
+        },
+        {
+          "number": 28,
+          "topic": "手機平板桌面響應",
+          "status": "partial",
+          "workstream": "B04",
+          "evidence": "CSS 響應與大部分桌面實測；真機手機、平板及螢幕閱讀器未完成。"
+        },
+        {
+          "number": 29,
+          "topic": "授權 UID SHA-256 備份去重",
+          "status": "ongoing",
+          "workstream": "B11/B14",
+          "evidence": "316 檔案指紋全一致；逐件實際權利與替換還在進行，不刪原件。"
+        },
+        {
+          "number": 30,
+          "topic": "完整回歸、正式站整合發布驗收",
+          "status": "partial",
+          "workstream": "B11/B12/B14",
+          "evidence": "L82 1129 app simulated、15 SQL、12 intake、桌面摘要；外部 E2E/手機/備份移轉仍未通過，不能宣布最終驗收。"
+        }
+      ],
+      "acceptance": "No invented completion percentage. Only close a requirement after source evidence, applicable live and abnormal-flow tests, original asset and rollback preservation. No new project or duplicate specifications."
     }
   }
 }

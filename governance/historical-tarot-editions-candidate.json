@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "status": "research_candidate_only",
+  "baseline": {
+    "site": "V5-L72 per governance ledger, source not accessible through this GitHub branch",
+    "legacy_spec": "docs/ARCANA-V2.0-BETA01.md",
+    "legacy_card_count": 78,
+    "canonical_ids": "unverified_against_current_site"
+  },
+  "collections": [
+    {
+      "key": "visconti_sforza",
+      "name": "Visconti-Sforza",
+      "institutions": [
+        "The Metropolitan Museum of Art",
+        "Morgan Library & Museum",
+        "Accademia Carrara"
+      ],
+      "object_ids": [],
+      "rights_status": "object_level_review_required",
+      "artwork_status": "not_imported"
+    },
+    {
+      "key": "sola_busca",
+      "name": "Sola Busca",
+      "institutions": [
+        "Pinacoteca di Brera"
+      ],
+      "object_ids": [],
+      "rights_status": "object_level_review_required",
+      "artwork_status": "not_imported"
+    }
+  ],
+  "mapping_policy": {
+    "slots": 78,
+    "card_ids": "read_from_authoritative_site_before_binding",
+    "no_placeholder_art_activation": true,
+    "allow_missing_historical_cards": true,
+    "orientation": "preserve_existing_canonical_upright_reversed_interpretation",
+    "provenance_fields": [
+      "institution",
+      "object_id",
+      "object_url",
+      "image_url",
+      "rights_evidence",
+      "image_sha256",
+      "existing_asset_uid",
+      "reviewer_status"
+    ],
+    "join_policy": "no inferred one_to_one artwork mapping"
+  },
+  "gates": [
+    "authoritative_site_source_read",
+    "canonical_78_ids_verified",
+    "object_level_rights_verified",
+    "asset_hash_and_visual_dedup",
+    "reversible_frontend_pilot",
+    "regression_and_real_device_review"
+  ]
+}

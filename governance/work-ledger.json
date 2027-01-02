@@ -350,6 +350,23 @@
       },
       "publication": "Sites v65 V5-L71 commit c983517acac6beb5697c1ed3d80637e1de140cee; deployment appgdep_6b38797b2b3c81918f665c7294a76706 succeeded; live browser title and footer verified https://arcana-public-review-v41.workspace-882941.chatgpt.site",
       "remaining": "Actual independent scans/license verification and per-mode pilot; real mobile QA; B05 Gmail receipt; B06 actual legacy encrypted export/import; preserve all other workstreams; B13 deferred."
+    },
+    {
+      "id": "ARC-GOV-028",
+      "key": "contextual-evidence-consent-repair-and-question-logic",
+      "status": "source_pushed_preview_verified_publication_pending",
+      "baseline": "Sites v65 V5-L71 c983517acac6beb5697c1ed3d80637e1de140cee",
+      "scope": "V5-L72 practical rules 10→14: conflicting evidence, broken promises, apology/repair, pressured consent; each fact/challenge/action/observable criteria/done/blocked path. Initial question NFKC validation, explicit topic priority and negation handling, prediction guard for unverified hidden motivations and employment outcome, uncertain progression separate from improvement. Same 78 Tarot and 20 oracle, no added controls or stored raw input.",
+      "evidence": "Sites commit 6aed344e2f4e32fa7049b6d8b660c26b665ca4cb; dist/arcana-app.js; public-review-l72-check.cjs; release-validation-l72.json. 1000 cumulative simulated checks, 15 SQL synthetic checks, 12 art intake checks, 304 old asset files byte-identical. Desktop preview synthetic two-turn evidence/uncertainty conversation verified.",
+      "spec_trace": {
+        "architecture": "additive local deterministic counsel; conditional evidence not prediction",
+        "ERD": "unchanged; no persisted question or dialogue rules",
+        "API": "no network extension; existing ephemeral chat contract",
+        "frontend": "same question/input and reply surface; preserves listening and safety precedence",
+        "twin": "1000 simulation, 15 SQL, 12 intake"
+      },
+      "publication": "Candidate source pushed, Sites save/deploy in progress. Last verified production v65.",
+      "remaining": "Rule-based not comprehensive natural-language understanding; real-device QA, independent actual art, expansion of oracle and B05/06 untouched. B13 deferred."
     }
   ],
   "next": {
@@ -364,7 +381,7 @@
       "B13 English explicitly deferred",
       "B14 living ledger governance"
     ],
-    "release_gate": "V5-L71 Sites v65 published; source c983517acac6beb5697c1ed3d80637e1de140cee; 975 simulation, 15 SQL and 12 intake checks; 304 assets byte-identical; desktop comparison preview and public homepage verified. V5-L70 Sites v64 published; 20 independent oracle (78 canonical Tarot unchanged), 974 cumulative simulation, 15 SQL, 304 exact media assets; desktop gallery verified. V5-L69 v63 published; 959 cumulative simulation, 15 synthetic SQL, 304 assets exact, desktop oracle motion verified. V5-L68 Sites v62 published; 912 simulation checks and 15 synthetic SQL checks; all 303 legacy assets unchanged; exact user-provided portrait added; desktop portrait/daily/oracle sample verified; V5-L67 published; 18 oracle, 78 original Tarot, 20 backs and 17 distinct event face compositions. Full separately licensed primary art per mode pending; actual mobile and old diary migration pending. Desktop oracle backup export/import and duplicate-safe merge independently verified.",
+    "release_gate": "V5-L72 source 6aed344e2f4e32fa7049b6d8b660c26b665ca4cb pushed; 1000 simulation and 15 SQL and 12 intake passed; publication pending. V5-L71 Sites v65 published; source c983517acac6beb5697c1ed3d80637e1de140cee; 975 simulation, 15 SQL and 12 intake checks; 304 assets byte-identical; desktop comparison preview and public homepage verified. V5-L70 Sites v64 published; 20 independent oracle (78 canonical Tarot unchanged), 974 cumulative simulation, 15 SQL, 304 exact media assets; desktop gallery verified. V5-L69 v63 published; 959 cumulative simulation, 15 synthetic SQL, 304 assets exact, desktop oracle motion verified. V5-L68 Sites v62 published; 912 simulation checks and 15 synthetic SQL checks; all 303 legacy assets unchanged; exact user-provided portrait added; desktop portrait/daily/oracle sample verified; V5-L67 published; 18 oracle, 78 original Tarot, 20 backs and 17 distinct event face compositions. Full separately licensed primary art per mode pending; actual mobile and old diary migration pending. Desktop oracle backup export/import and duplicate-safe merge independently verified.",
     "governance": "Maintain incrementally.",
     "deferred": [
       "ARC-GOV-016 full English localization switch, explicitly not now"
@@ -410,9 +427,10 @@
             "ARC-GOV-010",
             "ARC-GOV-011",
             "ARC-GOV-012",
-            "ARC-GOV-026"
+            "ARC-GOV-026",
+            "ARC-GOV-028"
           ],
-          "next": "10 contextual rules + progress criteria; continue question intent, ambiguity, negation, conflict, evidence and source differentiation; no predictions about others; real conversation sampling."
+          "next": "10 contextual rules + progress criteria; continue question intent, ambiguity, negation, conflict, evidence and source differentiation; no predictions about others; real conversation sampling. L72 14 concrete practical rules and explicit uncertainty guard implemented and desktop preview verified; real conversational breadth and mobile pending."
         },
         {
           "id": "B04",
@@ -502,7 +520,8 @@
             "ARC-GOV-008",
             "ARC-GOV-022",
             "ARC-GOV-026",
-            "ARC-GOV-027"
+            "ARC-GOV-027",
+            "ARC-GOV-028"
           ],
           "next": "Source UID, original/derivative SHA-256, rights record, rollback, historical requirements; no deletion or duplicate regeneration. Real-device test and full historical feature audit."
         },
@@ -515,7 +534,8 @@
             "ARC-GOV-007",
             "ARC-GOV-008",
             "ARC-GOV-026",
-            "ARC-GOV-027"
+            "ARC-GOV-027",
+            "ARC-GOV-028"
           ],
           "next": "Source-trace incremental only; production public site is local-only; relational backend remains synthetic candidate; verify privacy, auth, migration and contracts before production."
         },
@@ -539,7 +559,8 @@
             "ARC-GOV-008",
             "ARC-GOV-025",
             "ARC-GOV-026",
-            "ARC-GOV-027"
+            "ARC-GOV-027",
+            "ARC-GOV-028"
           ],
           "next": "Use one living ledger; retrieve source and release, no redundant documents. GitHub/connected tools; external AI only when capability gap and rights/cost/privacy verified."
         }

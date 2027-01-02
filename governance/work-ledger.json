@@ -232,17 +232,28 @@
         "frontend": "fresh-only flip, keyboard focus, 44px targets, reduced motion, contextual actions and attribution"
       },
       "publication": "Sites V5-L66 v60 commit 27b9ad6fa941b305ebd48144e40d524ee1fd47ca; deployment appgdep_6b3833cf77a88191a96b56f2c40457d9 succeeded; desktop preview verified; real phone and actual backup file import/export pending."
+    },
+    {
+      "id": "ARC-GOV-022",
+      "key": "museum-source-research-and-oracle-pilot",
+      "status": "research_verified_integration_blocked",
+      "baseline": "Sites V5-L66 v60 / 27b9ad6fa941b305ebd48144e40d524ee1fd47ca",
+      "scope": "22 object/collection sources from 5 institutions; 19 individually checked public-domain/open-access object labels; 3 research-only (Getty 2, LOC 1). Four provisional reflection themes with observable actions, no assigned card IDs or production integration.",
+      "evidence": "governance/museum-candidates-20270102.json",
+      "blocker": "Sites source workflow failed TLS certificate verification (self-signed certificate in certificate chain); no source checkout, testing or new release this turn. Template capture deferred for same reason.",
+      "acceptance": "Select exact rendition, verify rights and SHA-256, compare to existing 303 site assets and 16 oracle themes, test old/current backup and no journal mutation before release."
     }
   ],
   "next": {
     "priority": [
+      "ARC-GOV-022 restore authenticated Sites checkout without bypassing TLS; reconcile candidate art with live asset manifest, then pilot oracle themes",
       "continue oracle context quality and expansion by distinct theme; validate real backup files",
       "ARC-GOV-006 historical art diversity",
       "ARC-GOV-003 remaining provenance",
       "real-device and old journal export validation",
       "ARC-GOV-007 production backend only with privacy and migration verification"
     ],
-    "release_gate": "V5-L66 published; independent 16-card oracle and 16 evidence criteria. 78 original Tarot and 20 distinct backs preserved, 303 assets unchanged. Verify real mobile, backup file exchange and historical provenance. English and front differentiation deferred.",
+    "release_gate": "V5-L66 remains published, confirmed by Sites status. V5-L67 research-only candidate: 22 source records, 19 label-verified, 3 rights pending, 4 provisional themes; actual asset import, full regressions, real-device and production deployment not performed.",
     "governance": "Maintain incrementally.",
     "deferred": [
       "ARC-GOV-016 full English localization switch, explicitly not now",

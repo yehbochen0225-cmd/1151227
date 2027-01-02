@@ -396,14 +396,25 @@
         "frontend": "Reuse current Tarot and celestial entry points, no extra mandatory inputs",
         "twin": "Synthetic fixture and rollback tests required"
       },
-      "next": "Acquire authoritative Sites source via accessible site tooling or export; inspect canonical card IDs and actual existing assets; then exact image rights and hashes. No production change.",
+      "next": "Read authoritative Sites V5-L72 runtime source, verify actual shuffle and 78 IDs, then stage integration patch; do not deploy before full regression.",
       "evidence": "governance/hermetic-24-sector-candidate.json; 24 contiguous 15-degree records, 6 source examples unverified, 18 pending; GitHub commit 32e371b29ddd114b8b8dddad0d9d6a588a7b1174; governance/historical-tarot-editions-candidate.json museum source review commit 7b3fc7747465907bfcc2bccf60381a6c38fb5322",
       "historical_edition_candidate": "governance/historical-tarot-editions-candidate.json",
       "historical_edition_status": "institutional_catalog_evidence_added_image_rights_and_live_ids_pending",
       "current_source_gap": "GitHub docs/ARCANA-V2.0-BETA01.md confirms 78-card legacy contract, but latest V5-L72 Sites source is distinct and not fetched; do not assume same canonical IDs.",
       "candidate_gate": "governance/check-historical-tarot-editions.cjs",
       "candidate_gate_status": "file_committed_not_node_executed; connector-side seven invariant checks passed against fetched candidate JSON",
-      "current_site_status": "Public HTML V5-L72 observed; interactive JS/source and real mobile tests unavailable in this session"
+      "current_site_status": "Public HTML V5-L72 observed; interactive JS/source and real mobile tests unavailable in this session",
+      "shuffle_candidate": {
+        "source": "GitHub branch index.html uses DECK m0..m21 and s0-0..s3-13; shuffleCards uses modulo Uint32; current deployed Sites not confirmed",
+        "files": [
+          "governance/secure-tarot-shuffle.cjs",
+          "governance/check-secure-tarot-shuffle.cjs"
+        ],
+        "status": "candidate_unit_test_passed_local_reconstruction",
+        "test_environment": "Node.js v22.16.0; GitHub connector-read content manually reconstructed into local files; network unavailable for byte-level fetch",
+        "test_scope": "rejection sampling, invalid bounds, 78-card permutation and immutability, orientation, empty deck",
+        "integration": "none; preserve deterministic daily card and live site"
+      }
     }
   ],
   "next": {

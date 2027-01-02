@@ -294,6 +294,28 @@
       },
       "publication": "Sites v62 V5-L68 commit 5262d192a0ab1f7a81cf92867b130c4194741dbb; deployment appgdep_6b3873ff1c3081919f930077eb41e645 succeeded; https://arcana-public-review-v41.workspace-882941.chatgpt.site",
       "remaining": "Real-device performance and full event-mode visual testing; independent main art, lawful external assets, historical diary migration and feedback validation remain pending."
+    },
+    {
+      "id": "ARC-GOV-025",
+      "key": "cinematic-ritual-choreography-and-animation-tool-evaluation",
+      "status": "published_simulation_desktop_oracle_verified",
+      "baseline": "V5-L68 Sites v62 5262d192a0ab1f7a81cf92867b130c4194741dbb",
+      "scope": "All fresh card reveals in 4 families (daily, civilization standalone and inline, 17 event profiles, independent oracle) share finite 1900ms card turn with 2850ms atmosphere, progressive deal and late ink. Sky reading and chart have distinct entry palette and atmosphere, no card fiction. Oracle reset now re-enters ceremony. Preserve reduced motion, replay suppression and all 304 previous assets exact. No new network/media, no new audio, no storage change.",
+      "evidence": "Sites public-review-l69-check.cjs, release-validation-l69.json; 959 cumulative simulation, 15 synthetic SQL tests; desktop preview old event, oracle back/face/late ink, reset; no real-phone validation.",
+      "spec_trace": {
+        "architecture": "presentation-only state and reusable finite layered CSS",
+        "ERD": "unchanged",
+        "API": "unchanged",
+        "frontend": "4 card families + celestial scene, no extra steps",
+        "twin": "15 synthetic SQL tests, no migration"
+      },
+      "tool_evaluation": {
+        "Runway": "available plugin; video generation, workflow and estimate cost; not connected; suggested; no portrait or private data transferred",
+        "Kling": "available plugin; not connected; candidate only",
+        "decision": "native interactive runtime now, possible short scenic animation pilot after confirmed connection and privacy/cost/rights review"
+      },
+      "publication": "Sites v63 V5-L69 commit 5b6f975233e39b60f51f4e4a182cfaa2354231b9; deployment appgdep_6b38755e481881919f4680b504510763 succeeded; https://arcana-public-review-v41.workspace-882941.chatgpt.site",
+      "remaining": "Actual phone FPS, multi-card visual coverage, scenic AI pilot only if authorized and connected; all earlier art/provenance/migration tasks retained."
     }
   ],
   "next": {
@@ -306,7 +328,7 @@
       "real-device and old journal export validation",
       "ARC-GOV-007 production backend only with privacy and migration verification"
     ],
-    "release_gate": "V5-L68 Sites v62 published; 912 simulation checks and 15 synthetic SQL checks; all 303 legacy assets unchanged; exact user-provided portrait added; desktop portrait/daily/oracle sample verified; V5-L67 published; 18 oracle, 78 original Tarot, 20 backs and 17 distinct event face compositions. Full separately licensed primary art per mode pending; actual mobile and old diary migration pending. Desktop oracle backup export/import and duplicate-safe merge independently verified.",
+    "release_gate": "V5-L69 v63 published; 959 cumulative simulation, 15 synthetic SQL, 304 assets exact, desktop oracle motion verified. V5-L68 Sites v62 published; 912 simulation checks and 15 synthetic SQL checks; all 303 legacy assets unchanged; exact user-provided portrait added; desktop portrait/daily/oracle sample verified; V5-L67 published; 18 oracle, 78 original Tarot, 20 backs and 17 distinct event face compositions. Full separately licensed primary art per mode pending; actual mobile and old diary migration pending. Desktop oracle backup export/import and duplicate-safe merge independently verified.",
     "governance": "Maintain incrementally.",
     "deferred": [
       "ARC-GOV-016 full English localization switch, explicitly not now"

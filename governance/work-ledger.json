@@ -214,9 +214,10 @@
     {
       "id": "ARC-GOV-020",
       "key": "distinct-front-art-editions-per-mode",
-      "status": "deferred_user_requested",
-      "scope": "Future front differentiation by mode/spread. Map 78 canonical card IDs to separately licensed visual variants, preserving original upright/reversed meanings, archive art and historical records; use unified dark refined antique style, Rococo, Baroque, Gothic, Renaissance, jewelry inlays and patina. Evaluate a pilot per mode then expand without duplication or arbitrary renaming. Preserve daily/oracle/civilization identities. No implementation this release. L66 discovered historical overlap: oracle 織律 front and daily Tarot back share historical artwork 450716.webp; retain archival evidence and resolve during front differentiation, not arbitrary replacement.",
-      "priority": "after back stability and existing core work; incremental"
+      "status": "published_phase1_composed_editions_partial",
+      "scope": "Future front differentiation by mode/spread. Map 78 canonical card IDs to separately licensed visual variants, preserving original upright/reversed meanings, archive art and historical records; use unified dark refined antique style, Rococo, Baroque, Gothic, Renaissance, jewelry inlays and patina. Evaluate a pilot per mode then expand without duplication or arbitrary renaming. Preserve daily/oracle/civilization identities. No implementation this release. L66 discovered historical overlap: oracle 織律 front and daily Tarot back share historical artwork 450716.webp; retain archival evidence and resolve during front differentiation, not arbitrary replacement. User explicitly reactivated front differentiation. L67 daily full-color, 17 event 1922 archival engraving compositions; separate civilization/oracle mounts. Underlying line art and some decoration shared; full independent 78-illustration sets per mode pending. Weave/daily back collision corrected via Met bookbinding 451736; original asset and meaning preserved.",
+      "priority": "continue incremental separately licensed front art; verify 78 mappings per new set",
+      "evidence": "Sites dist/card-front-profiles67.json, public-review-l67-check.cjs, release-validation-l67.json"
     },
     {
       "id": "ARC-GOV-021",
@@ -236,28 +237,43 @@
     {
       "id": "ARC-GOV-022",
       "key": "museum-source-research-and-oracle-pilot",
-      "status": "research_verified_integration_blocked",
+      "status": "research_verified_integration_pending",
       "baseline": "Sites V5-L66 v60 / 27b9ad6fa941b305ebd48144e40d524ee1fd47ca",
       "scope": "22 object/collection sources from 5 institutions; 19 individually checked public-domain/open-access object labels; 3 research-only (Getty 2, LOC 1). Four provisional reflection themes with observable actions, no assigned card IDs or production integration.",
       "evidence": "governance/museum-candidates-20270102.json",
-      "blocker": "Sites source workflow failed TLS certificate verification (self-signed certificate in certificate chain); no source checkout, testing or new release this turn. Template capture deferred for same reason.",
+      "blocker": "Sites source workflow failed TLS certificate verification (self-signed certificate in certificate chain); no source checkout, testing or new release this turn. Template capture deferred for same reason. Subsequent L67 source checkout restored with official CA configuration; candidate research not integrated in L67, preserve for next increment.",
       "acceptance": "Select exact rendition, verify rights and SHA-256, compare to existing 303 site assets and 16 oracle themes, test old/current backup and no journal mutation before release."
+    },
+    {
+      "id": "ARC-GOV-023",
+      "key": "front-edition-pilot-and-oracle-revision4",
+      "status": "published_simulation_desktop_sample_verified",
+      "scope": "18 oracle cards revision 4 (conflict/de-escalation, sustained effort/method), individual action and criteria, contextual challenge. Reused existing public-domain museum records; 303 assets unchanged. 17 event front mode profiles with 1922 engraving, distinct mount color/shape/composition (same underlying 78 line illustrations), color daily and separate civilization/oracle mounts; corrected oracle weave/daily back collision and retained old asset. All 18 oracle fronts distinct from all 20 backs; other historical artwork overlaps may remain. 884 cumulative simulated checks incl. 2652 front orientation/mode mappings; 15 synthetic SQL checks; desktop reversed one-card sample.",
+      "baseline": "V5-L66 / 27b9ad6fa941b305ebd48144e40d524ee1fd47ca",
+      "evidence": "Sites dist/card-front-profiles67.json, dist/oracle61-catalog.json, oracle67-schema.sql, oracle67-twin-check.py, public-review-l67-check.cjs, release-validation-l67.json",
+      "spec_trace": {
+        "architecture": "fixed art resolver by spread ID, no gameplay or canonical ID changes",
+        "ERD": "oracle revision4 with stable IDs, source and art revision metadata, no live schema migration",
+        "API": "same local reveal contract, strict backup revisions1–4",
+        "frontend": "mode-specific face mount, original color study view, source attribution and 44px targets"
+      },
+      "publication": "Sites V5-L67 v61 commit ffcf5a32a921fca4948d72a46e28e8b3c1b95fe9; deployment appgdep_6b38711095708191b4a0824098e80106 succeeded; real device and backup file checks pending."
     }
   ],
   "next": {
     "priority": [
-      "ARC-GOV-022 restore authenticated Sites checkout without bypassing TLS; reconcile candidate art with live asset manifest, then pilot oracle themes",
-      "continue oracle context quality and expansion by distinct theme; validate real backup files",
+      "ARC-GOV-020 independent main illustrations per mode, staged verified historic deck procurement",
+      "ARC-GOV-022 reconcile 22 candidate source records with L67 before integration",
+      "continue distinct oracle topics and context quality",
       "ARC-GOV-006 historical art diversity",
       "ARC-GOV-003 remaining provenance",
       "real-device and old journal export validation",
       "ARC-GOV-007 production backend only with privacy and migration verification"
     ],
-    "release_gate": "V5-L66 remains published, confirmed by Sites status. V5-L67 research-only candidate: 22 source records, 19 label-verified, 3 rights pending, 4 provisional themes; actual asset import, full regressions, real-device and production deployment not performed.",
+    "release_gate": "V5-L67 published; 18 oracle, 78 original Tarot, 20 backs and 17 distinct event face compositions. Full separately licensed primary art per mode pending; actual mobile and backup file testing pending.",
     "governance": "Maintain incrementally.",
     "deferred": [
-      "ARC-GOV-016 full English localization switch, explicitly not now",
-      "ARC-GOV-020 distinct front editions, later"
+      "ARC-GOV-016 full English localization switch, explicitly not now"
     ]
   }
 }

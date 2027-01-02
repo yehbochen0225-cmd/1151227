@@ -1,0 +1,18 @@
+'use strict';
+const assert=require('node:assert/strict');
+const {secureIndex,secureShuffle,secureOrientation}=require('./secure-tarot-shuffle.cjs');
+const sequence=(values)=>{let i=0;return out=>{out[0]=values[i++];if(i>values.length)throw Error('test entropy exhausted')}};
+assert.equal(secureIndex(3,sequence([0xffffffff,5])),2,'reject 2^32-1 before reducing modulo 3');
+assert.equal(secureIndex(1,sequence([0xffffffff])),0);
+assert.equal(secureIndex(0x100000000,sequence([0xffffffff])),0xffffffff);
+for(const bad of [0,-1,1.5,NaN,Infinity,0x100000001])assert.throws(()=>secureIndex(bad,sequence([1])),RangeError);
+assert.throws(()=>secureIndex(2,null),/CSPRNG unavailable/);
+const original=Array.from({length:78},(_,i)=>'card-'+i);
+const shuffled=secureShuffle(original,out=>{out[0]=0});
+assert.equal(shuffled.length,78);
+assert.deepEqual(new Set(shuffled),new Set(original));
+assert.deepEqual(original,Array.from({length:78},(_,i)=>'card-'+i),'original deck untouched');
+assert.equal(secureOrientation(sequence([0])),false);
+assert.equal(secureOrientation(sequence([1])),true);
+assert.deepEqual(secureShuffle([],sequence([])),[]);
+console.log('PASS: rejection sampling, edge cases, 78-card permutation, original immutability, orientation');

@@ -520,6 +520,29 @@
       },
       "notebooklm_v4": "User-supplied Master Handoff v4 PDF 2 pages reread. Retain custom 24x15° not traditional decans; six mappings source examples unverified, eighteen not supplied; two historic collections research only until exact object rights/UID/mapping; narrative Dante stages pending; CSPRNG L74 live; zero GPU/60 FPS unmeasured, pre-rendered visual motion only with rights. AES-GCM backup milestone achieved, on-device journal encryption migration remains NOT done.",
       "remaining": "Real browser encrypted download/import using disposable synthetic fixture; real-device compatibility/performance; actual Replit remote build/API/force-run/cache/runtime cleanup observation; real legacy export reconciliation before decommission; existing independent mode art gaps (Dodal 10/78, retry only missing after rate limit), museum exact rights, oracle, interpretation, ritual, sound, feedback, zodiac, narrative; English deferred. External tools assessed; GitHub existing + Replit first, no unnecessary new projects or paid subscriptions."
+    },
+    {
+      "id": "ARC-GOV-034",
+      "key": "specific-context-and-followup-logic-plus-historical-source-discovery",
+      "status": "published_desktop_two_turn_verified",
+      "baseline": "Sites v70 V5-L76 87a45023444760bff82c5cfc14fafbb770dbc1b6",
+      "scope": "Resolve next bounded B03 increment: four additional context rules, 18 total. Role clarification, family autonomy, repeated conflict and limits on helping. Each has distinct observation, direct constructive challenge, practical step, progress evidence and failed/blocked followup. Explicit negations filtered while absence of security feeling or other actual resources is retained. Failed progress is not treated as positive; uncertain progress stays uncertain. No new mandatory input, no new persistence. Existing crisis/health/finance/listening/boundaries remain prioritized.",
+      "evidence": "Sites source bb743f0f1bb7503fe0b7c224a9d6258c75ade34b; public-review-l77-check.cjs; release-validation-l77.json. 1062 cumulative simulated checks (23 added), 15 synthetic SQL and 12 intake; 316 old media SHA256 byte-identical, no additions. Desktop preview two-turn actual help-limits and failed attempt advice confirmed; synthetic text only.",
+      "publication": "Sites v71 V5-L77 deposition appgdep_6b38bd4f6ab4819198b9d344b432cf87 succeeded https://arcana-public-review-v41.workspace-882941.chatgpt.site",
+      "spec_trace": {
+        "architecture": "Shared deterministic practical context and conversation continuity, no new infrastructure.",
+        "ERD": "No changes to canonical IDs, session storage or saved journal; raw questions/counsel state remain ephemeral.",
+        "API": "No new network APIs; same local rule matching and followup state contracts.",
+        "frontend": "Existing event and followup interface, criteria integrated without new fields.",
+        "twin": "23 new synthetic cases for four context rules, negation, actual unsuccessful outcome, mixed priorities, safety/listening, correction and preservation; actual two-turn desktop preview."
+      },
+      "research": {
+        "scope": "B01/B02/B11 alternate historical deck discovery paths; no acquisition or change to art.",
+        "institutional_catalog": "BnF indexed bibliography https://catalogue.bnf.fr/ark:/12148/cb40918567t confirms Jean Dodal, Lyon, 1701–1715, 78 hand-colored woodcuts; direct web open failed; direct scan candidate https://gallica.bnf.fr/ark:/12148/btv1b10537343h corroborated by third-party metadata but not opened/validated as exact scan.",
+        "licence": "https://gallica.bnf.fr/accueil/fr/html/conditions-dutilisation-de-gallica distinguishes attributed non-commercial reuse vs commercial licence; exact image rights and project future reuse must be verified before acquisition or activation. No assumption that Commons metadata settles the institutional conditions.",
+        "discovery_index": "https://huggingface.co/datasets/foolmade/historical-tarot-decks — 35 rows of historical catalogue metadata (CSV/JSON), CC BY 4.0, use as discovery only; not an image dataset or proof of image rights. Verify each original institution, UID/hash, semantic mapping and rights. Existing 10/78 portfolio untouched; 68 missing not yet imported, no repeated bulk downloads."
+      },
+      "remaining": "Real mobile and broader language variation validation; all other streams remain pending/partial, including rights-verified independent fronts, oracle expansion, ritual animations, journal at-rest/roundtrip, verified end-to-end feedback, Replit runtime, historical audio and bilingual deferred."
     }
   ],
   "next": {
@@ -534,14 +557,14 @@
       "B13 English explicitly deferred",
       "B14 living ledger governance"
     ],
-    "release_gate": "V5-L76 Sites v70 deployed successfully; source 87a45023444760bff82c5cfc14fafbb770dbc1b6; 1039 simulated checks incl actual Node WebCrypto, 15 synthetic SQL, 12 intake, 316 existing media identical. Desktop controls/invalid password guard observed; actual browser encrypted file and real phone QA pending. V5-L72 Sites v66 published; 1000 simulation, 15 SQL, 12 intake, 304 assets unchanged; actual desktop two-turn preview and public homepage checked. V5-L71 Sites v65 published; source c983517acac6beb5697c1ed3d80637e1de140cee; 975 simulation, 15 SQL and 12 intake checks; 304 assets byte-identical; desktop comparison preview and public homepage verified. V5-L70 Sites v64 published; 20 independent oracle (78 canonical Tarot unchanged), 974 cumulative simulation, 15 SQL, 304 exact media assets; desktop gallery verified. V5-L69 v63 published; 959 cumulative simulation, 15 synthetic SQL, 304 assets exact, desktop oracle motion verified. V5-L68 Sites v62 published; 912 simulation checks and 15 synthetic SQL checks; all 303 legacy assets unchanged; exact user-provided portrait added; desktop portrait/daily/oracle sample verified; V5-L67 published; 18 oracle, 78 original Tarot, 20 backs and 17 distinct event face compositions. Full separately licensed primary art per mode pending; actual mobile and old diary migration pending. Desktop oracle backup export/import and duplicate-safe merge independently verified.",
+    "release_gate": "V5-L77 Sites v71 published; 1062 simulation, 15 synthetic SQL, 12 intake, 316 exact prior assets; browser two-turn synthetic dialogue observed. V5-L76 Sites v70 deployed successfully; source 87a45023444760bff82c5cfc14fafbb770dbc1b6; 1039 simulated checks incl actual Node WebCrypto, 15 synthetic SQL, 12 intake, 316 existing media identical. Desktop controls/invalid password guard observed; actual browser encrypted file and real phone QA pending. V5-L72 Sites v66 published; 1000 simulation, 15 SQL, 12 intake, 304 assets unchanged; actual desktop two-turn preview and public homepage checked. V5-L71 Sites v65 published; source c983517acac6beb5697c1ed3d80637e1de140cee; 975 simulation, 15 SQL and 12 intake checks; 304 assets byte-identical; desktop comparison preview and public homepage verified. V5-L70 Sites v64 published; 20 independent oracle (78 canonical Tarot unchanged), 974 cumulative simulation, 15 SQL, 304 exact media assets; desktop gallery verified. V5-L69 v63 published; 959 cumulative simulation, 15 synthetic SQL, 304 assets exact, desktop oracle motion verified. V5-L68 Sites v62 published; 912 simulation checks and 15 synthetic SQL checks; all 303 legacy assets unchanged; exact user-provided portrait added; desktop portrait/daily/oracle sample verified; V5-L67 published; 18 oracle, 78 original Tarot, 20 backs and 17 distinct event face compositions. Full separately licensed primary art per mode pending; actual mobile and old diary migration pending. Desktop oracle backup export/import and duplicate-safe merge independently verified.",
     "governance": "Maintain incrementally.",
     "deferred": [
       "ARC-GOV-016 full English localization switch, explicitly not now"
     ],
     "consolidated": {
       "date": "2027-01-02",
-      "basis": "current conversation + previous Arcana conversation retrieved summary + fresh living ledger + Sites v64 verified publication; V5-L71 Sites v65 publication and desktop comparison verified.; v66 publication and two-turn preview verified.; user-directed other development-window handoff, V4 PDF rechecked, Replit code inspected, exact GitHub candidate checks and Replit crypto demonstration tests independently executed locally, V5-L76 v70 published",
+      "basis": "current conversation + previous Arcana conversation retrieved summary + fresh living ledger + Sites v64 verified publication; V5-L71 Sites v65 publication and desktop comparison verified.; v66 publication and two-turn preview verified.; user-directed other development-window handoff, V4 PDF rechecked, Replit code inspected, exact GitHub candidate checks and Replit crypto demonstration tests independently executed locally, V5-L76 v70 published; L77 V71 published, four additional contextual rules and alternative historical source discovery.",
       "workstreams": [
         {
           "id": "B01",
@@ -552,9 +575,10 @@
             "ARC-GOV-020",
             "ARC-GOV-023",
             "ARC-GOV-027",
-            "ARC-GOV-032"
+            "ARC-GOV-032",
+            "ARC-GOV-034"
           ],
-          "next": "L75 78 exact metadata and archived-original source URLs, 10 verified historical images (B01–B09/B11) now read-only in archive; remaining 68 blocked by HTTP 429. Resume missing entries using dist/card-edition-intake75.json and corrected technical gate; validate all visual mappings including Strength/Justice and court ranks, then pilot one full independent mode. Other 17 mounts not full separate illustrations."
+          "next": "L75 78 exact metadata and archived-original source URLs, 10 verified historical images (B01–B09/B11) now read-only in archive; remaining 68 blocked by HTTP 429. Resume missing entries using dist/card-edition-intake75.json and corrected technical gate; validate all visual mappings including Strength/Justice and court ranks, then pilot one full independent mode. Other 17 mounts not full separate illustrations. BnF bibliographic record cb40918567t confirms complete original deck; Gallica scan ARK candidate unverified; rights conditions differ by non-commercial/commercial use. 35-entry historical metadata discovery index identified, not artwork licence. Reuse existing 10 verified images; only missing slots after gate."
         },
         {
           "id": "B02",
@@ -569,9 +593,10 @@
             "ARC-GOV-022",
             "ARC-GOV-023",
             "ARC-GOV-026",
-            "ARC-GOV-030"
+            "ARC-GOV-030",
+            "ARC-GOV-034"
           ],
-          "next": "22 independent oracle cards published L73; expand only distinct themes. Two genuinely new museum renditions exact rights/hash/visual verified; next object intake pending."
+          "next": "22 independent oracle cards published L73; expand only distinct themes. Two genuinely new museum renditions exact rights/hash/visual verified; next object intake pending. New 35-deck historical catalogue index useful only for source discovery; actual independent oracle visual/theme/rights verification still pending."
         },
         {
           "id": "B03",
@@ -583,9 +608,10 @@
             "ARC-GOV-011",
             "ARC-GOV-012",
             "ARC-GOV-026",
-            "ARC-GOV-028"
+            "ARC-GOV-028",
+            "ARC-GOV-034"
           ],
-          "next": "10 contextual rules + progress criteria; continue question intent, ambiguity, negation, conflict, evidence and source differentiation; no predictions about others; real conversation sampling. L72 14 concrete practical rules and explicit uncertainty guard implemented and desktop preview verified; real conversational breadth and mobile pending."
+          "next": "L77 18 practical rules now published, including responsibility, family boundary, recurring conflict and help limits; 23 new checks and real two-turn desktop test. Continue ambiguous language, mixed issues, broad sampling and real mobile; do not claim prediction."
         },
         {
           "id": "B04",
@@ -682,7 +708,8 @@
             "ARC-GOV-030",
             "ARC-GOV-031",
             "ARC-GOV-032",
-            "ARC-GOV-033"
+            "ARC-GOV-033",
+            "ARC-GOV-034"
           ],
           "next": "Source UID, original/derivative SHA-256, rights record, rollback, historical requirements; no deletion or duplicate regeneration. Real-device test and full historical feature audit. L75 exact early scan/rights/hash retained; reuse verified assets, no re-download; 68 intentionally blocked missing."
         },
@@ -700,7 +727,8 @@
             "ARC-GOV-030",
             "ARC-GOV-031",
             "ARC-GOV-032",
-            "ARC-GOV-033"
+            "ARC-GOV-033",
+            "ARC-GOV-034"
           ],
           "next": "L74 shared exact rejection sampling now published and tested; relational backend remains synthetic only; journal encryption and rollback pending. No migration of private data."
         },
@@ -729,7 +757,8 @@
             "ARC-GOV-030",
             "ARC-GOV-031",
             "ARC-GOV-032",
-            "ARC-GOV-033"
+            "ARC-GOV-033",
+            "ARC-GOV-034"
           ],
           "next": "Existing GitHub ledger/Sites/source and deterministic tests first; use Replit for independently justified sandbox, Page/Template only for existing or requested reusable reference; external motion/editing and museum-monitor tools assessed, no automatic new subscriptions or media generation. Existing Replit external QA inspected and consolidated; resume actual private runtime acceptance when reachable, compare exact SHA, HTTP response and cache/full bypass/temp cleanup. Local 3 exact candidate checks and 4 copied demo tests passed independently."
         }

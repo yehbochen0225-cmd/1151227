@@ -241,13 +241,18 @@
       "baseline": "Sites V5-L66 v60 / 27b9ad6fa941b305ebd48144e40d524ee1fd47ca",
       "scope": "22 object/collection sources from 5 institutions; 19 individually checked public-domain/open-access object labels; 3 research-only (Getty 2, LOC 1). Four provisional reflection themes with observable actions, no assigned card IDs or production integration.",
       "evidence": "governance/museum-candidates-20270102.json",
-      "blocker": "Sites source workflow failed TLS certificate verification (self-signed certificate in certificate chain); no source checkout, testing or new release this turn. Template capture deferred for same reason. Subsequent L67 source checkout restored with official CA configuration; candidate research not integrated in L67, preserve for next increment.",
-      "acceptance": "Select exact rendition, verify rights and SHA-256, compare to existing 303 site assets and 16 oracle themes, test old/current backup and no journal mutation before release."
+      "blocker": "TLS checkout restored using official CA; exact source image downloads, source rights, hashes and visual comparison still pending.",
+      "acceptance": "Select exact rendition, verify rights and SHA-256, compare to existing 303 site assets and 18 oracle themes, test old/current backup and no journal mutation before release.",
+      "reconciliation": {
+        "source": "Sites V5-L67 commit ffcf5a32a921fca4948d72a46e28e8b3c1b95fe9",
+        "candidateSourceIdScan": "39 JSON manifests; MET:684184 already in museum-v5 and card-back-profiles65; 21 candidates no exact object-ID hit, not proof of byte/visual uniqueness",
+        "oracleThemes": "Information gap proposed for future distinct pilot; selection/trade-off, recovery/space, viewpoint exchange overlap existing themes and need revision rather than duplication."
+      }
     },
     {
       "id": "ARC-GOV-023",
       "key": "front-edition-pilot-and-oracle-revision4",
-      "status": "published_simulation_desktop_sample_verified",
+      "status": "published_simulation_desktop_sample_backup_roundtrip_verified",
       "scope": "18 oracle cards revision 4 (conflict/de-escalation, sustained effort/method), individual action and criteria, contextual challenge. Reused existing public-domain museum records; 303 assets unchanged. 17 event front mode profiles with 1922 engraving, distinct mount color/shape/composition (same underlying 78 line illustrations), color daily and separate civilization/oracle mounts; corrected oracle weave/daily back collision and retained old asset. All 18 oracle fronts distinct from all 20 backs; other historical artwork overlaps may remain. 884 cumulative simulated checks incl. 2652 front orientation/mode mappings; 15 synthetic SQL checks; desktop reversed one-card sample.",
       "baseline": "V5-L66 / 27b9ad6fa941b305ebd48144e40d524ee1fd47ca",
       "evidence": "Sites dist/card-front-profiles67.json, dist/oracle61-catalog.json, oracle67-schema.sql, oracle67-twin-check.py, public-review-l67-check.cjs, release-validation-l67.json",
@@ -257,20 +262,34 @@
         "API": "same local reveal contract, strict backup revisions1–4",
         "frontend": "mode-specific face mount, original color study view, source attribution and 44px targets"
       },
-      "publication": "Sites V5-L67 v61 commit ffcf5a32a921fca4948d72a46e28e8b3c1b95fe9; deployment appgdep_6b38711095708191b4a0824098e80106 succeeded; real device and backup file checks pending."
+      "publication": "Sites V5-L67 v61 commit ffcf5a32a921fca4948d72a46e28e8b3c1b95fe9; deployment appgdep_6b38711095708191b4a0824098e80106 succeeded; desktop real-file oracle round-trip independently verified; real phone and legacy diary migration pending.",
+      "independent_recheck": {
+        "version": "V5-L67 / Sites v61",
+        "commit": "ffcf5a32a921fca4948d72a46e28e8b3c1b95fe9",
+        "deployment": "appgdep_6b38711095708191b4a0824098e80106 succeeded",
+        "source_scope": "18 independent cards (revision 4), two additions; no original media changes; existing 303 assets retained",
+        "retested": {
+          "simulated": 884,
+          "synthetic_sql": 15,
+          "front_mappings": 2652,
+          "asset_files_unchanged": 303
+        },
+        "browser_preview": "Desktop: gallery 18 entries with source links; actual downloaded collection backup loaded via file picker; duplicate-safe merge yielded 0 new, 1 existing, 0 failed. Preview-only existing test collection; no production diary or old migration tested.",
+        "remaining": "Actual phone, old encrypted diary migration, independently illustrated front artwork, external asset import, production feedback fresh send/receive test."
+      }
     }
   ],
   "next": {
     "priority": [
       "ARC-GOV-020 independent main illustrations per mode, staged verified historic deck procurement",
-      "ARC-GOV-022 reconcile 22 candidate source records with L67 before integration",
+      "ARC-GOV-022 next: exact image rendition selection, rights/hash/visual checks; 1 existing object ID, 21 no exact match; refine overlapping oracle themes",
       "continue distinct oracle topics and context quality",
       "ARC-GOV-006 historical art diversity",
       "ARC-GOV-003 remaining provenance",
       "real-device and old journal export validation",
       "ARC-GOV-007 production backend only with privacy and migration verification"
     ],
-    "release_gate": "V5-L67 published; 18 oracle, 78 original Tarot, 20 backs and 17 distinct event face compositions. Full separately licensed primary art per mode pending; actual mobile and backup file testing pending.",
+    "release_gate": "V5-L67 published; 18 oracle, 78 original Tarot, 20 backs and 17 distinct event face compositions. Full separately licensed primary art per mode pending; actual mobile and old diary migration pending. Desktop oracle backup export/import and duplicate-safe merge independently verified.",
     "governance": "Maintain incrementally.",
     "deferred": [
       "ARC-GOV-016 full English localization switch, explicitly not now"

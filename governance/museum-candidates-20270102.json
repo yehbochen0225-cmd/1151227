@@ -15,7 +15,7 @@
       "review_status": "object_label_verified",
       "asset_sha256": null,
       "installed": false,
-      "duplicate_check": "pending_against_current_site_registry"
+      "duplicate_check": "existing_object_id_confirmed_in_museum-v5_and_card-back-profiles65; reuse existing file"
     },
     {
       "uid": "MET:470306",
@@ -28,7 +28,7 @@
       "review_status": "object_label_verified",
       "asset_sha256": null,
       "installed": false,
-      "duplicate_check": "pending_against_current_site_registry"
+      "duplicate_check": "no_exact_object_id_found_in_39_L67_JSON_manifests; hash_and_visual_check_pending"
     },
     {
       "uid": "MET:470309",
@@ -41,7 +41,7 @@
       "review_status": "object_label_verified",
       "asset_sha256": null,
       "installed": false,
-      "duplicate_check": "pending_against_current_site_registry"
+      "duplicate_check": "no_exact_object_id_found_in_39_L67_JSON_manifests; hash_and_visual_check_pending"
     },
     {
       "uid": "MET:467524",
@@ -54,7 +54,7 @@
       "review_status": "object_label_verified",
       "asset_sha256": null,
       "installed": false,
-      "duplicate_check": "pending_against_current_site_registry"
+      "duplicate_check": "no_exact_object_id_found_in_39_L67_JSON_manifests; hash_and_visual_check_pending"
     },
     {
       "uid": "MET:58276",
@@ -67,7 +67,7 @@
       "review_status": "object_label_verified",
       "asset_sha256": null,
       "installed": false,
-      "duplicate_check": "pending_against_current_site_registry"
+      "duplicate_check": "no_exact_object_id_found_in_39_L67_JSON_manifests; hash_and_visual_check_pending"
     },
     {
       "uid": "MET:58138",
@@ -80,7 +80,7 @@
       "review_status": "object_label_verified",
       "asset_sha256": null,
       "installed": false,
-      "duplicate_check": "pending_against_current_site_registry"
+      "duplicate_check": "no_exact_object_id_found_in_39_L67_JSON_manifests; hash_and_visual_check_pending"
     },
     {
       "uid": "MET:57919",
@@ -93,7 +93,7 @@
       "review_status": "object_label_verified",
       "asset_sha256": null,
       "installed": false,
-      "duplicate_check": "pending_against_current_site_registry"
+      "duplicate_check": "no_exact_object_id_found_in_39_L67_JSON_manifests; hash_and_visual_check_pending"
     },
     {
       "uid": "MET:367367",
@@ -106,7 +106,7 @@
       "review_status": "object_label_verified",
       "asset_sha256": null,
       "installed": false,
-      "duplicate_check": "pending_against_current_site_registry"
+      "duplicate_check": "no_exact_object_id_found_in_39_L67_JSON_manifests; hash_and_visual_check_pending"
     },
     {
       "uid": "RIJKS:3a3f934f4275140caa1e6af8efeea4a5",
@@ -119,7 +119,7 @@
       "review_status": "object_label_verified",
       "asset_sha256": null,
       "installed": false,
-      "duplicate_check": "pending_against_current_site_registry"
+      "duplicate_check": "no_exact_object_id_found_in_39_L67_JSON_manifests; hash_and_visual_check_pending"
     },
     {
       "uid": "RIJKS:f654e2983e8cb7d9c0209163e6180a68",
@@ -132,7 +132,7 @@
       "review_status": "object_label_verified",
       "asset_sha256": null,
       "installed": false,
-      "duplicate_check": "pending_against_current_site_registry"
+      "duplicate_check": "no_exact_object_id_found_in_39_L67_JSON_manifests; hash_and_visual_check_pending"
     },
     {
       "uid": "RIJKS:fcb808fb25834d2ef4f2847f4b47d2c7",
@@ -145,7 +145,7 @@
       "review_status": "object_label_verified",
       "asset_sha256": null,
       "installed": false,
-      "duplicate_check": "pending_against_current_site_registry"
+      "duplicate_check": "no_exact_object_id_found_in_39_L67_JSON_manifests; hash_and_visual_check_pending"
     },
     {
       "uid": "RIJKS:bafcdf6a7c097c7eb6ff922170aa8001",
@@ -158,7 +158,7 @@
       "review_status": "object_label_verified",
       "asset_sha256": null,
       "installed": false,
-      "duplicate_check": "pending_against_current_site_registry"
+      "duplicate_check": "no_exact_object_id_found_in_39_L67_JSON_manifests; hash_and_visual_check_pending"
     },
     {
       "uid": "RIJKS:41450f1fd76b79dd6609e48fd444f11d",
@@ -171,7 +171,7 @@
       "review_status": "object_label_verified",
       "asset_sha256": null,
       "installed": false,
-      "duplicate_check": "pending_against_current_site_registry"
+      "duplicate_check": "no_exact_object_id_found_in_39_L67_JSON_manifests; hash_and_visual_check_pending"
     },
     {
       "uid": "RIJKS:411c14815189cdfe9b229605b498850d",
@@ -184,7 +184,7 @@
       "review_status": "object_label_verified",
       "asset_sha256": null,
       "installed": false,
-      "duplicate_check": "pending_against_current_site_registry"
+      "duplicate_check": "no_exact_object_id_found_in_39_L67_JSON_manifests; hash_and_visual_check_pending"
     },
     {
       "uid": "CMA:2001.75",
@@ -197,7 +197,7 @@
       "review_status": "object_label_verified",
       "asset_sha256": null,
       "installed": false,
-      "duplicate_check": "pending_against_current_site_registry"
+      "duplicate_check": "no_exact_object_id_found_in_39_L67_JSON_manifests; hash_and_visual_check_pending"
     },
     {
       "uid": "CMA:1952.227.19.a",
@@ -210,7 +210,7 @@
       "review_status": "object_label_verified",
       "asset_sha256": null,
       "installed": false,
-      "duplicate_check": "pending_against_current_site_registry"
+      "duplicate_check": "no_exact_object_id_found_in_39_L67_JSON_manifests; hash_and_visual_check_pending"
     },
     {
       "uid": "CMA:2014.22.b",
@@ -223,7 +223,7 @@
       "review_status": "object_label_verified",
       "asset_sha256": null,
       "installed": false,
-      "duplicate_check": "pending_against_current_site_registry"
+      "duplicate_check": "no_exact_object_id_found_in_39_L67_JSON_manifests; hash_and_visual_check_pending"
     },
     {
       "uid": "CMA:1915.114",
@@ -236,7 +236,7 @@
       "review_status": "object_label_verified",
       "asset_sha256": null,
       "installed": false,
-      "duplicate_check": "pending_against_current_site_registry"
+      "duplicate_check": "no_exact_object_id_found_in_39_L67_JSON_manifests; hash_and_visual_check_pending"
     },
     {
       "uid": "CMA:1926.441",
@@ -249,7 +249,7 @@
       "review_status": "object_label_verified",
       "asset_sha256": null,
       "installed": false,
-      "duplicate_check": "pending_against_current_site_registry"
+      "duplicate_check": "no_exact_object_id_found_in_39_L67_JSON_manifests; hash_and_visual_check_pending"
     },
     {
       "uid": "GETTY:108E3R",
@@ -262,7 +262,7 @@
       "review_status": "research_only",
       "asset_sha256": null,
       "installed": false,
-      "duplicate_check": "pending_against_current_site_registry"
+      "duplicate_check": "no_exact_object_id_found_in_39_L67_JSON_manifests; hash_and_visual_check_pending"
     },
     {
       "uid": "GETTY:108GET",
@@ -275,7 +275,7 @@
       "review_status": "research_only",
       "asset_sha256": null,
       "installed": false,
-      "duplicate_check": "pending_against_current_site_registry"
+      "duplicate_check": "no_exact_object_id_found_in_39_L67_JSON_manifests; hash_and_visual_check_pending"
     },
     {
       "uid": "LOC:heavenly-15th-dante",
@@ -288,7 +288,7 @@
       "review_status": "research_only",
       "asset_sha256": null,
       "installed": false,
-      "duplicate_check": "pending_against_current_site_registry"
+      "duplicate_check": "no_exact_object_id_found_in_39_L67_JSON_manifests; hash_and_visual_check_pending"
     }
   ],
   "oracle_candidate": [
@@ -328,5 +328,12 @@
     "Confirm distinct oracle themes against existing 16; do not assign stable card IDs before source review",
     "Preserve prior collection and backup schemas; test old revision import, current export, no journal mutation, visual/mobile QA",
     "Publish only after Sites checkout restored and release gate passes"
-  ]
+  ],
+  "reconciliation": {
+    "version": "V5-L67 ffcf5a32a921fca4948d72a46e28e8b3c1b95fe9",
+    "object_id_hits": 1,
+    "no_exact_id_hit": 21,
+    "json_manifests_scanned": 39,
+    "limits": "No visual or byte comparison of external renditions yet; original image files unchanged."
+  }
 }

@@ -337,10 +337,10 @@
     {
       "id": "ARC-GOV-027",
       "key": "historical-edition-intake-and-card-study-comparison",
-      "status": "source_pushed_preview_verified_publication_pending",
+      "status": "published_simulation_desktop_preview_verified",
       "baseline": "Sites v64 V5-L70 6e6ccfe13b3d6ad5bf320c8ef081a35741ce7baa",
       "scope": "V5-L71 desktop event modal compares actually selected 1922 mounted engraving and 1909 color original with same orientation and meaning, no extra entry or persistence. Jean Dodal 1701–1715 BnF full 78-card collection candidate: canonical name/semantic map for 78 slots, VIII/XI swap; no art downloaded or admitted. Source/rights evidence, image decode, format/size, byte SHA, duplicate against old tarot assets, and scope validation. Human per-file rights and visual identity review still required.",
-      "evidence": "Sites commit c983517acac6beb5697c1ed3d80637e1de140cee; dist/card-edition-intake71.json; edition-intake71.py; edition-intake71-check.py; public-review-l71-check.cjs; release-validation-l71.json. 975 cumulative simulation / 15 synthetic SQL / 12 synthetic intake checks; 304 old files exact. Desktop preview Page of Swords reversed verified after animation; fixed excessive modal height and rechecked. BnF catalogue https://catalogue.bnf.fr/ark:/12148/cb40918567t ; Wikimedia original download returned HTTP 429.",
+      "evidence": "Sites commit c983517acac6beb5697c1ed3d80637e1de140cee; dist/card-edition-intake71.json; edition-intake71.py; edition-intake71-check.py; public-review-l71-check.cjs; release-validation-l71.json. 975 cumulative simulation / 15 synthetic SQL / 12 synthetic intake checks; 304 old files exact. Desktop preview Page of Swords reversed verified after animation; fixed excessive modal height and rechecked. BnF catalogue https://catalogue.bnf.fr/ark:/12148/cb40918567t ; Wikimedia original download returned HTTP 429. Live public homepage title/footer verified.",
       "spec_trace": {
         "architecture": "additive source intake; fail-closed, no art autoactivation",
         "ERD": "78 canonical stable IDs no migration",
@@ -348,7 +348,7 @@
         "frontend": "mode-aware comparison, responsive CSS, original preserved",
         "twin": "975 simulated, 15 SQL, 12 technical intake cases"
       },
-      "publication": "Source pushed, Sites save/deploy still pending; previous public v64 remains last verified.",
+      "publication": "Sites v65 V5-L71 commit c983517acac6beb5697c1ed3d80637e1de140cee; deployment appgdep_6b38797b2b3c81918f665c7294a76706 succeeded; live browser title and footer verified https://arcana-public-review-v41.workspace-882941.chatgpt.site",
       "remaining": "Actual independent scans/license verification and per-mode pilot; real mobile QA; B05 Gmail receipt; B06 actual legacy encrypted export/import; preserve all other workstreams; B13 deferred."
     }
   ],
@@ -364,14 +364,14 @@
       "B13 English explicitly deferred",
       "B14 living ledger governance"
     ],
-    "release_gate": "V5-L71 source c983517acac6beb5697c1ed3d80637e1de140cee pushed; preview and technical gates verified; publication pending. V5-L70 Sites v64 published; 20 independent oracle (78 canonical Tarot unchanged), 974 cumulative simulation, 15 SQL, 304 exact media assets; desktop gallery verified. V5-L69 v63 published; 959 cumulative simulation, 15 synthetic SQL, 304 assets exact, desktop oracle motion verified. V5-L68 Sites v62 published; 912 simulation checks and 15 synthetic SQL checks; all 303 legacy assets unchanged; exact user-provided portrait added; desktop portrait/daily/oracle sample verified; V5-L67 published; 18 oracle, 78 original Tarot, 20 backs and 17 distinct event face compositions. Full separately licensed primary art per mode pending; actual mobile and old diary migration pending. Desktop oracle backup export/import and duplicate-safe merge independently verified.",
+    "release_gate": "V5-L71 Sites v65 published; source c983517acac6beb5697c1ed3d80637e1de140cee; 975 simulation, 15 SQL and 12 intake checks; 304 assets byte-identical; desktop comparison preview and public homepage verified. V5-L70 Sites v64 published; 20 independent oracle (78 canonical Tarot unchanged), 974 cumulative simulation, 15 SQL, 304 exact media assets; desktop gallery verified. V5-L69 v63 published; 959 cumulative simulation, 15 synthetic SQL, 304 assets exact, desktop oracle motion verified. V5-L68 Sites v62 published; 912 simulation checks and 15 synthetic SQL checks; all 303 legacy assets unchanged; exact user-provided portrait added; desktop portrait/daily/oracle sample verified; V5-L67 published; 18 oracle, 78 original Tarot, 20 backs and 17 distinct event face compositions. Full separately licensed primary art per mode pending; actual mobile and old diary migration pending. Desktop oracle backup export/import and duplicate-safe merge independently verified.",
     "governance": "Maintain incrementally.",
     "deferred": [
       "ARC-GOV-016 full English localization switch, explicitly not now"
     ],
     "consolidated": {
       "date": "2027-01-02",
-      "basis": "current conversation + previous Arcana conversation retrieved summary + fresh living ledger + Sites v64 verified publication",
+      "basis": "current conversation + previous Arcana conversation retrieved summary + fresh living ledger + Sites v64 verified publication; V5-L71 Sites v65 publication and desktop comparison verified.",
       "workstreams": [
         {
           "id": "B01",

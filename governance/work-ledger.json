@@ -396,7 +396,7 @@
         "frontend": "Reuse current Tarot and celestial entry points, no extra mandatory inputs",
         "twin": "Synthetic fixture and rollback tests required"
       },
-      "next": "Read authoritative Sites V5-L72 runtime source, verify actual shuffle and 78 IDs, then stage integration patch; do not deploy before full regression.",
+      "next": "Prioritize authoritative current Sites source and opt-in journal encryption migration design; preserve legacy export and all private records.",
       "evidence": "governance/hermetic-24-sector-candidate.json; 24 contiguous 15-degree records, 6 source examples unverified, 18 pending; GitHub commit 32e371b29ddd114b8b8dddad0d9d6a588a7b1174; governance/historical-tarot-editions-candidate.json museum source review commit 7b3fc7747465907bfcc2bccf60381a6c38fb5322",
       "historical_edition_candidate": "governance/historical-tarot-editions-candidate.json",
       "historical_edition_status": "institutional_catalog_evidence_added_image_rights_and_live_ids_pending",
@@ -414,6 +414,22 @@
         "test_environment": "Node.js v22.16.0; GitHub connector-read content manually reconstructed into local files; network unavailable for byte-level fetch",
         "test_scope": "rejection sampling, invalid bounds, 78-card permutation and immutability, orientation, empty deck",
         "integration": "none; preserve deterministic daily card and live site"
+      },
+      "legacy_journal_crypto_audit": {
+        "file": "journal.html",
+        "ref": "arcana-preservation-audit-20270101",
+        "blob_sha": "672e37484bd4f7608c0186a56cb5585e575941fa",
+        "observed": "loadLocal/saveLocal use JSON.parse and JSON.stringify with localStorage prefix nextchapter2027.; no AES-GCM, crypto.subtle, encrypt or decrypt literal found in inspected file",
+        "scope_limit": "Text search only of GitHub branch journal.html, not current deployed Sites V5-L72 or all linked scripts; does not establish absence of encryption in production",
+        "risk": "Potential plaintext-at-rest in this legacy localStorage path; localStorage is not a secure vault",
+        "required_next": [
+          "Identify data categories and current Sites journal persistence paths",
+          "Verify real legacy export before migration",
+          "Design opt-in versioned AES-GCM envelope with passphrase KDF and random salt/nonce, authenticated metadata, no raw key storage",
+          "Synthetic backup/restore, wrong passphrase, corruption, interruption and rollback tests",
+          "No silent migration or deletion of originals"
+        ],
+        "status": "legacy_code_path_reviewed_no_migration"
       }
     }
   ],

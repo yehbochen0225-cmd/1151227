@@ -1,0 +1,253 @@
+{
+  "schema_version": 1,
+  "source": "User uploaded The Book of Arcana v4.0 Master Handoff Spec, page 1",
+  "disclaimer": "24 custom 15-degree sectors, NOT the conventional 36 ten-degree astrological decans. Six illustrative mappings are unverified historical claims. No artwork or production activation.",
+  "sectors": [
+    {
+      "id": "ARC-SECTOR-01",
+      "sign": "白羊",
+      "sector_in_sign": 1,
+      "start_degree": 0,
+      "end_degree": 15,
+      "classification": "project_specific_15_degree_sector",
+      "mapping_status": "source_example_unverified",
+      "palace": "創世火輪宮",
+      "hero": "Gaius Marius",
+      "tarot_label": "Ace of Swords",
+      "upright": "破除迷障、開拓新局",
+      "reversed": "意志衝動、盲目擴張"
+    },
+    {
+      "id": "ARC-SECTOR-02",
+      "sign": "白羊",
+      "sector_in_sign": 2,
+      "start_degree": 15,
+      "end_degree": 30,
+      "classification": "project_specific_15_degree_sector",
+      "mapping_status": "source_example_unverified",
+      "palace": "鋼刻邊界宮",
+      "hero": "Panfilo (Trump I)",
+      "tarot_label": "3 of Wands",
+      "upright": "遠瞻宏圖、跨界連結",
+      "reversed": "決策延宕、焦慮迷失"
+    },
+    {
+      "id": "ARC-SECTOR-03",
+      "sign": "金牛",
+      "sector_in_sign": 1,
+      "start_degree": 30,
+      "end_degree": 45,
+      "classification": "project_specific_15_degree_sector",
+      "mapping_status": "source_example_unverified",
+      "palace": "鍊金黃金宮",
+      "hero": "Alecxandro M.",
+      "tarot_label": "King of Swords",
+      "upright": "哲人石靈智、高維戰略",
+      "reversed": "權力傲慢、思維封閉"
+    },
+    {
+      "id": "ARC-SECTOR-04",
+      "sign": "金牛",
+      "sector_in_sign": 2,
+      "start_degree": 45,
+      "end_degree": 60,
+      "classification": "project_specific_15_degree_sector",
+      "mapping_status": "source_example_unverified",
+      "palace": "聖光金箔宮",
+      "hero": "Sarafino",
+      "tarot_label": "8 of Pentacles",
+      "upright": "專注技藝、實體累積",
+      "reversed": "匠氣停滯、過度勞碌"
+    },
+    {
+      "id": "ARC-SECTOR-05",
+      "sign": "雙子",
+      "sector_in_sign": 1,
+      "start_degree": 60,
+      "end_degree": 75,
+      "classification": "project_specific_15_degree_sector",
+      "mapping_status": "source_example_unverified",
+      "palace": "雙子星言宮",
+      "hero": "Amone",
+      "tarot_label": "Knight of Swords",
+      "upright": "迅捷思辨、破空直行",
+      "reversed": "言語鋒芒、缺乏沉澱"
+    },
+    {
+      "id": "ARC-SECTOR-06",
+      "sign": "雙子",
+      "sector_in_sign": 2,
+      "start_degree": 75,
+      "end_degree": 90,
+      "classification": "project_specific_15_degree_sector",
+      "mapping_status": "source_example_unverified",
+      "palace": "密教圖騰宮",
+      "hero": "Palas",
+      "tarot_label": "Queen of Swords",
+      "upright": "直覺敏銳、真理裁決",
+      "reversed": "情感冷漠、過度防禦"
+    },
+    {
+      "id": "ARC-SECTOR-07",
+      "sign": "巨蟹",
+      "sector_in_sign": 1,
+      "start_degree": 90,
+      "end_degree": 105,
+      "classification": "project_specific_15_degree_sector",
+      "mapping_status": "pending"
+    },
+    {
+      "id": "ARC-SECTOR-08",
+      "sign": "巨蟹",
+      "sector_in_sign": 2,
+      "start_degree": 105,
+      "end_degree": 120,
+      "classification": "project_specific_15_degree_sector",
+      "mapping_status": "pending"
+    },
+    {
+      "id": "ARC-SECTOR-09",
+      "sign": "獅子",
+      "sector_in_sign": 1,
+      "start_degree": 120,
+      "end_degree": 135,
+      "classification": "project_specific_15_degree_sector",
+      "mapping_status": "pending"
+    },
+    {
+      "id": "ARC-SECTOR-10",
+      "sign": "獅子",
+      "sector_in_sign": 2,
+      "start_degree": 135,
+      "end_degree": 150,
+      "classification": "project_specific_15_degree_sector",
+      "mapping_status": "pending"
+    },
+    {
+      "id": "ARC-SECTOR-11",
+      "sign": "處女",
+      "sector_in_sign": 1,
+      "start_degree": 150,
+      "end_degree": 165,
+      "classification": "project_specific_15_degree_sector",
+      "mapping_status": "pending"
+    },
+    {
+      "id": "ARC-SECTOR-12",
+      "sign": "處女",
+      "sector_in_sign": 2,
+      "start_degree": 165,
+      "end_degree": 180,
+      "classification": "project_specific_15_degree_sector",
+      "mapping_status": "pending"
+    },
+    {
+      "id": "ARC-SECTOR-13",
+      "sign": "天秤",
+      "sector_in_sign": 1,
+      "start_degree": 180,
+      "end_degree": 195,
+      "classification": "project_specific_15_degree_sector",
+      "mapping_status": "pending"
+    },
+    {
+      "id": "ARC-SECTOR-14",
+      "sign": "天秤",
+      "sector_in_sign": 2,
+      "start_degree": 195,
+      "end_degree": 210,
+      "classification": "project_specific_15_degree_sector",
+      "mapping_status": "pending"
+    },
+    {
+      "id": "ARC-SECTOR-15",
+      "sign": "天蠍",
+      "sector_in_sign": 1,
+      "start_degree": 210,
+      "end_degree": 225,
+      "classification": "project_specific_15_degree_sector",
+      "mapping_status": "pending"
+    },
+    {
+      "id": "ARC-SECTOR-16",
+      "sign": "天蠍",
+      "sector_in_sign": 2,
+      "start_degree": 225,
+      "end_degree": 240,
+      "classification": "project_specific_15_degree_sector",
+      "mapping_status": "pending"
+    },
+    {
+      "id": "ARC-SECTOR-17",
+      "sign": "射手",
+      "sector_in_sign": 1,
+      "start_degree": 240,
+      "end_degree": 255,
+      "classification": "project_specific_15_degree_sector",
+      "mapping_status": "pending"
+    },
+    {
+      "id": "ARC-SECTOR-18",
+      "sign": "射手",
+      "sector_in_sign": 2,
+      "start_degree": 255,
+      "end_degree": 270,
+      "classification": "project_specific_15_degree_sector",
+      "mapping_status": "pending"
+    },
+    {
+      "id": "ARC-SECTOR-19",
+      "sign": "摩羯",
+      "sector_in_sign": 1,
+      "start_degree": 270,
+      "end_degree": 285,
+      "classification": "project_specific_15_degree_sector",
+      "mapping_status": "pending"
+    },
+    {
+      "id": "ARC-SECTOR-20",
+      "sign": "摩羯",
+      "sector_in_sign": 2,
+      "start_degree": 285,
+      "end_degree": 300,
+      "classification": "project_specific_15_degree_sector",
+      "mapping_status": "pending"
+    },
+    {
+      "id": "ARC-SECTOR-21",
+      "sign": "水瓶",
+      "sector_in_sign": 1,
+      "start_degree": 300,
+      "end_degree": 315,
+      "classification": "project_specific_15_degree_sector",
+      "mapping_status": "pending"
+    },
+    {
+      "id": "ARC-SECTOR-22",
+      "sign": "水瓶",
+      "sector_in_sign": 2,
+      "start_degree": 315,
+      "end_degree": 330,
+      "classification": "project_specific_15_degree_sector",
+      "mapping_status": "pending"
+    },
+    {
+      "id": "ARC-SECTOR-23",
+      "sign": "雙魚",
+      "sector_in_sign": 1,
+      "start_degree": 330,
+      "end_degree": 345,
+      "classification": "project_specific_15_degree_sector",
+      "mapping_status": "pending"
+    },
+    {
+      "id": "ARC-SECTOR-24",
+      "sign": "雙魚",
+      "sector_in_sign": 2,
+      "start_degree": 345,
+      "end_degree": 360,
+      "classification": "project_specific_15_degree_sector",
+      "mapping_status": "pending"
+    }
+  ]
+}

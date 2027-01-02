@@ -316,22 +316,213 @@
       },
       "publication": "Sites v63 V5-L69 commit 5b6f975233e39b60f51f4e4a182cfaa2354231b9; deployment appgdep_6b38755e481881919f4680b504510763 succeeded; https://arcana-public-review-v41.workspace-882941.chatgpt.site",
       "remaining": "Actual phone FPS, multi-card visual coverage, scenic AI pilot only if authorized and connected; all earlier art/provenance/migration tasks retained."
+    },
+    {
+      "id": "ARC-GOV-026",
+      "key": "cross-window-consolidation-oracle-revision5-counsel-criteria",
+      "status": "published_simulation_desktop_gallery_verified",
+      "baseline": "V5-L69 Sites v63 5b6f975233e39b60f51f4e4a182cfaa2354231b9",
+      "scope": "Cross-window inventory of 14 workstreams; 20 independent oracle cards (revision5) add information-source verification and group pressure/informed consent; prior 18 complete card records unchanged. Two previously archived Met works, individually rechecked Public Domain object labels and exact local hash; no new files or art duplication across oracle fronts and 20 backs. Ten situation-specific observable progress/reassessment criteria integrated into event reading, linked oracle and dialogue. No extra inputs or persistence.",
+      "evidence": "Sites dist/oracle61-catalog.json, dist/arcana-oracle61/62/66.js, oracle70-schema.sql, oracle70-twin-check.py, public-review-l70-check.cjs, release-validation-l70.json. 974 cumulative simulation, 15 synthetic SQL, desktop 20-card gallery including old collection and new museum links. 304 asset files byte-identical.",
+      "spec_trace": {
+        "architecture": "additive independent oracle plus evidence criteria",
+        "ERD": "synthetic revision5, no live migration",
+        "API": "same local contract; rev1–4 strict backward import; rev5 current",
+        "frontend": "20-card count and source links; 10 matched criteria; retain all ceremony",
+        "twin": "15 SQL checks"
+      },
+      "publication": "Sites v64 V5-L70 commit 6e6ccfe13b3d6ad5bf320c8ef081a35741ce7baa; deployment appgdep_6b387752afc48191af2d11fb38d202ac succeeded; https://arcana-public-review-v41.workspace-882941.chatgpt.site",
+      "remaining": "Real-device and new-card visual reveal coverage, independent primary art in each mode, external image acquisition, feedback and real migration. No claim of complete previous transcript beyond retrieved prior messages and living ledger."
     }
   ],
   "next": {
     "priority": [
-      "ARC-GOV-020 independent main illustrations per mode, staged verified historic deck procurement",
-      "ARC-GOV-022 next: exact image rendition selection, rights/hash/visual checks; 1 existing object ID, 21 no exact match; refine overlapping oracle themes",
-      "continue distinct oracle topics and context quality",
-      "ARC-GOV-006 historical art diversity",
-      "ARC-GOV-003 remaining provenance",
-      "real-device and old journal export validation",
-      "ARC-GOV-007 production backend only with privacy and migration verification"
+      "B01 independent card face pilot — complete original scan, rights and semantic mapping",
+      "B02 external exact artwork verification, expanding independent oracle only on distinct theme",
+      "B03 contextual and feedback criteria quality",
+      "B04 all modes mobile/visual ritual QA",
+      "B05 production anonymous feedback receipt",
+      "B06 real encrypted legacy export/import, retain old site",
+      "B07–B12 parallel priorities per consolidated backlog",
+      "B13 English explicitly deferred",
+      "B14 living ledger governance"
     ],
-    "release_gate": "V5-L69 v63 published; 959 cumulative simulation, 15 synthetic SQL, 304 assets exact, desktop oracle motion verified. V5-L68 Sites v62 published; 912 simulation checks and 15 synthetic SQL checks; all 303 legacy assets unchanged; exact user-provided portrait added; desktop portrait/daily/oracle sample verified; V5-L67 published; 18 oracle, 78 original Tarot, 20 backs and 17 distinct event face compositions. Full separately licensed primary art per mode pending; actual mobile and old diary migration pending. Desktop oracle backup export/import and duplicate-safe merge independently verified.",
+    "release_gate": "V5-L70 Sites v64 published; 20 independent oracle (78 canonical Tarot unchanged), 974 cumulative simulation, 15 SQL, 304 exact media assets; desktop gallery verified. V5-L69 v63 published; 959 cumulative simulation, 15 synthetic SQL, 304 assets exact, desktop oracle motion verified. V5-L68 Sites v62 published; 912 simulation checks and 15 synthetic SQL checks; all 303 legacy assets unchanged; exact user-provided portrait added; desktop portrait/daily/oracle sample verified; V5-L67 published; 18 oracle, 78 original Tarot, 20 backs and 17 distinct event face compositions. Full separately licensed primary art per mode pending; actual mobile and old diary migration pending. Desktop oracle backup export/import and duplicate-safe merge independently verified.",
     "governance": "Maintain incrementally.",
     "deferred": [
       "ARC-GOV-016 full English localization switch, explicitly not now"
-    ]
+    ],
+    "consolidated": {
+      "date": "2027-01-02",
+      "basis": "current conversation + previous Arcana conversation retrieved summary + fresh living ledger + Sites v64 verified publication",
+      "workstreams": [
+        {
+          "id": "B01",
+          "priority": "P0",
+          "topic": "各模式獨立卡面",
+          "status": "partial",
+          "refs": [
+            "ARC-GOV-020",
+            "ARC-GOV-023"
+          ],
+          "next": "17 event mount styles are differentiated; full independent main illustrations not achieved. Candidate Jean Dodal historical scans: https://commons.wikimedia.org/wiki/Category:Tarot_de_Marseille_-_Jean_Dodal ; per-file license, exact edition, 78 completeness, hash/visual checks, semantic mapping (Strength/Justice by name not number), pilot one mode. British Museum Conver reproduction CC BY-NC-SA 4.0 not preferred for unrestricted use. M01 high-resolution record explicitly notes 2026 color correction; inspect uncorrected original scan and each exact file before selecting. https://commons.wikimedia.org/wiki/File:Jean_Dodal_M01.jpg"
+        },
+        {
+          "id": "B02",
+          "priority": "P0",
+          "topic": "獨立神諭與跨文明藝術",
+          "status": "partial",
+          "refs": [
+            "ARC-GOV-006",
+            "ARC-GOV-014",
+            "ARC-GOV-017",
+            "ARC-GOV-021",
+            "ARC-GOV-022",
+            "ARC-GOV-023",
+            "ARC-GOV-026"
+          ],
+          "next": "20 independent oracle cards published L70; expand by non-overlapping theme; 22 previous museum candidates (1 known reused; 21 without exact ID hit) exact rendition/rights/hash/visual checks still outstanding. No new download claimed; material richness not measured by recolors."
+        },
+        {
+          "id": "B03",
+          "priority": "P0",
+          "topic": "事件占卜與利他式文字",
+          "status": "partial",
+          "refs": [
+            "ARC-GOV-010",
+            "ARC-GOV-011",
+            "ARC-GOV-012",
+            "ARC-GOV-026"
+          ],
+          "next": "10 contextual rules + progress criteria; continue question intent, ambiguity, negation, conflict, evidence and source differentiation; no predictions about others; real conversation sampling."
+        },
+        {
+          "id": "B04",
+          "priority": "P0",
+          "topic": "全模式儀式、動畫、按鈕、UI/UX",
+          "status": "partial",
+          "refs": [
+            "ARC-GOV-013",
+            "ARC-GOV-019",
+            "ARC-GOV-024",
+            "ARC-GOV-025"
+          ],
+          "next": "Shared fresh-only ceremony deployed L69; verify 17 spread visuals, touch/keyboard/reduced motion, true phone FPS; scene transition and card finishes. Runway optional connection, no portrait upload. Reuse prior 20 backs and art."
+        },
+        {
+          "id": "B05",
+          "priority": "P0",
+          "topic": "匿名回饋 Gmail",
+          "status": "verification_pending",
+          "refs": [],
+          "next": "Production anonymous feedback exact fresh send and receive end-to-end; do not send real-user private journal/question; verify privacy and failed receipt handling."
+        },
+        {
+          "id": "B06",
+          "priority": "P0",
+          "topic": "正式秘典退役及本機手札遷移",
+          "status": "blocked_real_migration",
+          "refs": [
+            "ARC-GOV-005",
+            "ARC-GOV-009",
+            "ARC-GOV-015"
+          ],
+          "next": "Keep old site export-only as user-approved until real encrypted export/import reconciled, duplicate-safe, rollback; no deletion. Local journal, cross-year, offline/recovery and reverse route validation."
+        },
+        {
+          "id": "B07",
+          "priority": "P1",
+          "topic": "歲月航圖、心箋手札、收藏冊",
+          "status": "partial",
+          "refs": [
+            "ARC-GOV-024",
+            "ARC-GOV-005"
+          ],
+          "next": "L68 user portrait exact and subject-focused; preserve other originals and cat; refine paper, pen feel, book-cover/card-back distinct, date history, card collection and personal letters. Further visual checks."
+        },
+        {
+          "id": "B08",
+          "priority": "P1",
+          "topic": "音樂與音效",
+          "status": "partial",
+          "refs": [
+            "ARC-GOV-025"
+          ],
+          "next": "Existing sourced recordings and volume/crossfade preserved; verify female choir/classical vocal/ambient transitions, exact recording rights, reveal foley and mute/zero-volume behavior; no AI-music substitute."
+        },
+        {
+          "id": "B09",
+          "priority": "P1",
+          "topic": "十二星宮、星盤與歷史天文美術",
+          "status": "partial",
+          "refs": [
+            "ARC-GOV-022",
+            "ARC-GOV-025"
+          ],
+          "next": "Existing star route and historical art currently available; inspect each zodiac glyph, wheel interaction and daily readings; exact rights for new sources."
+        },
+        {
+          "id": "B10",
+          "priority": "P1",
+          "topic": "但丁、九章、哲學與守書人",
+          "status": "partial",
+          "refs": [
+            "ARC-GOV-006",
+            "ARC-GOV-022"
+          ],
+          "next": "Core feature integration first; retain original portrait/face/hair, cat; deepen Dante public-domain edition scene sources, three saints and medieval philosophy as background not factual predictions. Nine chapters historical preservation."
+        },
+        {
+          "id": "B11",
+          "priority": "P0",
+          "topic": "素材庫與授權、歷史保全、回歸",
+          "status": "ongoing",
+          "refs": [
+            "ARC-GOV-001",
+            "ARC-GOV-003",
+            "ARC-GOV-004",
+            "ARC-GOV-008",
+            "ARC-GOV-022",
+            "ARC-GOV-026"
+          ],
+          "next": "Source UID, original/derivative SHA-256, rights record, rollback, historical requirements; no deletion or duplicate regeneration. Real-device test and full historical feature audit."
+        },
+        {
+          "id": "B12",
+          "priority": "P0",
+          "topic": "四大規格、ERD、API、順逆向與智慧孿生",
+          "status": "partial",
+          "refs": [
+            "ARC-GOV-007",
+            "ARC-GOV-008",
+            "ARC-GOV-026"
+          ],
+          "next": "Source-trace incremental only; production public site is local-only; relational backend remains synthetic candidate; verify privacy, auth, migration and contracts before production."
+        },
+        {
+          "id": "B13",
+          "priority": "P2",
+          "topic": "英文模式",
+          "status": "deferred_user_requested",
+          "refs": [
+            "ARC-GOV-016"
+          ],
+          "next": "Not now; later complete zh-Hant/en switch, all reachable UI/messages, no diary translation or ID changes."
+        },
+        {
+          "id": "B14",
+          "priority": "P0",
+          "topic": "跨視窗制度與工具選用",
+          "status": "ongoing",
+          "refs": [
+            "ARC-GOV-001",
+            "ARC-GOV-008",
+            "ARC-GOV-025",
+            "ARC-GOV-026"
+          ],
+          "next": "Use one living ledger; retrieve source and release, no redundant documents. GitHub/connected tools; external AI only when capability gap and rights/cost/privacy verified."
+        }
+      ]
+    }
   }
 }

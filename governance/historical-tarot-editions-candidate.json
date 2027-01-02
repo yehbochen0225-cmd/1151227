@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "status": "research_candidate_only",
+  "status": "institutional_provenance_checked_artwork_not_imported",
   "baseline": {
     "site": "V5-L72 per governance ledger, source not accessible through this GitHub branch",
     "legacy_spec": "docs/ARCANA-V2.0-BETA01.md",
@@ -16,8 +16,10 @@
         "Morgan Library & Museum",
         "Accademia Carrara"
       ],
-      "object_ids": [],
-      "rights_status": "object_level_review_required",
+      "object_ids": [
+        "MS M.630.1-35"
+      ],
+      "rights_status": "museum_catalog_verified_image_reuse_pending",
       "artwork_status": "not_imported"
     },
     {
@@ -27,7 +29,7 @@
         "Pinacoteca di Brera"
       ],
       "object_ids": [],
-      "rights_status": "object_level_review_required",
+      "rights_status": "museum_catalog_verified_image_reuse_pending",
       "artwork_status": "not_imported"
     }
   ],
@@ -56,5 +58,34 @@
     "asset_hash_and_visual_dedup",
     "reversible_frontend_pilot",
     "regression_and_real_device_review"
-  ]
+  ],
+  "research_evidence": [
+    {
+      "collection": "visconti_sforza",
+      "institution": "Morgan Library & Museum",
+      "object_id": "MS M.630.1-35",
+      "url": "https://www.themorgan.org/manuscript/158525",
+      "catalog_url": "https://www.themorgan.org/collection/tarot-cards",
+      "observed": "35 named cards in Morgan holdings; 26 Accademia Carrara and 13 Colleoni family; 74 surviving of original 78",
+      "status": "institutional_catalog_checked",
+      "image_rights": "not_verified"
+    },
+    {
+      "collection": "visconti_sforza",
+      "institution": "Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/exhibitions/listings/2016/world-in-play/exhibition-galleries",
+      "observed": "ca. 1450; 78 original, 74 surviving; historic gaming use distinct from modern divination",
+      "status": "institutional_exhibition_checked",
+      "image_rights": "not_verified"
+    },
+    {
+      "collection": "sola_busca",
+      "institution": "Pinacoteca di Brera",
+      "url": "https://pinacotecabrera.org/wp-content/uploads/2024/11/Il-Segreto-dei-tarocchi-eng.pdf",
+      "observed": "Complete 78 card deck, 1491 Venice, burin engravings and illumination; accession 2009",
+      "status": "institutional_exhibition_checked",
+      "image_rights": "not_verified"
+    }
+  ],
+  "license_warning": "Historical artwork age or public catalogue display does not establish rights to a specific scan, reproduction, edition, or derivative; check exact files before reuse."
 }

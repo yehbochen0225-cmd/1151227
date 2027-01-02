@@ -396,10 +396,10 @@
         "frontend": "Reuse current Tarot and celestial entry points, no extra mandatory inputs",
         "twin": "Synthetic fixture and rollback tests required"
       },
-      "next": "Obtain authoritative Sites source and confirm 78 IDs; object-level museum rights and exact image SHA before binding artwork; no deployment.",
-      "evidence": "governance/hermetic-24-sector-candidate.json; 24 contiguous 15-degree records, 6 source examples unverified, 18 pending; GitHub commit 32e371b29ddd114b8b8dddad0d9d6a588a7b1174",
+      "next": "Resolve exact object/image licenses and compare hashes; inspect authoritative Sites V5-L72 card IDs before linking; no artwork activation.",
+      "evidence": "governance/hermetic-24-sector-candidate.json; 24 contiguous 15-degree records, 6 source examples unverified, 18 pending; GitHub commit 32e371b29ddd114b8b8dddad0d9d6a588a7b1174; governance/historical-tarot-editions-candidate.json museum source review commit 7b3fc7747465907bfcc2bccf60381a6c38fb5322",
       "historical_edition_candidate": "governance/historical-tarot-editions-candidate.json",
-      "historical_edition_status": "candidate_created_unbound_to_live_card_ids",
+      "historical_edition_status": "institutional_catalog_evidence_added_image_rights_and_live_ids_pending",
       "current_source_gap": "GitHub docs/ARCANA-V2.0-BETA01.md confirms 78-card legacy contract, but latest V5-L72 Sites source is distinct and not fetched; do not assume same canonical IDs."
     }
   ],

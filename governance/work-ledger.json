@@ -543,6 +543,23 @@
         "discovery_index": "https://huggingface.co/datasets/foolmade/historical-tarot-decks — 35 rows of historical catalogue metadata (CSV/JSON), CC BY 4.0, use as discovery only; not an image dataset or proof of image rights. Verify each original institution, UID/hash, semantic mapping and rights. Existing 10/78 portfolio untouched; 68 missing not yet imported, no repeated bulk downloads."
       },
       "remaining": "Real mobile and broader language variation validation; all other streams remain pending/partial, including rights-verified independent fronts, oracle expansion, ritual animations, journal at-rest/roundtrip, verified end-to-end feedback, Replit runtime, historical audio and bilingual deferred."
+    },
+    {
+      "id": "ARC-GOV-035",
+      "key": "density-aware-ritual-and-reveal-focus",
+      "status": "published_desktop_oracle_verified",
+      "baseline": "Sites v71 V5-L77 bb743f0f1bb7503fe0b7c224a9d6258c75ade34b",
+      "scope": "B04 shared fresh-only ceremony; duration profiles 1900 ms daily/short spreads, 1820 ms civilization, 1760 ms oracle, 1260 ms dense event spreads >=4; synchronize captions and effects, remove atmosphere nodes on rest, reduced-motion mid-reveal shows front only. Explicit reveal focus for next event offer/complete synthesis, daily result, inline and standalone civilization, oracle result/reset. Remove oracle heading override and duplicate whole-screen live announcements.",
+      "evidence": "Sites source bbff47f22569339fb5588bd65a3d745047dbb148; public-review-l78-check.cjs, release-validation-l78.json. 1091 cumulative simulated app checks (29 added) across 17 spreads, 15 synthetic SQL, 12 intake, 316 existing assets SHA256 identical. Actual desktop candidate keyboard oracle reveal H2, reset first offer, rotor 1.76s, aria-live off verified. No real phone or FPS measurement.",
+      "publication": "Sites v72 V5-L78 deployment appgdep_6b38becef5ec8191a7725e72323037dd succeeded https://arcana-public-review-v41.workspace-882941.chatgpt.site",
+      "spec_trace": {
+        "architecture": "Reusable local presentation timing and direct focus helper; no new infrastructure.",
+        "ERD": "No persistent field or migration; canonical IDs and private journal untouched.",
+        "API": "No new endpoints; preserve exact card commit behavior.",
+        "frontend": "Four reveal timing profiles, rest without atmosphere DOM, keyboard focus continuity and reduced motion.",
+        "twin": "17 spread profile scenarios, same single card commit, dedicated announces, focus selector rules and desktop oracle keyboard roundtrip."
+      },
+      "remaining": "Real phone touch and frame rates, live keyboard matrix for other modes, all independent licensed art/68 missing entries, broader interpretation, journal migration/at-rest and actual encrypted file roundtrip, feedback delivery, Replit runtime remain open."
     }
   ],
   "next": {
@@ -557,14 +574,14 @@
       "B13 English explicitly deferred",
       "B14 living ledger governance"
     ],
-    "release_gate": "V5-L77 Sites v71 published; 1062 simulation, 15 synthetic SQL, 12 intake, 316 exact prior assets; browser two-turn synthetic dialogue observed. V5-L76 Sites v70 deployed successfully; source 87a45023444760bff82c5cfc14fafbb770dbc1b6; 1039 simulated checks incl actual Node WebCrypto, 15 synthetic SQL, 12 intake, 316 existing media identical. Desktop controls/invalid password guard observed; actual browser encrypted file and real phone QA pending. V5-L72 Sites v66 published; 1000 simulation, 15 SQL, 12 intake, 304 assets unchanged; actual desktop two-turn preview and public homepage checked. V5-L71 Sites v65 published; source c983517acac6beb5697c1ed3d80637e1de140cee; 975 simulation, 15 SQL and 12 intake checks; 304 assets byte-identical; desktop comparison preview and public homepage verified. V5-L70 Sites v64 published; 20 independent oracle (78 canonical Tarot unchanged), 974 cumulative simulation, 15 SQL, 304 exact media assets; desktop gallery verified. V5-L69 v63 published; 959 cumulative simulation, 15 synthetic SQL, 304 assets exact, desktop oracle motion verified. V5-L68 Sites v62 published; 912 simulation checks and 15 synthetic SQL checks; all 303 legacy assets unchanged; exact user-provided portrait added; desktop portrait/daily/oracle sample verified; V5-L67 published; 18 oracle, 78 original Tarot, 20 backs and 17 distinct event face compositions. Full separately licensed primary art per mode pending; actual mobile and old diary migration pending. Desktop oracle backup export/import and duplicate-safe merge independently verified.",
+    "release_gate": "V5-L78 Sites v72 published; source bbff47f22569339fb5588bd65a3d745047dbb148; 1091 app simulation, 15 SQL, 12 intake, 316 prior assets hash-identical. Desktop oracle keyboard reveal/reset and rotor 1.76s verified in candidate; real phone and full live mode matrix pending. V5-L77 Sites v71 published; 1062 simulation, 15 synthetic SQL, 12 intake, 316 exact prior assets; browser two-turn synthetic dialogue observed. V5-L76 Sites v70 deployed successfully; source 87a45023444760bff82c5cfc14fafbb770dbc1b6; 1039 simulated checks incl actual Node WebCrypto, 15 synthetic SQL, 12 intake, 316 existing media identical. Desktop controls/invalid password guard observed; actual browser encrypted file and real phone QA pending. V5-L72 Sites v66 published; 1000 simulation, 15 SQL, 12 intake, 304 assets unchanged; actual desktop two-turn preview and public homepage checked. V5-L71 Sites v65 published; source c983517acac6beb5697c1ed3d80637e1de140cee; 975 simulation, 15 SQL and 12 intake checks; 304 assets byte-identical; desktop comparison preview and public homepage verified. V5-L70 Sites v64 published; 20 independent oracle (78 canonical Tarot unchanged), 974 cumulative simulation, 15 SQL, 304 exact media assets; desktop gallery verified. V5-L69 v63 published; 959 cumulative simulation, 15 synthetic SQL, 304 assets exact, desktop oracle motion verified. V5-L68 Sites v62 published; 912 simulation checks and 15 synthetic SQL checks; all 303 legacy assets unchanged; exact user-provided portrait added; desktop portrait/daily/oracle sample verified; V5-L67 published; 18 oracle, 78 original Tarot, 20 backs and 17 distinct event face compositions. Full separately licensed primary art per mode pending; actual mobile and old diary migration pending. Desktop oracle backup export/import and duplicate-safe merge independently verified.",
     "governance": "Maintain incrementally.",
     "deferred": [
       "ARC-GOV-016 full English localization switch, explicitly not now"
     ],
     "consolidated": {
       "date": "2027-01-02",
-      "basis": "current conversation + previous Arcana conversation retrieved summary + fresh living ledger + Sites v64 verified publication; V5-L71 Sites v65 publication and desktop comparison verified.; v66 publication and two-turn preview verified.; user-directed other development-window handoff, V4 PDF rechecked, Replit code inspected, exact GitHub candidate checks and Replit crypto demonstration tests independently executed locally, V5-L76 v70 published; L77 V71 published, four additional contextual rules and alternative historical source discovery.",
+      "basis": "current conversation + previous Arcana conversation retrieved summary + fresh living ledger + Sites v64 verified publication; V5-L71 Sites v65 publication and desktop comparison verified.; v66 publication and two-turn preview verified.; user-directed other development-window handoff, V4 PDF rechecked, Replit code inspected, exact GitHub candidate checks and Replit crypto demonstration tests independently executed locally, V5-L76 v70 published; L77 V71 published, four additional contextual rules and alternative historical source discovery.; V5-L78 v72 published, density-aware ceremony and desktop oracle interaction tested.",
       "workstreams": [
         {
           "id": "B01",
@@ -623,9 +640,10 @@
             "ARC-GOV-019",
             "ARC-GOV-024",
             "ARC-GOV-025",
-            "ARC-GOV-031"
+            "ARC-GOV-031",
+            "ARC-GOV-035"
           ],
-          "next": "Shared fresh-only ceremony deployed L69; verify 17 spread visuals, touch/keyboard/reduced motion, true phone FPS; scene transition and card finishes. Runway optional connection, no portrait upload. Reuse prior 20 backs and art."
+          "next": "L78 duration profiles and reduced motion/rest optimization deployed; desktop oracle keyboard reveal/reset focus and rotor 1.76s verified. 17 spread simulated profile checks. Continue true phone touch/FPS, live keyboard matrix of daily/civilization/event, scene transition and card finishes. No portrait upload, reuse original art."
         },
         {
           "id": "B05",
@@ -709,7 +727,8 @@
             "ARC-GOV-031",
             "ARC-GOV-032",
             "ARC-GOV-033",
-            "ARC-GOV-034"
+            "ARC-GOV-034",
+            "ARC-GOV-035"
           ],
           "next": "Source UID, original/derivative SHA-256, rights record, rollback, historical requirements; no deletion or duplicate regeneration. Real-device test and full historical feature audit. L75 exact early scan/rights/hash retained; reuse verified assets, no re-download; 68 intentionally blocked missing."
         },
@@ -728,7 +747,8 @@
             "ARC-GOV-031",
             "ARC-GOV-032",
             "ARC-GOV-033",
-            "ARC-GOV-034"
+            "ARC-GOV-034",
+            "ARC-GOV-035"
           ],
           "next": "L74 shared exact rejection sampling now published and tested; relational backend remains synthetic only; journal encryption and rollback pending. No migration of private data."
         },
@@ -758,7 +778,8 @@
             "ARC-GOV-031",
             "ARC-GOV-032",
             "ARC-GOV-033",
-            "ARC-GOV-034"
+            "ARC-GOV-034",
+            "ARC-GOV-035"
           ],
           "next": "Existing GitHub ledger/Sites/source and deterministic tests first; use Replit for independently justified sandbox, Page/Template only for existing or requested reusable reference; external motion/editing and museum-monitor tools assessed, no automatic new subscriptions or media generation. Existing Replit external QA inspected and consolidated; resume actual private runtime acceptance when reachable, compare exact SHA, HTTP response and cache/full bypass/temp cleanup. Local 3 exact candidate checks and 4 copied demo tests passed independently."
         }

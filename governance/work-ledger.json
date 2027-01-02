@@ -431,6 +431,23 @@
         ],
         "status": "legacy_code_path_reviewed_no_migration"
       }
+    },
+    {
+      "id": "ARC-GOV-030",
+      "key": "museum-oracle-expansion-revision-six",
+      "status": "published_simulation_desktop_preview_verified",
+      "baseline": "Sites v66 V5-L72 6aed344e2f4e32fa7049b6d8b660c26b665ca4cb",
+      "scope": "V5-L73 20→22 oracle separate from 78 Tarot; Met official displayed JPEGs 670995 and 447044; exact bytes, no AI/art replacements. Repair/accountability and power/listening, observable action criteria; revision6 collection backward compatible 1–5.",
+      "evidence": "Sites commit 658c81c53d338a39b917d48ad3469f62322227cc; dist/oracle-l73-sources.json; oracle61-catalog.json; public-review-l73-check.cjs; oracle73-schema.sql; oracle73-twin-check.py; release-validation-l73.json. 1009 simulated, 15 SQL, 12 intake checks; 304 old assets byte-identical. Desktop gallery 22, both newly added images loaded 951x1200 and 784x1200; API isPublicDomain=true individually.",
+      "publication": "Sites v67 V5-L73 deployment appgdep_6b38b7cb29848191ad910edfd90faa37 succeeded https://arcana-public-review-v41.workspace-882941.chatgpt.site",
+      "spec_trace": {
+        "architecture": "append-only separate oracle catalog",
+        "ERD": "synthetic revision CHECK 1–6, no production migration",
+        "API": "no network/payload/storage changes",
+        "frontend": "dynamic count and independent faces; source links",
+        "twin": "1009+15+12 checks"
+      },
+      "remaining": "Real device and per-mode actual distinct Tarot face art. Actual L73 source draw and Oracle use Uint32 scaling; orientation uses independent Uint8 parity; exact rejection sampling pending. No encryption migration."
     }
   ],
   "next": {
@@ -478,9 +495,10 @@
             "ARC-GOV-021",
             "ARC-GOV-022",
             "ARC-GOV-023",
-            "ARC-GOV-026"
+            "ARC-GOV-026",
+            "ARC-GOV-030"
           ],
-          "next": "20 independent oracle cards published L70; expand by non-overlapping theme; 22 previous museum candidates (1 known reused; 21 without exact ID hit) exact rendition/rights/hash/visual checks still outstanding. No new download claimed; material richness not measured by recolors."
+          "next": "22 independent oracle cards published L73; expand only distinct themes. Two genuinely new museum renditions exact rights/hash/visual verified; next object intake pending."
         },
         {
           "id": "B03",
@@ -585,7 +603,8 @@
             "ARC-GOV-022",
             "ARC-GOV-026",
             "ARC-GOV-027",
-            "ARC-GOV-028"
+            "ARC-GOV-028",
+            "ARC-GOV-030"
           ],
           "next": "Source UID, original/derivative SHA-256, rights record, rollback, historical requirements; no deletion or duplicate regeneration. Real-device test and full historical feature audit."
         },
@@ -599,9 +618,10 @@
             "ARC-GOV-008",
             "ARC-GOV-026",
             "ARC-GOV-027",
-            "ARC-GOV-028"
+            "ARC-GOV-028",
+            "ARC-GOV-030"
           ],
-          "next": "Source-trace incremental only; production public site is local-only; relational backend remains synthetic candidate; verify privacy, auth, migration and contracts before production."
+          "next": "Source-trace incremental only; production public site is local-only; relational backend remains synthetic candidate; verify privacy, auth, migration and contracts before production. Actual L73 source confirmed Uint32 scaling and separate orientation parity. Exact rejection sampling remains candidate; no journal encryption migration."
         },
         {
           "id": "B13",
@@ -624,7 +644,8 @@
             "ARC-GOV-025",
             "ARC-GOV-026",
             "ARC-GOV-027",
-            "ARC-GOV-028"
+            "ARC-GOV-028",
+            "ARC-GOV-030"
           ],
           "next": "Use one living ledger; retrieve source and release, no redundant documents. GitHub/connected tools; external AI only when capability gap and rights/cost/privacy verified."
         }

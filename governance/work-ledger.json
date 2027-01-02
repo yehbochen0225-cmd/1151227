@@ -277,6 +277,23 @@
         "browser_preview": "Desktop: gallery 18 entries with source links; actual downloaded collection backup loaded via file picker; duplicate-safe merge yielded 0 new, 1 existing, 0 failed. Preview-only existing test collection; no production diary or old migration tested.",
         "remaining": "Actual phone, old encrypted diary migration, independently illustrated front artwork, external asset import, production feedback fresh send/receive test."
       }
+    },
+    {
+      "id": "ARC-GOV-024",
+      "key": "atlas-portrait-and-all-fresh-card-reveal",
+      "status": "published_simulation_desktop_samples_verified",
+      "baseline": "V5-L67 v61 ffcf5a32a921fca4948d72a46e28e8b3c1b95fe9",
+      "scope": "User-selected full original portrait used only in reflection/歲月航圖. Subject-led crop and no retouch. All 303 prior assets byte-identical; exactly one new verified original JPEG. Unified 1450ms physical 3D fresh reveal, staged fan, shadow and gilded sweep across daily, 17 event profiles, civilization (standalone + previously missing inline gift), independent oracle; no replay on resume and reduced-motion support.",
+      "evidence": "Sites public-review-l68-check.cjs; release-validation-l68.json; dist/keeper-portrait-sources-l50.json; 912 cumulative simulation, 15 synthetic SQL checks; desktop samples portrait, daily reverse result, oracle reveal announcement.",
+      "spec_trace": {
+        "architecture": "shared presentation layer; fresh draw only",
+        "ERD": "no change",
+        "API": "no change",
+        "frontend": "family tint, physical turn, accessibility; no card ID changes",
+        "twin": "15 synthetic SQL checks, no live migration"
+      },
+      "publication": "Sites v62 V5-L68 commit 5262d192a0ab1f7a81cf92867b130c4194741dbb; deployment appgdep_6b3873ff1c3081919f930077eb41e645 succeeded; https://arcana-public-review-v41.workspace-882941.chatgpt.site",
+      "remaining": "Real-device performance and full event-mode visual testing; independent main art, lawful external assets, historical diary migration and feedback validation remain pending."
     }
   ],
   "next": {
@@ -289,7 +306,7 @@
       "real-device and old journal export validation",
       "ARC-GOV-007 production backend only with privacy and migration verification"
     ],
-    "release_gate": "V5-L67 published; 18 oracle, 78 original Tarot, 20 backs and 17 distinct event face compositions. Full separately licensed primary art per mode pending; actual mobile and old diary migration pending. Desktop oracle backup export/import and duplicate-safe merge independently verified.",
+    "release_gate": "V5-L68 Sites v62 published; 912 simulation checks and 15 synthetic SQL checks; all 303 legacy assets unchanged; exact user-provided portrait added; desktop portrait/daily/oracle sample verified; V5-L67 published; 18 oracle, 78 original Tarot, 20 backs and 17 distinct event face compositions. Full separately licensed primary art per mode pending; actual mobile and old diary migration pending. Desktop oracle backup export/import and duplicate-safe merge independently verified.",
     "governance": "Maintain incrementally.",
     "deferred": [
       "ARC-GOV-016 full English localization switch, explicitly not now"

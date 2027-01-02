@@ -371,7 +371,7 @@
     {
       "id": "ARC-GOV-029",
       "key": "master-handoff-v4-historical-hermetic-intake",
-      "status": "requirements_mapped_source_verification_pending",
+      "status": "candidate_matrix_created_source_verification_pending",
       "source": "User-supplied arcana-master-handoff-spec-v4.pdf, 2 pages, 2027-01-02",
       "scope": "Additive research/intake for Visconti-Sforza and Sola Busca historical editions; 24 custom 15-degree zodiac sectors with only six sample mappings in source; Dante Inferno/Purgatorio/Paradiso narrative; inspect CSPRNG and independent orientation bit; assess AES-GCM local journal migration and pre-rendered video/CSS screen blending. Preserve canonical 78 Tarot IDs, 20 oracle records, existing diary, original assets and release.",
       "source_caveats": [
@@ -396,7 +396,8 @@
         "frontend": "Reuse current Tarot and celestial entry points, no extra mandatory inputs",
         "twin": "Synthetic fixture and rollback tests required"
       },
-      "next": "Inspect authoritative Sites V5-L72 source and compare existing tarot/orientation/journal contracts; only then implement candidate; no deployment in this update."
+      "next": "Verify museum references and existing Sites card IDs; create crosswalk only after reading authoritative Site source. No deployment.",
+      "evidence": "governance/hermetic-24-sector-candidate.json; 24 contiguous 15-degree records, 6 source examples unverified, 18 pending; GitHub commit 32e371b29ddd114b8b8dddad0d9d6a588a7b1174"
     }
   ],
   "next": {

@@ -448,6 +448,24 @@
         "twin": "1009+15+12 checks"
       },
       "remaining": "Real device and per-mode actual distinct Tarot face art. Actual L73 source draw and Oracle use Uint32 scaling; orientation uses independent Uint8 parity; exact rejection sampling pending. No encryption migration."
+    },
+    {
+      "id": "ARC-GOV-031",
+      "key": "shared-unbiased-offer-randomness",
+      "status": "published_simulation_desktop_preview_verified",
+      "baseline": "Sites v67 V5-L73 658c81c53d338a39b917d48ad3469f62322227cc",
+      "scope": "V5-L74 actual shared rejection sampling module for daily/event Tarot 78, civilization and independent Oracle 22. Uniform bounded Uint32 sampled with rejection, separate orientation call, 128-attempt failure closed, no Math.random fallback. New offers only; no historical data changes. Reused existing deterministic test harness and existing museum/media library; no new AI generated materials.",
+      "evidence": "Sites commit 4dc188579e06ee5aef3fa882912c7b7178d5c47c; dist/arcana-rng74.js; public-review-l74-check.cjs; release-validation-l74.json. 1017 checks, 15 synthetic SQL, 12 intake, 306 assets byte-identical. Actual desktop preview confirmed oracle draw, result and redeal; existing daily/event state rendered.",
+      "publication": "Sites v68 V5-L74 deployment appgdep_6b38b8f209388191be6eb2995b80df48 succeeded https://arcana-public-review-v41.workspace-882941.chatgpt.site",
+      "spec_trace": {
+        "architecture": "shared RNG module with no new network or persistence",
+        "ERD": "unchanged canonical IDs and history; no DB migration",
+        "API": "unchanged; local deterministic bounded sampling contract",
+        "frontend": "no added UI controls; preserved state",
+        "twin": "1017+15+12 checks"
+      },
+      "tool_policy": "Use existing local deterministic tooling and Sites/GitHub; no duplicate production app. Replit sandbox only for actual independent capability gap; optional motion-editing/media processing and external collection monitor assessed, not installed; no private data or paid external service without verified scope.",
+      "remaining": "Actual device QA, distinct mode-specific historical front assets, complete mobile performance and remaining historical feature gates. Cryptographic sampling is not a prediction accuracy claim. Journal encryption remains pending."
     }
   ],
   "next": {
@@ -523,7 +541,8 @@
             "ARC-GOV-013",
             "ARC-GOV-019",
             "ARC-GOV-024",
-            "ARC-GOV-025"
+            "ARC-GOV-025",
+            "ARC-GOV-031"
           ],
           "next": "Shared fresh-only ceremony deployed L69; verify 17 spread visuals, touch/keyboard/reduced motion, true phone FPS; scene transition and card finishes. Runway optional connection, no portrait upload. Reuse prior 20 backs and art."
         },
@@ -604,7 +623,8 @@
             "ARC-GOV-026",
             "ARC-GOV-027",
             "ARC-GOV-028",
-            "ARC-GOV-030"
+            "ARC-GOV-030",
+            "ARC-GOV-031"
           ],
           "next": "Source UID, original/derivative SHA-256, rights record, rollback, historical requirements; no deletion or duplicate regeneration. Real-device test and full historical feature audit."
         },
@@ -619,9 +639,10 @@
             "ARC-GOV-026",
             "ARC-GOV-027",
             "ARC-GOV-028",
-            "ARC-GOV-030"
+            "ARC-GOV-030",
+            "ARC-GOV-031"
           ],
-          "next": "Source-trace incremental only; production public site is local-only; relational backend remains synthetic candidate; verify privacy, auth, migration and contracts before production. Actual L73 source confirmed Uint32 scaling and separate orientation parity. Exact rejection sampling remains candidate; no journal encryption migration."
+          "next": "L74 shared exact rejection sampling now published and tested; relational backend remains synthetic only; journal encryption and rollback pending. No migration of private data."
         },
         {
           "id": "B13",
@@ -645,9 +666,10 @@
             "ARC-GOV-026",
             "ARC-GOV-027",
             "ARC-GOV-028",
-            "ARC-GOV-030"
+            "ARC-GOV-030",
+            "ARC-GOV-031"
           ],
-          "next": "Use one living ledger; retrieve source and release, no redundant documents. GitHub/connected tools; external AI only when capability gap and rights/cost/privacy verified."
+          "next": "Existing GitHub ledger/Sites/source and deterministic tests first; use Replit for independently justified sandbox, Page/Template only for existing or requested reusable reference; external motion/editing and museum-monitor tools assessed, no automatic new subscriptions or media generation."
         }
       ]
     }

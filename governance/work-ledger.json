@@ -483,6 +483,43 @@
         "twin": "1025 sim, 15 SQL, 12 intake; incomplete art blocked"
       },
       "remaining": "68 exact archived originals not acquired. Resume only missing manifest slots at responsible rate after limit; verify court identities/Strength vs Justice by meaning; genuine entire-mode independent art not yet achieved; mobile QA pending."
+    },
+    {
+      "id": "ARC-GOV-033",
+      "key": "unified-handoff-replit-validation-sealed-journal",
+      "status": "published_backup_crypto_and_local_checks_passed_remote_qa_pending",
+      "baseline": "Sites v69 V5-L75 e6fbf0f2318d4e765f4864bfc47a8695f2f596ae",
+      "scope": "Consolidate prior Arcana engineering work into this existing ledger. Existing Replit engineering workspace confirmed; inspected actual backend and frontend files, no duplicate project or publication. V5-L76 adds optional authenticated encrypted journal backup/export and merge recovery, preserves existing plain JSON backup and local source records. No new artwork, no migration or old-site removal.",
+      "evidence": "Sites source 87a45023444760bff82c5cfc14fafbb770dbc1b6; dist/arcana-crypto76.js, public-review-l76-check.cjs, release-validation-l76.json. 1039 cumulative simulated DOM/localStorage tests with actual Node WebCrypto (14 added), 15 synthetic SQL, 12 intake gate. 316 previous media files individually SHA256-identical, no additions/removals. Actual desktop preview controls and invalid empty password blocked; real-browser export/import and real phone verification pending.",
+      "publication": "Sites v70 V5-L76 deployment appgdep_6b38bbe446608191908459f7f2f2875d succeeded https://arcana-public-review-v41.workspace-882941.chatgpt.site",
+      "handoff": {
+        "source": "User-provided existing engineering test workspace and GitHub branch; existing work rechecked; no claim all prior chat transcripts accessible.",
+        "external_workspace": "Existing external engineering test workspace, no duplicate and no production publication; code inspection verified GET /arcana/source, POST /arcana/tests, fixed allowlist of seven public candidate files, commit-pinned raw reads, SHA256 of UTF-8 text, input-hash cache <=20 entries, fullRerun bypass, permission-restricted Node execution, 10s timeout, finally scoped temp cleanup. Frontend contains health, source, test results, 24-sector candidate display, synthetic AES-GCM. Review found ledger changes also invalidate cache even when checker code unchanged; improve later without losing provenance.",
+        "remote_runtime": "Remote agent actual execution result unavailable (request timed out); direct workspace UI security verification blocked; no active public deployment reported. Do not mark Replit live build, HTTP APIs, cache hit/miss, cleanup or frontend interaction as passed.",
+        "local_independent": {
+          "github_commit": "ab302523af67b4f8fe8785545d029ed851781a8a",
+          "exact_blob_sha_verified": 6,
+          "checker_scripts": 3,
+          "exit_codes": [
+            0,
+            0,
+            0
+          ],
+          "scope": "Exact connector-read GitHub UTF-8 byte reconstruction verified with Git blob hash; node --permission --allow-fs-read=temp, synthetic candidate checks for rejection sampling/78 permutation, 24 segments 6 unverified +18 pending, two historical editions provenance and fail-closed gates. Local temp removed.",
+          "replit_demo_tests": "Two connector-read crypto-demo files executed as local Node test, 4 pass/0 fail. Demo-only envelope PBKDF2 310000 and fixed fake payload; separate from production 600000 and format; no claims of compatibility or real-data test.",
+          "replit_demo_source_sha256": "80db2b7b3e4da97b21610a242fa5cd8fc4f9c6e52d6e870b4dbea25457b6bb91",
+          "replit_demo_test_sha256": "755f7b85aa38a389e5fe4629066a05455d955762a4710e00b4a3bb2f3b11c950"
+        }
+      },
+      "spec_trace": {
+        "architecture": "Reuse current local journal backup flow. AES-256-GCM (128-bit tag), PBKDF2-SHA256 600000, random 16-byte salt and 12-byte nonce, authenticated canonical version metadata; no network or password persistence; max payload 11MiB, existing input 16MiB; passphrase min 12, repeat for export.",
+        "ERD": "No production DB migration; canonical local diary untouched until explicit confirm; old site export-only remains.",
+        "API": "No new production network endpoints; local cipher module encrypt/decrypt plus authenticated envelope version1; rejects unknown params/tamper/wrong passphrase. Existing plain backup remains supported.",
+        "frontend": "Optional disclosure within current backup UI, explicit plain local-storage notice, no extra mandatory fields in divination, no face/hair or media change.",
+        "twin": "Forward encrypt/export; reverse authenticate/decrypt/validate/preview/confirm or cancel. Failure, wrong password, altered IV/ciphertext, KDF parameter rejection, quota failure, cross-year recovery and idempotence passed synthetic tests."
+      },
+      "notebooklm_v4": "User-supplied Master Handoff v4 PDF 2 pages reread. Retain custom 24x15° not traditional decans; six mappings source examples unverified, eighteen not supplied; two historic collections research only until exact object rights/UID/mapping; narrative Dante stages pending; CSPRNG L74 live; zero GPU/60 FPS unmeasured, pre-rendered visual motion only with rights. AES-GCM backup milestone achieved, on-device journal encryption migration remains NOT done.",
+      "remaining": "Real browser encrypted download/import using disposable synthetic fixture; real-device compatibility/performance; actual Replit remote build/API/force-run/cache/runtime cleanup observation; real legacy export reconciliation before decommission; existing independent mode art gaps (Dodal 10/78, retry only missing after rate limit), museum exact rights, oracle, interpretation, ritual, sound, feedback, zodiac, narrative; English deferred. External tools assessed; GitHub existing + Replit first, no unnecessary new projects or paid subscriptions."
     }
   ],
   "next": {
@@ -497,14 +534,14 @@
       "B13 English explicitly deferred",
       "B14 living ledger governance"
     ],
-    "release_gate": "V5-L72 Sites v66 published; 1000 simulation, 15 SQL, 12 intake, 304 assets unchanged; actual desktop two-turn preview and public homepage checked. V5-L71 Sites v65 published; source c983517acac6beb5697c1ed3d80637e1de140cee; 975 simulation, 15 SQL and 12 intake checks; 304 assets byte-identical; desktop comparison preview and public homepage verified. V5-L70 Sites v64 published; 20 independent oracle (78 canonical Tarot unchanged), 974 cumulative simulation, 15 SQL, 304 exact media assets; desktop gallery verified. V5-L69 v63 published; 959 cumulative simulation, 15 synthetic SQL, 304 assets exact, desktop oracle motion verified. V5-L68 Sites v62 published; 912 simulation checks and 15 synthetic SQL checks; all 303 legacy assets unchanged; exact user-provided portrait added; desktop portrait/daily/oracle sample verified; V5-L67 published; 18 oracle, 78 original Tarot, 20 backs and 17 distinct event face compositions. Full separately licensed primary art per mode pending; actual mobile and old diary migration pending. Desktop oracle backup export/import and duplicate-safe merge independently verified.",
+    "release_gate": "V5-L76 Sites v70 deployed successfully; source 87a45023444760bff82c5cfc14fafbb770dbc1b6; 1039 simulated checks incl actual Node WebCrypto, 15 synthetic SQL, 12 intake, 316 existing media identical. Desktop controls/invalid password guard observed; actual browser encrypted file and real phone QA pending. V5-L72 Sites v66 published; 1000 simulation, 15 SQL, 12 intake, 304 assets unchanged; actual desktop two-turn preview and public homepage checked. V5-L71 Sites v65 published; source c983517acac6beb5697c1ed3d80637e1de140cee; 975 simulation, 15 SQL and 12 intake checks; 304 assets byte-identical; desktop comparison preview and public homepage verified. V5-L70 Sites v64 published; 20 independent oracle (78 canonical Tarot unchanged), 974 cumulative simulation, 15 SQL, 304 exact media assets; desktop gallery verified. V5-L69 v63 published; 959 cumulative simulation, 15 synthetic SQL, 304 assets exact, desktop oracle motion verified. V5-L68 Sites v62 published; 912 simulation checks and 15 synthetic SQL checks; all 303 legacy assets unchanged; exact user-provided portrait added; desktop portrait/daily/oracle sample verified; V5-L67 published; 18 oracle, 78 original Tarot, 20 backs and 17 distinct event face compositions. Full separately licensed primary art per mode pending; actual mobile and old diary migration pending. Desktop oracle backup export/import and duplicate-safe merge independently verified.",
     "governance": "Maintain incrementally.",
     "deferred": [
       "ARC-GOV-016 full English localization switch, explicitly not now"
     ],
     "consolidated": {
       "date": "2027-01-02",
-      "basis": "current conversation + previous Arcana conversation retrieved summary + fresh living ledger + Sites v64 verified publication; V5-L71 Sites v65 publication and desktop comparison verified.; v66 publication and two-turn preview verified.",
+      "basis": "current conversation + previous Arcana conversation retrieved summary + fresh living ledger + Sites v64 verified publication; V5-L71 Sites v65 publication and desktop comparison verified.; v66 publication and two-turn preview verified.; user-directed other development-window handoff, V4 PDF rechecked, Replit code inspected, exact GitHub candidate checks and Replit crypto demonstration tests independently executed locally, V5-L76 v70 published",
       "workstreams": [
         {
           "id": "B01",
@@ -576,13 +613,14 @@
           "id": "B06",
           "priority": "P0",
           "topic": "正式秘典退役及本機手札遷移",
-          "status": "blocked_real_migration",
+          "status": "partial_backup_encryption_published",
           "refs": [
             "ARC-GOV-005",
             "ARC-GOV-009",
-            "ARC-GOV-015"
+            "ARC-GOV-015",
+            "ARC-GOV-033"
           ],
-          "next": "Keep old site export-only as user-approved until real encrypted export/import reconciled, duplicate-safe, rollback; no deletion. Local journal, cross-year, offline/recovery and reverse route validation."
+          "next": "L76 optional encrypted backup export/decrypt-then-preview merge published; actual browser synthetic round trip, device performance, opt-in at-rest migration and real old-site data export/restore remain pending. Retain old export-only until reconciled, never silently delete."
         },
         {
           "id": "B07",
@@ -643,7 +681,8 @@
             "ARC-GOV-028",
             "ARC-GOV-030",
             "ARC-GOV-031",
-            "ARC-GOV-032"
+            "ARC-GOV-032",
+            "ARC-GOV-033"
           ],
           "next": "Source UID, original/derivative SHA-256, rights record, rollback, historical requirements; no deletion or duplicate regeneration. Real-device test and full historical feature audit. L75 exact early scan/rights/hash retained; reuse verified assets, no re-download; 68 intentionally blocked missing."
         },
@@ -660,7 +699,8 @@
             "ARC-GOV-028",
             "ARC-GOV-030",
             "ARC-GOV-031",
-            "ARC-GOV-032"
+            "ARC-GOV-032",
+            "ARC-GOV-033"
           ],
           "next": "L74 shared exact rejection sampling now published and tested; relational backend remains synthetic only; journal encryption and rollback pending. No migration of private data."
         },
@@ -688,9 +728,10 @@
             "ARC-GOV-028",
             "ARC-GOV-030",
             "ARC-GOV-031",
-            "ARC-GOV-032"
+            "ARC-GOV-032",
+            "ARC-GOV-033"
           ],
-          "next": "Existing GitHub ledger/Sites/source and deterministic tests first; use Replit for independently justified sandbox, Page/Template only for existing or requested reusable reference; external motion/editing and museum-monitor tools assessed, no automatic new subscriptions or media generation."
+          "next": "Existing GitHub ledger/Sites/source and deterministic tests first; use Replit for independently justified sandbox, Page/Template only for existing or requested reusable reference; external motion/editing and museum-monitor tools assessed, no automatic new subscriptions or media generation. Existing Replit external QA inspected and consolidated; resume actual private runtime acceptance when reachable, compare exact SHA, HTTP response and cache/full bypass/temp cleanup. Local 3 exact candidate checks and 4 copied demo tests passed independently."
         }
       ]
     }
